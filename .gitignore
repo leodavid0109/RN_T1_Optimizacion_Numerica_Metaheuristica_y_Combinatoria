@@ -9,6 +9,14 @@ pytest-run-*/
 .ipynb_checkpoints/
 .DS_Store
 
+# Archivos temporales de Office y vistas de revisión del reporte.
+~$*
+results/publication_checks/
+
+# Credenciales locales de PTV (no publicar ni incluir en respaldos del código).
+.env.ptv
+.env.ptv.*
+
 # salidas de las corridas de demostración (regenerables en segundos)
 results/*_demo/
 figures/*_demo/
@@ -29,8 +37,13 @@ docs/Informe_Parte1.docx
 data/raw/routes/
 data/processed/routes/
 data/raw/tollguru/
+data/raw/here_toll_pilot/
+data/raw/ptv_toll_pilot/
+data/raw/ptv_routes/
 data/processed/matrices/
 # Datos cartográficos OSM y tarifas transcritas localmente hasta confirmar
 # permisos concretos de redistribución y completar su auditoría.
 data/raw/tolls/
 data/processed/tolls/
+# Paquete derivado PTV y geometrías: local mientras se revisa redistribución.
+data/datasets/spain_tsp_economic_ptv_20261209_r1/

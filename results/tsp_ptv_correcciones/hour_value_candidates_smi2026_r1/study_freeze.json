@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "analysis_code_snapshot.py": "5d758d103d77b8a9b83c2dd463e857fd0daa580a0af02e1464c8897167344860",
+    "candidate_routes_source.json": "f63e21082fe346c47dc90f2ca2785713833f8d29cf0d116d130db7c42a73a004",
+    "envelope.json": "5000d2f769faaa88dfa0eb460e46419be83bbcf66d4b74984f1f5b3838c253a1",
+    "envelope.png": "556e26f3ddfe84b6417886c9c1b353d8d4a97069973badafb1bd79ba2226f6c5",
+    "pair_crossings.csv": "bb42bffb72cd0cd28336442c48c06ed1aa9c511f697be4e25fcd32147ea364fb",
+    "study.html": "c51bf05335e6751ffd3b3c769a455af481182c1f7a0ddffe42217227ba0ab284",
+    "test_code_snapshot.py": "594b74db6aa9d6258bd31c848865e63d8f34d35203d3b4116b84b8a2f629957b",
+    "unit_tests.xml": "7d2b580084b541833c13329c36785e792f724c841c767562ecc6f2e31276de1e",
+    "validation.json": "b9a34f6789a66e8af8c5e0fc6d7b123425c0c4369d2382865e0182fcf76c5d67"
+  },
+  "analysis_code_sha256": "5d758d103d77b8a9b83c2dd463e857fd0daa580a0af02e1464c8897167344860",
+  "test_code_sha256": "594b74db6aa9d6258bd31c848865e63d8f34d35203d3b4116b84b8a2f629957b"
+}

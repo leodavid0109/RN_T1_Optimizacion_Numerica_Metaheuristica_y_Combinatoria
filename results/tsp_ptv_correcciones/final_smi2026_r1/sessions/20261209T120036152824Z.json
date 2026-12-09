@@ -1,0 +1,11 @@
+{
+  "pid": 20488,
+  "workers": 8,
+  "verify_only": false,
+  "thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "started_at_utc": "2026-12-09T12:00:36.153215+00:00"
+}

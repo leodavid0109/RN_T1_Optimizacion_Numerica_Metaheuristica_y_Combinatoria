@@ -1,0 +1,70 @@
+# Componentes PTV congelados; v se resuelve en memoria. No ejecuta corridas.
+schema_version: 2
+protocol_id: tsp_ptv_components_smi2026_r1
+status: aco_tuned_ready_for_final_runs
+dataset: data/datasets/spain_tsp_economic_ptv_20261209_r1
+dataset_status: frozen_ptv_components_user_accepted_tariff_assumptions
+dataset_freeze_sha256: db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f
+tariff_acceptance: data/datasets/spain_tsp_economic_ptv_20261209_r1/tariff_acceptance.yaml
+cost_model: fixed_cost_eur_plus_hour_value_times_duration_hours
+fixed_matrix: fixed_cost_eur.csv
+duration_matrix: duration_hours.csv
+hour_reference_config: configs/tsp_hour_value.yaml
+hour_reference_sha256: 6db4222e81718d3fa52efec025b89a63178b5b84371e3ed2bf6017a70283b015
+include_tolls: true
+# Tres escenarios comparables centrados en el SMI: 0.5x, 1x y 2x.
+comparison_hour_multipliers: [0.5, 1.0, 2.0]
+historical_hour_values_secondary_only: [10, 25, 50]
+objective_budget_each: 20000
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+algorithms: [aco, ga]
+baselines: [nn, nn_2opt]
+aco_tuning:
+  hour_value_multiplier: 1.0
+  seeds: [100, 101, 102, 103, 104]
+  objective_budget_each: 3000
+  grid:
+    n_ants: [10, 30]
+    alpha: [1.0]
+    beta: [2.0, 5.0]
+    rho: [0.2, 0.5]
+  fixed: {q: 1.0, tau0: 1.0}
+  selection: median_final_cost_then_mean_then_lexicographic_parameters
+  selected_parameters: {"n_ants": 30, "alpha": 1.0, "beta": 2.0, "rho": 0.2, "q": 1.0, "tau0": 1.0}
+  selection_artifact: results/tsp_ptv_correcciones/aco_tuning_smi2026_r1/selection.json
+  selection_artifact_sha256: d985aa6613e8ee3e20bfd9ac4cc391ed08a705fad806c27865b67121f154b54a
+ga:
+  population_size: 100
+  crossover_rate: 0.9
+  mutation_rate: 0.2
+  tournament_size: 3
+  elite_size: 2
+  crossover: ox
+  mutation: inversion
+statistics:
+  summaries: [median, mean, sample_std, min, max, runtime]
+  primary_test: mann_whitney_two_sided
+  correction: holm_across_three_reference_hour_scenarios
+  alpha: 0.05
+  effect: probability_aco_cost_less_than_ga_with_half_ties
+sensitivity:
+  # 0..8 veces SMI/h, incluyendo exactamente 1x; no solo valores superiores.
+  hour_min_reference_multiplier: 0.0
+  hour_max_reference_multiplier: 8.0
+  coarse_step_reference_multiplier: 0.1
+  refinement_step_reference_multiplier: 0.01
+  primary_reference_multiplier: 1.0
+  expand_range_if_no_transition: report_no_change_within_range_before_extending
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+  objective_budget_each: 20000
+  algorithm_selection: lowest_median_normalized_cost_across_comparison_scenarios
+  route_equivalence: rotation_only_directed_cycle
+  thresholds: lower_envelope_of_all_candidate_route_costs
+  cross_evaluate_all_candidate_routes: true
+  threshold_formula: (fixed_cost_route_b-fixed_cost_route_a)/(duration_route_a-duration_route_b)
+  report: [best_at_reference, intervals_eur_per_hour, intervals_reference_multiples, ties, route_changes]
+  claim: best_among_found_candidates_not_global_optimum
+output_paths:
+  aco: results/tsp_ptv_correcciones/aco.json
+  ga_results: results/tsp_ptv_correcciones/ga
+  ga_figures: figures/tsp_ptv_correcciones/ga

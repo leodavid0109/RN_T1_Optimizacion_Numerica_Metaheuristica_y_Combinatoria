@@ -1,0 +1,219 @@
+{
+  "schema_version": 2,
+  "protocol_id": "tsp_ptv_components_smi2026_r1",
+  "status": "inputs_frozen_aco_tuning_pending",
+  "dataset": "data/datasets/spain_tsp_economic_ptv_20261209_r1",
+  "dataset_status": "frozen_ptv_components_user_accepted_tariff_assumptions",
+  "dataset_freeze_sha256": "db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f",
+  "tariff_acceptance": "data/datasets/spain_tsp_economic_ptv_20261209_r1/tariff_acceptance.yaml",
+  "cost_model": "fixed_cost_eur_plus_hour_value_times_duration_hours",
+  "fixed_matrix": "fixed_cost_eur.csv",
+  "duration_matrix": "duration_hours.csv",
+  "hour_reference_config": "configs/tsp_hour_value.yaml",
+  "hour_reference_sha256": "6db4222e81718d3fa52efec025b89a63178b5b84371e3ed2bf6017a70283b015",
+  "include_tolls": true,
+  "comparison_hour_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "historical_hour_values_secondary_only": [
+    10,
+    25,
+    50
+  ],
+  "objective_budget_each": 20000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "algorithms": [
+    "aco",
+    "ga"
+  ],
+  "baselines": [
+    "nn",
+    "nn_2opt"
+  ],
+  "aco_tuning": {
+    "hour_value_multiplier": 1.0,
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "objective_budget_each": 3000,
+    "grid": {
+      "n_ants": [
+        10,
+        30
+      ],
+      "alpha": [
+        1.0
+      ],
+      "beta": [
+        2.0,
+        5.0
+      ],
+      "rho": [
+        0.2,
+        0.5
+      ]
+    },
+    "fixed": {
+      "q": 1.0,
+      "tau0": 1.0
+    },
+    "selection": "median_final_cost_then_mean_then_lexicographic_parameters",
+    "selected_parameters": null,
+    "hour_value": 8.21826923076923
+  },
+  "ga": {
+    "population_size": 100,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.2,
+    "tournament_size": 3,
+    "elite_size": 2,
+    "crossover": "ox",
+    "mutation": "inversion"
+  },
+  "statistics": {
+    "summaries": [
+      "median",
+      "mean",
+      "sample_std",
+      "min",
+      "max",
+      "runtime"
+    ],
+    "primary_test": "mann_whitney_two_sided",
+    "correction": "holm_across_three_reference_hour_scenarios",
+    "alpha": 0.05,
+    "effect": "probability_aco_cost_less_than_ga_with_half_ties"
+  },
+  "sensitivity": {
+    "hour_min_reference_multiplier": 0.0,
+    "hour_max_reference_multiplier": 8.0,
+    "coarse_step_reference_multiplier": 0.1,
+    "refinement_step_reference_multiplier": 0.01,
+    "primary_reference_multiplier": 1.0,
+    "expand_range_if_no_transition": "report_no_change_within_range_before_extending",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "objective_budget_each": 20000,
+    "algorithm_selection": "lowest_median_normalized_cost_across_comparison_scenarios",
+    "route_equivalence": "rotation_only_directed_cycle",
+    "thresholds": "lower_envelope_of_all_candidate_route_costs",
+    "cross_evaluate_all_candidate_routes": true,
+    "threshold_formula": "(fixed_cost_route_b-fixed_cost_route_a)/(duration_route_a-duration_route_b)",
+    "report": [
+      "best_at_reference",
+      "intervals_eur_per_hour",
+      "intervals_reference_multiples",
+      "ties",
+      "route_changes"
+    ],
+    "claim": "best_among_found_candidates_not_global_optimum",
+    "hour_min": 0.0,
+    "hour_max": 65.74615384615385,
+    "coarse_step": 0.8218269230769231,
+    "refinement_step": 0.0821826923076923
+  },
+  "output_paths": {
+    "aco": "results/tsp_ptv_correcciones/aco.json",
+    "ga_results": "results/tsp_ptv_correcciones/ga",
+    "ga_figures": "figures/tsp_ptv_correcciones/ga"
+  },
+  "hour_reference": {
+    "schema_version": 1,
+    "reference_id": "es_smi_2026_nominal_hour",
+    "reference_year": 2026,
+    "consulted_on": "2026-12-08",
+    "annual_gross_eur": 17094,
+    "monthly_gross_eur": 1221,
+    "payments_per_year": 14,
+    "assumed_weekly_hours": 40,
+    "assumed_weeks_per_year": 52,
+    "conversion": "annual_gross_eur / (assumed_weekly_hours * assumed_weeks_per_year)",
+    "annual_hours_basis": "nominal_2080_not_effective_worked_hours",
+    "salary_source": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+    "salary_locator": "RD 126/2026, artículos 1 y 3.1; vigencia año 2026",
+    "weekly_hours_source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a34",
+    "weekly_hours_locator": "Estatuto de los Trabajadores, artículo 34.1",
+    "interpretation": "gross_wage_proxy_for_one_seller_time_not_general_driver_value_of_time",
+    "limitations": [
+      "Las 52 semanas son una convención del modelo; no descuentan vacaciones ni festivos.",
+      "No representa salario neto, costo laboral empresarial ni disposición a pagar por ahorrar tiempo.",
+      "El valor de 9.55 EUR/h para empleados de hogar del artículo 4.2 no se aplica al vendedor.",
+      "No se adopta un promedio para conductores particulares de otro año o población como equivalente nacional de 2026."
+    ],
+    "assumed_annual_hours": 2080.0,
+    "eur_per_hour": 8.21826923076923
+  },
+  "hour_values": [
+    4.109134615384615,
+    8.21826923076923,
+    16.43653846153846
+  ],
+  "primary_hour_value_eur_per_hour": 8.21826923076923
+}

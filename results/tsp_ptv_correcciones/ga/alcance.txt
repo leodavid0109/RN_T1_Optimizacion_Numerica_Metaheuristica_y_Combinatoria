@@ -1,0 +1,2 @@
+MODELO A PTV: importes aceptados como supuesto; certificación oficial pendiente
+Tiempos transcurridos bajo concurrencia; comparar también tiempo CPU.

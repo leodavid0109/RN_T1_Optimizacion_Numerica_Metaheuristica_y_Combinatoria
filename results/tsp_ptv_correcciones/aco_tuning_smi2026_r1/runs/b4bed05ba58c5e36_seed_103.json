@@ -1,0 +1,250 @@
+{
+  "job_id": "b4bed05ba58c5e36_seed_103",
+  "contract_sha256": "fdef47be84dd93491186e86b3891bb904f8117b0f621e71d0f886ecbe08462f0",
+  "parameters": {
+    "n_ants": 30,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.5,
+    "q": 1.0,
+    "tau0": 1.0
+  },
+  "seed": 103,
+  "budget_requested": 3000,
+  "objective_evaluations": 3000,
+  "hour_value_eur_per_hour": 8.21826923076923,
+  "best_cost_eur": 1418.5021471950847,
+  "route_indices": [
+    33,
+    43,
+    36,
+    5,
+    28,
+    18,
+    41,
+    13,
+    22,
+    14,
+    37,
+    20,
+    10,
+    29,
+    17,
+    3,
+    30,
+    2,
+    1,
+    15,
+    40,
+    42,
+    12,
+    39,
+    7,
+    16,
+    26,
+    21,
+    46,
+    38,
+    24,
+    31,
+    19,
+    44,
+    11,
+    4,
+    27,
+    23,
+    34,
+    32,
+    25,
+    9,
+    6,
+    35,
+    45,
+    0,
+    8
+  ],
+  "route_city_ids": [
+    "palencia",
+    "valladolid",
+    "segovia",
+    "avila",
+    "madrid",
+    "guadalajara",
+    "toledo",
+    "ciudad_real",
+    "jaen",
+    "cordoba",
+    "sevilla",
+    "huelva",
+    "cadiz",
+    "malaga",
+    "granada",
+    "almeria",
+    "murcia",
+    "alicante",
+    "albacete",
+    "cuenca",
+    "teruel",
+    "valencia",
+    "castellon",
+    "tarragona",
+    "barcelona",
+    "girona",
+    "lleida",
+    "huesca",
+    "zaragoza",
+    "soria",
+    "la_rioja",
+    "navarra",
+    "gipuzkoa",
+    "bizkaia",
+    "cantabria",
+    "asturias",
+    "lugo",
+    "a_coruna",
+    "pontevedra",
+    "ourense",
+    "leon",
+    "caceres",
+    "badajoz",
+    "salamanca",
+    "zamora",
+    "alava",
+    "burgos"
+  ],
+  "breakdown": {
+    "closed_route": [
+      33,
+      43,
+      36,
+      5,
+      28,
+      18,
+      41,
+      13,
+      22,
+      14,
+      37,
+      20,
+      10,
+      29,
+      17,
+      3,
+      30,
+      2,
+      1,
+      15,
+      40,
+      42,
+      12,
+      39,
+      7,
+      16,
+      26,
+      21,
+      46,
+      38,
+      24,
+      31,
+      19,
+      44,
+      11,
+      4,
+      27,
+      23,
+      34,
+      32,
+      25,
+      9,
+      6,
+      35,
+      45,
+      0,
+      8,
+      33
+    ],
+    "total_distance_km": 6915.912,
+    "total_time_hours": 77.39333333333333,
+    "seller_time_cost_eur": 636.0392499999999,
+    "toll_cost_eur": 91.9,
+    "fuel_cost_eur": 690.5628971950848,
+    "total_cost_eur": 1418.5021471950847,
+    "selected_alternative_ids": []
+  },
+  "runtime_seconds": 9.210760599999986,
+  "stop_reason": "presupuesto_agotado",
+  "convergence": [
+    {
+      "evaluations": 1,
+      "best_cost_eur": 2929.9793017109787
+    },
+    {
+      "evaluations": 4,
+      "best_cost_eur": 2804.91309334628
+    },
+    {
+      "evaluations": 6,
+      "best_cost_eur": 2785.154268652703
+    },
+    {
+      "evaluations": 7,
+      "best_cost_eur": 2661.314811028634
+    },
+    {
+      "evaluations": 11,
+      "best_cost_eur": 2629.2624207254485
+    },
+    {
+      "evaluations": 17,
+      "best_cost_eur": 2385.589380521601
+    },
+    {
+      "evaluations": 78,
+      "best_cost_eur": 2329.739896110495
+    },
+    {
+      "evaluations": 141,
+      "best_cost_eur": 2202.3576025636626
+    },
+    {
+      "evaluations": 247,
+      "best_cost_eur": 2162.1810931026134
+    },
+    {
+      "evaluations": 309,
+      "best_cost_eur": 2119.768833181798
+    },
+    {
+      "evaluations": 321,
+      "best_cost_eur": 2035.4232680969071
+    },
+    {
+      "evaluations": 322,
+      "best_cost_eur": 1955.4065686474282
+    },
+    {
+      "evaluations": 329,
+      "best_cost_eur": 1746.8296295122
+    },
+    {
+      "evaluations": 400,
+      "best_cost_eur": 1704.8911408689332
+    },
+    {
+      "evaluations": 406,
+      "best_cost_eur": 1509.6706289007484
+    },
+    {
+      "evaluations": 576,
+      "best_cost_eur": 1503.4757182518413
+    },
+    {
+      "evaluations": 636,
+      "best_cost_eur": 1426.908877085662
+    },
+    {
+      "evaluations": 1254,
+      "best_cost_eur": 1418.5021471950847
+    }
+  ]
+}

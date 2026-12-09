@@ -1,0 +1,29 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "run_count": 40,
+  "evaluations_total": 120000,
+  "unique_tuning_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "tour_arc_sums_verified": true,
+  "component_breakdowns_verified": true,
+  "all_budgets_exact": true,
+  "source_and_matrix_hashes_verified": true,
+  "selected_only_with_tuning_seeds": true,
+  "median_margin_vs_runner_up_eur": 4.428969715021822,
+  "selected_parameters": {
+    "n_ants": 30,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.2,
+    "q": 1.0,
+    "tau0": 1.0
+  },
+  "final_experiments_run": false,
+  "recovered_runs_unchanged": true,
+  "discarded_partial_computation_evaluations_unknown": true
+}

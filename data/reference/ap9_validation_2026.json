@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "review_date_local": "2026-12-08",
+  "valid_from": "2026-01-01",
+  "valid_until": "2026-12-31",
+  "vehicle_category": "ligero",
+  "profile": "EUR_CAR",
+  "tax_basis": "INCLUDING_VAT",
+  "vat_rate": "0.21",
+  "payment_method": "CREDIT_CARD",
+  "discounts": "NONE_ORDINARY_ONE_WAY",
+  "source_url": "https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf",
+  "source_local_path": "data/raw/ptv_toll_pilot/ap9_prueba_1/official_review/ministerio_ap9_2026.pdf",
+  "source_sha256": "db30ec2a1d61f226d22354663e6d0408693e3a9994f4a310578ca70b441be006",
+  "operator_tariff_url": "https://www.audasa.es/wp-content/uploads/pdf/tarifas/2026/Tarifas-20260101.pdf",
+  "operator_tariff_page": 2,
+  "operator_calculator_url": "https://www.audasa.es/la-autopista/tarifas-y-descuentos/",
+  "operator_calculator_status": "NOT_OBTAINED_LOCAL_TIMEOUT_AND_BROWSER_ERR_NETWORK_CHANGED",
+  "legal_source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-12422",
+  "legal_locator": "Exposición, Quinto; régimen de recorridos internos y tramos contiguos",
+  "legal_interpretation": "La gratuidad interna de Santiago no se extiende automáticamente a viajes que usan otros tramos contiguos. Esta regla no confirma por sí sola la suma de bloques PTV para un viaje concreto.",
+  "mapping_scope": "Importes de filas oficiales. Los alias Norte/Sur son emparejamientos analíticos explícitos, pendientes de confirmar para viajes completos y sus accesos; no proceden literalmente del PDF.",
+  "fares": [
+    {"tariff_id": "coruna_macenda", "official_row": "A Coruña o A Barcala - Macenda", "gross_eur": "2.45", "source_page": 1, "ptv_endpoints": ["A Coruña/A Barcala", "Macenda"], "conditional_santiago": false},
+    {"tariff_id": "pontevedra_vigo", "official_row": "Pontevedra - Vigo / Puxeiros", "gross_eur": "5.05", "source_page": 2, "ptv_endpoints": ["Pontevedra Sur", "Vigo/Puxeiros"], "conditional_santiago": false},
+    {"tariff_id": "santiago_santiago", "official_row": "Santiago - Santiago", "gross_eur": "4.55", "source_page": 1, "ptv_endpoints": ["Santiago Norte", "Santiago Sur"], "conditional_santiago": true},
+    {"tariff_id": "santiago_pontevedra", "official_row": "Santiago - Pontevedra", "gross_eur": "7.55", "source_page": 1, "ptv_endpoints": ["Santiago Sur", "Pontevedra Norte"], "conditional_santiago": false},
+    {"tariff_id": "puxeiros_tui", "official_row": "Puxeiros - Tui", "gross_eur": "3.55", "source_page": 2, "ptv_endpoints": ["Puxeiros", "Tui"], "conditional_santiago": false},
+    {"tariff_id": "macenda_santiago", "official_row": "Macenda - Santiago", "gross_eur": "7.90", "source_page": 1, "ptv_endpoints": ["Macenda", "Santiago Norte"], "conditional_santiago": false},
+    {"tariff_id": "coruna_santiago", "official_row": "A Coruña o A Barcala - Santiago", "gross_eur": "8.80", "source_page": 1, "ptv_endpoints": ["A Coruña/A Barcala", "Santiago Norte"], "conditional_santiago": false}
+  ]
+}

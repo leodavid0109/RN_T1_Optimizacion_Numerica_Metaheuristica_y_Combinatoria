@@ -1,14 +1,12 @@
-"""Carga offline de la instancia económica nacional (matrices del 13-10-2026) como un ``TSPProblem``.
+"""Carga offline de componentes económicos y construcción de C(v) en memoria.
 
-El paquete ``data/datasets/spain_tsp_economic_20261013`` publica el costo total por arco dirigido para
-tres valores de la hora (``model_a_v{10,25,50}_eur.csv``). Esas matrices son ``v*T + peaje + combustible``;
-sus componentes están en ``toll_components.csv``. Cargar los componentes (y no solo la matriz de un ``v``)
-permite estudiar cualquier valor de la hora sin perder el desglose por ruta. Para los valores publicados el
-cargador comprueba que el costo reconstruido coincida con la matriz publicada.
+El paquete PTV congela combustible+peaje y duración por separado, con hashes
+y correspondencia con el desglose por arco. Su referencia horaria pertenece
+al protocolo, no a los datos. Los importes PTV son supuestos aceptados.
 
-ADVERTENCIA de alcance: los peajes del paquete son EXPERIMENTALES (no son un tarifario verificado). En
-2162 arcos hay 1136 con proxy sin calibrar (0,14145 EUR por km de tramo de peaje), 1020 con cero asumido
-desde ORS y solo 6 con inferencia oficial. Todo resultado debe declarar ese alcance.
+Se conserva la carga del histórico ORS de octubre y la comprobación contra
+sus matrices publicadas v=10,25,50. Esos peajes históricos mezclan proxies,
+ceros asumidos e inferencias; no se transfieren a la nueva instancia PTV.
 """
 from __future__ import annotations
 
@@ -19,6 +17,7 @@ import numpy as np
 
 from .cities import load_city_catalog
 from .problem import TSPProblem
+from .ptv_economic_bundle import load_component_matrices, verify_freeze
 
 DEFAULT_DATASET = "data/datasets/spain_tsp_economic_20261013"
 PUBLISHED_HOUR_VALUES = (10, 25, 50)
@@ -34,6 +33,19 @@ def load_economic_problem(
 ) -> TSPProblem:
     """Construye el problema dirigido de 47 ciudades con los componentes del paquete económico."""
     root = Path(dataset_dir)
+    if (root / 'freeze.json').is_file():
+        # La nueva instancia usa componentes sellados para cualquier v, sin CSV de costo por v.
+        if verify:
+            verify_freeze(root, include_geometries=False)
+        cities = load_city_catalog(root / 'cities.csv')
+        _, matrices, _ = load_component_matrices(root)
+        problem = TSPProblem(cities, matrices['distance_km'], matrices['duration_hours'],
+                             matrices['toll_eur_base'] if include_tolls else np.zeros((len(cities), len(cities))),
+                             matrices['fuel_eur'], hour_value)
+        problem.model_name = 'model_a_ptv_accepted_assumptions' if include_tolls else 'baseline_ptv_sin_peajes'
+        problem.scope = ('MODELO A PTV: importes aceptados como supuesto; certificación oficial pendiente'
+                         if include_tolls else SCOPE_WITHOUT_TOLLS)
+        return problem
     cities = load_city_catalog(root / "cities.csv")
     n = len(cities)
     index = {city.city_id: i for i, city in enumerate(cities)}

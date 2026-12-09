@@ -13,7 +13,7 @@ Universidad Nacional de Colombia · Facultad de Minas · semestre 2026-02
 
 El trabajo tiene dos partes. En la primera comparamos descenso por gradiente (GD), algoritmo evolutivo (EA), optimización por enjambre de partículas (PSO) y evolución diferencial (DE) en Rosenbrock y Rastrigin. En la segunda formulamos un TSP dirigido sobre 47 capitales provinciales de España peninsular y evaluamos ACO sobre costos por carretera.
 
-El análisis TSP distingue el baseline publicado sin peajes del **Modelo A experimental**, que combina tiempo, combustible y peajes asumidos o estimados. El paquete económico no es un tarifario nacional certificado. Este snapshot no contiene implementación ni resultados de GA; no se atribuyen resultados de GA a ACO.
+El análisis TSP distingue el baseline publicado sin peajes del **Modelo A experimental**, que combina tiempo, combustible y peajes asumidos o estimados. El paquete económico no es un tarifario nacional certificado. Los resultados históricos de GA y ACO tienen presupuestos diferentes; la comparación nueva sobre componentes PTV ya se ejecutó con semillas y presupuesto comunes.
 
 ## Contenido del repositorio
 
@@ -69,9 +69,20 @@ python -m experiments.reproduce_all --verify-only
 
 También puede ejecutarse una sola parte con `--part 1` o `--part 2`. Si el directorio predeterminado de salida ya existe, el proceso se detiene; use `--output-dir results/reproducible_run_2` para conservar la ejecución anterior. La duración completa depende del equipo y del entorno; no se fija una estimación no medida.
 
-La reproducción produce los resultados de los algoritmos implementados. **No genera resultados de GA**, pues no se encontró una implementación GA en esta versión del repositorio.
+El orquestador histórico no ejecuta GA. Su experimento independiente está en
+`experiments.tsp_ga_experiment`; GA y ACO aceptan ahora el contrato común mediante
+`--protocol configs/tsp_protocol.yaml`. Los componentes PTV están congelados
+con los supuestos tarifarios aceptados y ACO ya tiene parámetros elegidos
+con semillas separadas. La comparación final común ya está guardada;
+la revisión oficial de tarifas queda documentada.
 
 ## Resultados principales
+
+Preparación de las correcciones de Parte 2: [protocolo común](docs/decisiones.md#protocolo-común-de-correcciones-de-parte-2-2026-12-08)
+y [alternativas de peajes sin tarjeta](docs/tsp_alternativas_peajes.md). La preparación offline
+del piloto no consulta proveedores ni reemplaza las matrices publicadas.
+El [piloto PTV de una ruta ORS](docs/tsp_piloto_ptv.md) está preparado para
+probarse con una clave local; guarda ambas geometrías y sus respuestas por separado.
 
 ### Parte 1
 
@@ -137,3 +148,71 @@ python -m pytest
 ```
 
 Las pruebas verifican algoritmos, contratos, matrices, publicación de los datos y persistencia. La adquisición de datos de proveedor se mantiene separada de la reproducción de experimentos.
+
+## Adquisición PTV por extremos
+
+La [guía de extracción y procedencia de tarifas PTV](docs/tsp_extraccion_ptv.md)
+documenta la colección de 2.162 rutas dirigidas, geometrías GeoJSON y peajes con
+IVA, en 22 lotes reanudables. `experiments.tsp_ptv_routes` prepara sin red por
+defecto e importa consultas compatibles ya recibidas; solo `--execute` consulta
+la API. Conserva respuestas e intentos, limita el consumo y no sustituye las
+matrices históricas. Configuración: [tsp_ptv_routes.yaml](configs/tsp_ptv_routes.yaml).
+
+La instancia PTV revisada tiene un [paquete económico de componentes congelados](docs/tsp_extraccion_ptv.md):
+`fixed_cost_eur.csv` (combustible + peaje con IVA) y `duration_hours.csv`.
+Cada experimento calcula `C(v) = costo_fijo + v * duración`, sin regenerar datos.
+El [protocolo común](configs/tsp_protocol.yaml) apunta a ese paquete local y
+centra la comparación en 0,5x, 1x y 2x de la [referencia SMI 2026](configs/tsp_hour_value.yaml).
+Los históricos ORS permanecen intactos; el ajuste ACO y las 180 corridas
+finales comunes están completos. Los peajes se aceptan como supuesto experimental,
+con revisión oficial pendiente, según [el acuerdo registrado](configs/tsp_ptv_acceptance.yaml).
+
+El ajuste a la referencia salarial eligió `n_ants=30`, `alpha=1`, `beta=2`,
+`rho=0.2`, `q=tau0=1`, mediante 40 corridas completas (semillas 100–104,
+3.000 evaluaciones cada una). La mediana elegida fue 1.370,54 EUR; se
+conservan clasificación, convergencia, código y selección sellada en
+`results/tsp_ptv_correcciones/aco_tuning_smi2026_r1/`. El protocolo ya
+guarda estos parámetros; [detalles e interpretación](docs/decisiones.md).
+
+La comparación final conserva 30 semillas por algoritmo y escenario, con
+20.000 evaluaciones de búsqueda por corrida (3.600.000 en ACO/GA), más
+seis referencias NN y NN+2-opt. ACO obtuvo menores medianas de costo
+que GA en los tres escenarios; GA consumió mucho menos tiempo CPU.
+Los resultados y figuras están en
+`results/tsp_ptv_correcciones/final_smi2026_r1/comparison/`.
+La misma candidata gana al revaluar los 149 tours encontrados en los
+tres valores estudiados: 1.327,88 EUR en la referencia salarial. Eso
+no prueba que la ruta permanezca igual fuera de esos tres valores ni
+certifica óptimo global. El barrido de sensibilidad no se ha ejecutado.
+
+La revisión algebraica posterior de las 149 candidatas sí quedó completada:
+la mejor ruta cambia a 0,60931416 y 16,90376645 EUR/h, con empates en
+los límites. La candidata de la referencia salarial se mantiene entre
+ambos valores. El informe y las pruebas documentadas están en
+`results/tsp_ptv_correcciones/hour_value_candidates_smi2026_r1/study.html`;
+[metodología y evidencia](docs/decisiones.md). No se ejecutaron nuevas
+corridas para ese cálculo: estos intervalos describen el conjunto encontrado, no un
+certificado de óptimo global.
+
+El refinamiento posterior con ACO también está completo: 30 semillas
+por cada una de cuatro horas cercanas a los umbrales, con 20.000
+evaluaciones por corrida (120 corridas y 2.400.000 evaluaciones).
+Añadió 67 tours únicos, ampliando el conjunto a 216. Ninguno mejora
+la envolvente anterior: se conservan los umbrales de 0,60931416 y
+16,90376645 EUR/h y la candidata de la referencia salarial, con
+1.327,88 EUR. Se aprobaron 22 pruebas automatizadas y se verificaron
+las semillas, presupuestos, recorridos y fuentes congeladas.
+El [informe del refinamiento](results/tsp_ptv_correcciones/threshold_refinement_smi2026_r1/stability/review.html)
+conserva las corridas y la evidencia. Es una búsqueda exploratoria
+posterior al estudio inicial; sus resultados permanecen separados
+de la comparación final ACO–GA y no certifican óptimo global.
+
+El [informe Word](docs/Informe_Trabajo1.docx) y el [blog](docs/index.html#tsp-resultados-actualizados)
+ya integran la comparación final, los intervalos, el refinamiento y la ruta
+recomendada desde Madrid. Incluyen el desglose económico, el mapa con los
+47 arcos PTV y la evidencia de las 22 pruebas. Los
+[recorridos ganadores](docs/assets/tsp_ptv_20261209/winning_routes.json) y el
+[paquete de evidencia](docs/assets/tsp_ptv_20261209/evidence.zip) están
+disponibles dentro de la carpeta del sitio. Ambos formatos se regeneran
+con `python -m informe.build_informe_trabajo1 --blog`; véase la
+[guía de generación y verificación](informe/README.md).

@@ -1,0 +1,4 @@
+scenario,hour_value_eur_per_hour,mann_whitney_u_aco,p_two_sided,probability_aco_lower_cost_half_ties,test_method,p_holm_three_scenarios,reject_equal_distribution_at_005
+0,4.109134615384615,0.0,2.392067655230853e-11,1.0,two-sided asymptotic with tie and continuity corrections; unpaired,7.176202965692559e-11,True
+1,8.21826923076923,34.0,7.772235722479302e-10,0.9622222222222222,two-sided asymptotic with tie and continuity corrections; unpaired,1.1114825816811001e-09,True
+2,16.43653846153846,30.0,5.557412908405501e-10,0.9666666666666667,two-sided asymptotic with tie and continuity corrections; unpaired,1.1114825816811001e-09,True

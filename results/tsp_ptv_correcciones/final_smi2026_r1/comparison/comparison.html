@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Comparación final ACO y GA</title>
+<style>body{font:16px/1.5 system-ui;max-width:1250px;margin:35px auto;padding:0 20px;color:#203343}table{border-collapse:collapse;font-size:14px;width:100%}td,th{padding:9px;border-bottom:1px solid #ccc;text-align:right}img{width:100%}.scroll{overflow:auto}code{overflow-wrap:anywhere}</style>
+<h1>Comparación final ACO y GA</h1>
+<p>180 corridas completas: 30 semillas (0–29) × tres valores de hora × dos algoritmos.
+20.000 evaluaciones cada una, total 3.600.000; seis referencias adicionales con consumo real informado.
+ACO usa la selección previa; GA conserva sus parámetros versionados. Datos y peajes aceptados sin cambios.</p>
+<h2>Costos finales y tiempo CPU</h2><div class="scroll"><table><thead><tr><th>EUR/h</th><th>Método</th><th>n</th><th>Mediana €</th><th>Media €</th><th>Desv. €</th><th>Mín. €</th><th>Máx. €</th><th>CPU mediana s</th><th>NN+2-opt €</th></tr></thead><tbody><tr><td>4.1091</td><td>ACO</td><td>30</td><td>1037.5203</td><td>1035.1998</td><td>5.5296</td><td>1022.8262</td><td>1048.2012</td><td>87.7500</td><td>1029.0150</td></tr><tr><td>4.1091</td><td>GA</td><td>30</td><td>1138.8293</td><td>1134.7932</td><td>40.5371</td><td>1071.2829</td><td>1255.7981</td><td>3.8438</td><td>1029.0150</td></tr><tr><td>8.2183</td><td>ACO</td><td>30</td><td>1357.9349</td><td>1361.4848</td><td>10.5165</td><td>1341.7517</td><td>1391.9419</td><td>86.4609</td><td>1337.2973</td></tr><tr><td>8.2183</td><td>GA</td><td>30</td><td>1451.5413</td><td>1459.8484</td><td>62.0893</td><td>1362.0787</td><td>1575.7868</td><td>3.7734</td><td>1337.2973</td></tr><tr><td>16.4365</td><td>ACO</td><td>30</td><td>1985.2041</td><td>1986.2170</td><td>18.2103</td><td>1938.5359</td><td>2023.9245</td><td>85.9141</td><td>1949.9223</td></tr><tr><td>16.4365</td><td>GA</td><td>30</td><td>2117.3751</td><td>2116.4864</td><td>61.8829</td><td>1969.4912</td><td>2253.9482</td><td>3.8906</td><td>1949.9223</td></tr></tbody></table></div><img src="performance.png" alt="Convergencia e IQR y costos finales para cada valor de la hora">
+<h2>Pruebas y efecto</h2><div class="scroll"><table><thead><tr><th>EUR/h</th><th>p bilateral</th><th>p ajustado Holm</th><th>P(ACO menor costo) + ½ empates</th></tr></thead><tbody><tr><td>4.1091</td><td>2.39207e-11</td><td>7.1762e-11</td><td>1.0000</td></tr><tr><td>8.2183</td><td>7.77224e-10</td><td>1.11148e-09</td><td>0.9622</td></tr><tr><td>16.4365</td><td>5.55741e-10</td><td>1.11148e-09</td><td>0.9667</td></tr></tbody></table></div><p>Mann–Whitney bilateral no pareado, aproximación asintótica con corrección de empates y continuidad.
+Holm sobre los tres escenarios. Los números de semilla comunes no emparejan trayectorias de generadores distintos.
+Para rangos y empates se usan ocho decimales de EUR, evitando diferencias ~1e-13 por rotaciones y orden de suma;
+los costos originales y sus resúmenes se conservan sin ese redondeo.
+La probabilidad se estima sobre los 900 pares de costos de cada escenario. Menor costo es mejor; 0,5 indica equilibrio.</p>
+<h2>Referencias deterministas</h2><div class="scroll"><table><thead><tr><th>EUR/h</th><th>Referencia</th><th>Costo €</th><th>Evaluaciones reales</th><th>Máximo</th></tr></thead><tbody><tr><td>4.1091</td><td>nn</td><td>1157.7836</td><td>47</td><td>20000</td></tr><tr><td>4.1091</td><td>nn_2opt</td><td>1029.0150</td><td>20000</td><td>20000</td></tr><tr><td>8.2183</td><td>nn</td><td>1447.0079</td><td>47</td><td>20000</td></tr><tr><td>8.2183</td><td>nn_2opt</td><td>1337.2973</td><td>20000</td><td>20000</td></tr><tr><td>16.4365</td><td>nn</td><td>2097.2328</td><td>47</td><td>20000</td></tr><tr><td>16.4365</td><td>nn_2opt</td><td>1949.9223</td><td>20000</td><td>20000</td></tr></tbody></table></div><p>NN recorre todos los inicios y no rellena el presupuesto.
+NN+2-opt respeta el máximo disponible; los seis resultados no se incluyen como 30 réplicas ni en las pruebas ACO–GA.</p>
+<p>En la referencia salarial, los mejores costos nativos son ACO 1341.7517 EUR,
+GA 1362.0787 EUR y NN+2-opt 1337.2973 EUR.
+La selección posterior entre ACO y GA no implica que el elegido domine las referencias.
+La ruta recomendada debe considerar también esas candidatas; el menor costo encontrado se revalúa sobre todo el conjunto.</p>
+<h2>Tiempos</h2><img src="runtime_cpu.png" alt="Distribuciones de tiempo CPU">
+<p>Se usaron procesos concurrentes y un hilo numérico por proceso. Los tiempos transcurridos no son una comparación
+aislada de latencia; se conservan por corrida y se compara el tiempo CPU. Las semillas, matrices y conteos no dependen de la concurrencia.
+Se detectaron 8 corridas con tiempo transcurrido mayor que diez veces el CPU,
+compatible con pausas prolongadas cuya causa no se confirmó. Se mantuvieron esos resultados y sus tiempos originales;
+no se excluyeron semillas ni se alteró el análisis de costos.</p>
+<h2>Candidatas para el valor de la hora</h2><p>Algoritmo elegido por el criterio normalizado del protocolo para el estudio posterior:
+<strong>ACO</strong>. No se ejecutó el barrido de sensibilidad.</p>
+<p>Entre 149 tours distintos encontrados, revaluados bajo cada escenario,
+el menor costo conocido a la referencia de 8.21826923 EUR/h es
+1327.8781 EUR. Duración 74.2375 h,
+combustible 660.6643 EUR y peajes 57.1100 EUR.</p>
+<details><summary>Tour candidato cerrado en la referencia</summary><p>alava → bizkaia → cantabria → asturias → lugo → a_coruna → pontevedra → ourense → zamora → salamanca → avila → segovia → valladolid → palencia → burgos → leon → caceres → badajoz → sevilla → huelva → cadiz → cordoba → jaen → granada → malaga → almeria → murcia → alicante → valencia → castellon → tarragona → girona → barcelona → lleida → huesca → zaragoza → teruel → cuenca → albacete → ciudad_real → toledo → madrid → guadalajara → soria → la_rioja → navarra → gipuzkoa → alava</p></details>
+<p>Estos son resultados de búsqueda sobre una ruta PTV por par, no un certificado de óptimo global ni una comparación
+de alternativas rápidas/libres entre los mismos extremos. La revisión oficial de tarifas sigue pendiente por acuerdo.</p>
+<p><a href="comparison.json">Comparación completa</a> · <a href="runs.csv">Corridas y desglose</a> ·
+<a href="statistical_tests.csv">Pruebas estadísticas</a> · <a href="candidate_routes.json">Rutas candidatas</a> ·
+<a href="../audit.json">Auditoría de ejecución</a></p></html>

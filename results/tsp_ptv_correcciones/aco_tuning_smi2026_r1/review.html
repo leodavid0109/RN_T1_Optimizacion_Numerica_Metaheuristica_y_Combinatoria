@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Ajuste ACO</title>
+<style>body{font:16px/1.5 system-ui;max-width:1200px;margin:35px auto;padding:0 20px;color:#203343}table{border-collapse:collapse}th,td{padding:9px;border-bottom:1px solid #ccc;text-align:right}tbody tr:first-child{background:#e3f1e8}img{width:100%}</style>
+<h1>Ajuste ACO a la referencia SMI 2026</h1>
+<p>v = 8.218269230769 EUR/h; ocho configuraciones, semillas 100–104,
+3.000 evaluaciones por corrida: 40 corridas y 120.000 evaluaciones completas de tour.</p>
+<p>Elegidos: <code>{&quot;n_ants&quot;: 30, &quot;alpha&quot;: 1.0, &quot;beta&quot;: 2.0, &quot;rho&quot;: 0.2, &quot;q&quot;: 1.0, &quot;tau0&quot;: 1.0}</code>. Criterio fijado antes de ejecutar: menor mediana;
+desempate por media y después por (n_ants, alpha, beta, rho). Q=tau0=1 en toda la malla.</p>
+<table><thead><tr><th>Puesto</th><th>Hormigas</th><th>α</th><th>β</th><th>ρ</th><th>Mediana €</th><th>Media €</th><th>Desv. muestral €</th><th>Mínimo €</th><th>Máximo €</th></tr></thead><tbody><tr><td>1</td><td>30</td><td>1.0</td><td>2.0</td><td>0.2</td><td>1370.5429</td><td>1378.0287</td><td>18.7113</td><td>1358.0867</td><td>1400.4519</td></tr><tr><td>2</td><td>10</td><td>1.0</td><td>2.0</td><td>0.2</td><td>1374.9719</td><td>1375.4336</td><td>28.6878</td><td>1346.3306</td><td>1416.5840</td></tr><tr><td>3</td><td>30</td><td>1.0</td><td>5.0</td><td>0.5</td><td>1377.4142</td><td>1382.8059</td><td>17.8833</td><td>1359.5970</td><td>1404.3086</td></tr><tr><td>4</td><td>30</td><td>1.0</td><td>5.0</td><td>0.2</td><td>1380.1677</td><td>1383.5931</td><td>9.2639</td><td>1373.8799</td><td>1395.4941</td></tr><tr><td>5</td><td>10</td><td>1.0</td><td>5.0</td><td>0.2</td><td>1394.6329</td><td>1395.6427</td><td>11.6573</td><td>1383.2249</td><td>1411.9694</td></tr><tr><td>6</td><td>30</td><td>1.0</td><td>2.0</td><td>0.5</td><td>1407.7410</td><td>1410.6921</td><td>11.7310</td><td>1397.7143</td><td>1426.5705</td></tr><tr><td>7</td><td>10</td><td>1.0</td><td>5.0</td><td>0.5</td><td>1417.3366</td><td>1417.1640</td><td>15.3124</td><td>1396.8396</td><td>1439.1742</td></tr><tr><td>8</td><td>10</td><td>1.0</td><td>2.0</td><td>0.5</td><td>1453.8969</td><td>1455.7890</td><td>30.2426</td><td>1427.7089</td><td>1502.4558</td></tr></tbody></table>
+<p>Diferencia de medianas frente a la segunda configuración: 4.4290 EUR.
+Las cinco semillas sirven para ajustar; no demuestran superioridad estadística o un óptimo global.</p>
+<img src="tuning_review.png" alt="Distribución de costos finales y convergencia por evaluaciones">
+<p>Verificados tours cerrados de 47 arcos, desglose, suma independiente de costos, presupuesto exacto,
+semillas separadas y hashes. Se conservan todos los resultados, el protocolo anterior, versiones, estado Git
+y copia del código. Las semillas finales 0–29 no se utilizaron. Los peajes conservan los supuestos aceptados.</p>
+<p>Hubo una interrupción después de 20 corridas guardadas, recuperadas sin cambios. Las 120.000 evaluaciones corresponden a las 40 corridas completas; puede haber trabajo parcial descartado de la corrida interrumpida cuyo contador no quedó persistido.</p>
+<p><a href="ranking.csv">Clasificación</a> · <a href="summary.json">Resultados completos</a> ·
+<a href="review.json">Auditoría</a> · <a href="protocol_before.yaml">Protocolo antes del ajuste</a> ·
+<a href="provenance.json">Procedencia de la ejecución</a></p></html>

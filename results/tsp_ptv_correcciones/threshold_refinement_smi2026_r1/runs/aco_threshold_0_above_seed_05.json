@@ -1,0 +1,345 @@
+{
+  "job_id": "aco_threshold_0_above_seed_05",
+  "role": "final",
+  "algorithm": "aco",
+  "phase": "threshold_neighborhood",
+  "scenario": 1,
+  "probe_label": "threshold_0_above",
+  "hour_value_eur_per_hour": 0.6914968560739823,
+  "seed": 5,
+  "parameters": {
+    "n_ants": 30,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.2,
+    "q": 1.0,
+    "tau0": 1.0
+  },
+  "budget_requested": 20000,
+  "contract_sha256": "81a23cb0290d9e0d07e02c4e48eb70f51da4318f04a9e26aea690c3d76f5a556",
+  "execution_session": "20261209T190823486432Z",
+  "concurrent_workers": 8,
+  "objective_evaluations": 20000,
+  "stop_reason": "presupuesto_agotado",
+  "best_cost_eur": 785.3169548399287,
+  "route_indices": [
+    10,
+    14,
+    22,
+    17,
+    29,
+    3,
+    30,
+    2,
+    42,
+    12,
+    39,
+    16,
+    7,
+    26,
+    21,
+    46,
+    40,
+    15,
+    1,
+    13,
+    41,
+    28,
+    18,
+    38,
+    24,
+    31,
+    19,
+    44,
+    11,
+    4,
+    27,
+    32,
+    34,
+    23,
+    25,
+    45,
+    35,
+    5,
+    36,
+    43,
+    33,
+    8,
+    0,
+    9,
+    6,
+    20,
+    37
+  ],
+  "tour_city_ids": [
+    "cadiz",
+    "cordoba",
+    "jaen",
+    "granada",
+    "malaga",
+    "almeria",
+    "murcia",
+    "alicante",
+    "valencia",
+    "castellon",
+    "tarragona",
+    "girona",
+    "barcelona",
+    "lleida",
+    "huesca",
+    "zaragoza",
+    "teruel",
+    "cuenca",
+    "albacete",
+    "ciudad_real",
+    "toledo",
+    "madrid",
+    "guadalajara",
+    "soria",
+    "la_rioja",
+    "navarra",
+    "gipuzkoa",
+    "bizkaia",
+    "cantabria",
+    "asturias",
+    "lugo",
+    "ourense",
+    "pontevedra",
+    "a_coruna",
+    "leon",
+    "zamora",
+    "salamanca",
+    "avila",
+    "segovia",
+    "valladolid",
+    "palencia",
+    "burgos",
+    "alava",
+    "caceres",
+    "badajoz",
+    "huelva",
+    "sevilla"
+  ],
+  "closed_tour_city_ids": [
+    "cadiz",
+    "cordoba",
+    "jaen",
+    "granada",
+    "malaga",
+    "almeria",
+    "murcia",
+    "alicante",
+    "valencia",
+    "castellon",
+    "tarragona",
+    "girona",
+    "barcelona",
+    "lleida",
+    "huesca",
+    "zaragoza",
+    "teruel",
+    "cuenca",
+    "albacete",
+    "ciudad_real",
+    "toledo",
+    "madrid",
+    "guadalajara",
+    "soria",
+    "la_rioja",
+    "navarra",
+    "gipuzkoa",
+    "bizkaia",
+    "cantabria",
+    "asturias",
+    "lugo",
+    "ourense",
+    "pontevedra",
+    "a_coruna",
+    "leon",
+    "zamora",
+    "salamanca",
+    "avila",
+    "segovia",
+    "valladolid",
+    "palencia",
+    "burgos",
+    "alava",
+    "caceres",
+    "badajoz",
+    "huelva",
+    "sevilla",
+    "cadiz"
+  ],
+  "breakdown": {
+    "closed_route": [
+      10,
+      14,
+      22,
+      17,
+      29,
+      3,
+      30,
+      2,
+      42,
+      12,
+      39,
+      16,
+      7,
+      26,
+      21,
+      46,
+      40,
+      15,
+      1,
+      13,
+      41,
+      28,
+      18,
+      38,
+      24,
+      31,
+      19,
+      44,
+      11,
+      4,
+      27,
+      32,
+      34,
+      23,
+      25,
+      45,
+      35,
+      5,
+      36,
+      43,
+      33,
+      8,
+      0,
+      9,
+      6,
+      20,
+      37,
+      10
+    ],
+    "total_distance_km": 6788.421,
+    "total_time_hours": 76.40555555555555,
+    "seller_time_cost_eur": 52.83420145325265,
+    "toll_cost_eur": 54.64999999999999,
+    "fuel_cost_eur": 677.832753386676,
+    "total_cost_eur": 785.3169548399287,
+    "selected_alternative_ids": []
+  },
+  "runtime_seconds": 92.65295650000189,
+  "runtime_cpu_seconds": 89.953125,
+  "worker_pid": 19284,
+  "convergence": [
+    {
+      "evaluations": 1,
+      "best_cost_eur": 1945.5435221268106
+    },
+    {
+      "evaluations": 2,
+      "best_cost_eur": 1547.3450220791997
+    },
+    {
+      "evaluations": 4,
+      "best_cost_eur": 1473.807062625515
+    },
+    {
+      "evaluations": 47,
+      "best_cost_eur": 1432.932013808173
+    },
+    {
+      "evaluations": 148,
+      "best_cost_eur": 1373.1939630946026
+    },
+    {
+      "evaluations": 164,
+      "best_cost_eur": 1226.8341125580812
+    },
+    {
+      "evaluations": 210,
+      "best_cost_eur": 1219.6986810594517
+    },
+    {
+      "evaluations": 414,
+      "best_cost_eur": 1188.6905271851524
+    },
+    {
+      "evaluations": 663,
+      "best_cost_eur": 1143.6225807494043
+    },
+    {
+      "evaluations": 668,
+      "best_cost_eur": 1129.9749275697611
+    },
+    {
+      "evaluations": 700,
+      "best_cost_eur": 1056.4961949865544
+    },
+    {
+      "evaluations": 734,
+      "best_cost_eur": 1050.6660963238483
+    },
+    {
+      "evaluations": 784,
+      "best_cost_eur": 1047.7003125931317
+    },
+    {
+      "evaluations": 882,
+      "best_cost_eur": 982.9874278970694
+    },
+    {
+      "evaluations": 930,
+      "best_cost_eur": 948.456770386864
+    },
+    {
+      "evaluations": 964,
+      "best_cost_eur": 944.6437304072838
+    },
+    {
+      "evaluations": 997,
+      "best_cost_eur": 940.4704452086135
+    },
+    {
+      "evaluations": 1052,
+      "best_cost_eur": 938.3485222602603
+    },
+    {
+      "evaluations": 1059,
+      "best_cost_eur": 934.9962768623597
+    },
+    {
+      "evaluations": 1084,
+      "best_cost_eur": 934.2583211285785
+    },
+    {
+      "evaluations": 1088,
+      "best_cost_eur": 884.8261172416577
+    },
+    {
+      "evaluations": 1333,
+      "best_cost_eur": 883.1166366069436
+    },
+    {
+      "evaluations": 1336,
+      "best_cost_eur": 847.1700435963869
+    },
+    {
+      "evaluations": 1662,
+      "best_cost_eur": 798.8225142006623
+    },
+    {
+      "evaluations": 3299,
+      "best_cost_eur": 793.2895416784374
+    },
+    {
+      "evaluations": 3717,
+      "best_cost_eur": 787.3847560610411
+    },
+    {
+      "evaluations": 9939,
+      "best_cost_eur": 785.3169548399287
+    }
+  ]
+}

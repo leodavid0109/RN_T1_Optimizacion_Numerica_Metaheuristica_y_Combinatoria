@@ -1,0 +1,3752 @@
+{
+  "schema_version": 1,
+  "status": "THRESHOLD_REFINEMENT_ANALYZED",
+  "search_runs": 120,
+  "search_evaluations": 2400000,
+  "old_candidate_count": 149,
+  "expanded_candidate_count": 216,
+  "new_unique_routes": 67,
+  "new_candidate_ids": [
+    "00fdff169137b58bd2cb7aa3dde9a378307da257e1f889a0f1f2d227a60fbb0b",
+    "0413cd6466bae1fd0f3199002b4a2f9ddc4f97da35ab0e8b51a01de658d1845c",
+    "0f1d04e5fdfb53a1b70d4e75db8a485d9e08c04b3bb7be94b107e1dd1aa81195",
+    "1054e265a1f418b3d054e5cc40c4bfc25d07946c2334a629ea41b68d1eb2c5a8",
+    "113570ddd3ed19a47212c8e8418e52134f420ed83a95b86546eec96ae6419ad1",
+    "16d711d26cd6f068bc027ef995dc02462d00c316acbaacf64096f435741334d8",
+    "1d89b708116dd9304d13b815b6af0bb592a7f7ba277a1d8dfb8bc5aab2ef27f8",
+    "1fb3a2713fb2d95000a61a76f6cf1542dddf961f9b87d44fe9ad09c66e90198e",
+    "2a5cf3f79b4c1944ebb98dcb15de01271ff5439c70ce0827a57a00d8218ec1b4",
+    "3420b5628f90259ddfc4605035f9c411aeb9d7ba1a229926af324563bfa3c278",
+    "3537f36a0bbd1779f27ef13e61ca3a65a53928e803243b67bd9dec918f519661",
+    "39c9a290d10e8d186edd4f823e171e3e6f9da0e4ea9ff861dde0443205277e45",
+    "3a052579c6caad53009a088c1a416f1f7781d2a5f5a1d25c738467d01fe57898",
+    "3c4d4361237ee9d550942637f675deab1fec50f9b922c36296dfb836e311bfe2",
+    "3fd6a5aa9fcb14a0e7033cee1645961621fee53172fc6edf0cf566b1f86d789f",
+    "4372af86732096ce41f8c3a053e46ad31831d5188469a12982daa391826639ea",
+    "4386856c171cad4da4f26b52513e91693b8661268535cf5d325d952ec64662ad",
+    "48521d73e5809a6aa9f5f9c0dc050086a3ace7a4c08c84ed61d43c7fccf20598",
+    "4cfa7b01e27ec46ba5e64a392ebb3ce81da0d88159d96228aa1561ff4ab12b59",
+    "4d68decdd5ab4714becf011fb3ec5dedd10c39b3289e57ed6407971260edcb73",
+    "4ee00b37e132e6764e93472b44f4198ff3201f15cb0cde20632838937e7dc433",
+    "545e242b4246668fcd7d3354becac6ced5bf5f0b0a09051fd1eac15d81aa40b8",
+    "5936d1b8550ea61d736f5e95d0709c9d14a125a9c4ae4e33c64863d1dbd12625",
+    "5d4f4a6dbe43ed5f76a94553c2736d9e7ad8dcbbc507c044c2de391b10fab6ad",
+    "5e8f409747eacf588ec6bd546ef15e75eaa6c8da97313d246d6419dd468400aa",
+    "61ccbfac40a7ad9a9b731c01f883c43f916d17cab791223e1e3dc75aa93ae5d1",
+    "6395185d4716dcf41d77c423a32483b9aa2185e07f31ad96878bd5648af0018e",
+    "6e007a91d81de73608843d0dabe42a027b82731c0d647ff430968211eea64610",
+    "6ebd52ab783f04abd6163a256fcb1faa1422b5151e7f0f5ac513ae06ecdc56ab",
+    "7098a910da5f8a8cf5b533801204d4a19baadf022e4ca5b9e74ea13091653d6d",
+    "70dad87649ec65a484766fc23dccc757a5e0aa7781695a2e9216a7d4389d3dd2",
+    "74b331663fd51294758865765002d0d3427feb855c8c9f85220abe206e3eddca",
+    "7520663f5f33e828c7f628ed9ae3ad2eeb6237784211e089e351a41a04f6329d",
+    "7979000e82dfc5501765a63aa75ad4029ad8688d91cb500ad523ebe83b199b21",
+    "7dcfe3dd1e73398580c596a418e40c45f0987249ecdfa8f1d4fe6d82032d0cb9",
+    "80b2ac3c91bc177ecd092db89009536a845725520882ffd178185f93473aafd9",
+    "8432fa19f7fe64a91361c3d5cee44c091008165b5860860b5a5250e845a62b36",
+    "91d6874bbf5e1c40be548f2e035f0049888b62613742ba57dbcb82309fe1efff",
+    "91ff6b2268a0c7a09eabcd95c04aa6fb46f73e4b9d3c4b025e4fa1e948b4f93a",
+    "95a2d5062d226992f945e461becd6f2e9c0b5b0d8fb0ebe74a4a2971f6a04783",
+    "970d97dd2624e11bf65440bd6805bd119c0e496d79c1ad6c157093b724b1a237",
+    "99c6c0ca57bc76396f686370b52d17046e83f6d10cd3b9b8095d2a64a4beee3c",
+    "9a87c1fad7c18a5fdb8117e9bafb42d8bd3f0605dbe9e9944069c3c8159306d0",
+    "a79c0cb768b80ca922928ac212cb7a5d945fa4f5eb0fab25c5e9ce3232793b24",
+    "a9783a46259e5ca64cd758a11601008369a67d0d1bda0c5fb37b9760b36e21ff",
+    "ae3a1f851132f3cec4c2dd54af92d02792f67475647098ee3f2a81196ba3d0a5",
+    "b037883d1c15eeb5e924b1ef0fe4a98c6fe8828b346470e8aa2e14b426041662",
+    "ba216b8386c05f02d43dbd9ef77477c6426c7c9b43b13952b42d1eaa19752ca5",
+    "baf033bd66252e1a0b69d207bbfba2d6edf58f23d7c7fda6ff3255c78d48eebc",
+    "bbdf0d0ab445242269a15dd2212caa074337043432b33832d236d7714c8dcd8d",
+    "bc293fc66a889d2ae5acab173e012a665a04a7585884032bec7be3e2dbf9de1a",
+    "c2ce7349d2f4f72c179bce268bcd1cdb8b237ee1dee7690904a51bc9ebe37717",
+    "c38d3e5c83d5e7acd28f760023be7c3a731d9aa3439027ec2ae16fa4ebb861f0",
+    "c66370bb88992f220b1aad53a686fc5b16f4aa67ca512d6d8a211858ef75910f",
+    "c798de2787bd6c855a4b5b44f23c893903c0db0a2e9f67a2e22258f7c54cbfca",
+    "c94296cbbd05bb62557420984bde7b88954dcd9ad9cce26db62d2713b2e5d44d",
+    "d3efc3dd9a24257bddb356682a5faefb7f52cbf6cd91dd63c9d5d16b662d6e22",
+    "d742a7ca997bf1c721d769eae635f3dbecc6bade45b3d2bd025675971bce48c3",
+    "e329f8186dd0374de3f77beba0d103fd81db719ac16e373342e7994d606d33b3",
+    "e66ddf884f8f89f32131cc57b756e418ac4b9e3d1dff8d65311c5ed399c6de56",
+    "e67d868ddf222c08319357d374dbfb2b0384cc40e32010a31cb2a0ba30d00527",
+    "ed82686d3174cee311490e936baa93b8ce2bc7ef025f1397e669f2e9bed74855",
+    "efafc04762fa610ac050839ccc8906df247cf8dc229b9b8870dbd2d737b6123d",
+    "f45cf58c47dcdffa43c55bf972340bc5d6b8e411deda456f827b270953e9577e",
+    "f661c264904de8fdacba06337b4b816d971eb2751eb7ca6a1194b7e4de3f0d9a",
+    "fae690cd506a52ba9e8375c69cd7571d4a079d78622e0952cad13e66b167c788",
+    "febb561fec3a6eef8342ec1ec9567068e8688527a3ed81417afc543be4637ab1"
+  ],
+  "new_candidates_on_envelope": [],
+  "reference_eur_per_hour": {
+    "value": 8.21826923076923,
+    "exact_fraction": "8547/1040"
+  },
+  "protocol_high_eur_per_hour": {
+    "value": 65.74615384615385,
+    "exact_fraction": "8547/130"
+  },
+  "probe_summaries": [
+    {
+      "case": "threshold_0_below",
+      "hour_eur_per_hour": 0.5271314714585976,
+      "n": 30,
+      "evaluations_each": 20000,
+      "median_search_cost_eur": 768.402698371779,
+      "mean_search_cost_eur": 767.7552563693065,
+      "sample_std_eur": 4.277129892447172,
+      "min_search_cost_eur": 761.0733157761152,
+      "max_search_cost_eur": 778.234248115342,
+      "old_pool_min_eur": 756.7619147630385,
+      "expanded_pool_min_eur": 756.7619147630385,
+      "improvement_in_best_known_eur": 0.0,
+      "runs_better_than_old_pool_at_native_probe": 0,
+      "median_cpu_seconds": 90.5234375,
+      "median_elapsed_seconds_parallel": 92.71601675000056
+    },
+    {
+      "case": "threshold_0_above",
+      "hour_eur_per_hour": 0.6914968560739823,
+      "n": 30,
+      "evaluations_each": 20000,
+      "median_search_cost_eur": 780.0666859452679,
+      "mean_search_cost_eur": 779.9738838620266,
+      "sample_std_eur": 4.338331229373721,
+      "min_search_cost_eur": 773.5928658272218,
+      "max_search_cost_eur": 790.3920218373098,
+      "old_pool_min_eur": 769.1093163976539,
+      "expanded_pool_min_eur": 769.1093163976539,
+      "improvement_in_best_known_eur": 0.0,
+      "runs_better_than_old_pool_at_native_probe": 0,
+      "median_cpu_seconds": 90.609375,
+      "median_elapsed_seconds_parallel": 93.03302514999996
+    },
+    {
+      "case": "threshold_1_below",
+      "hour_eur_per_hour": 16.8215837553968,
+      "n": 30,
+      "evaluations_each": 20000,
+      "median_search_cost_eur": 2021.9441755121159,
+      "mean_search_cost_eur": 2018.1517264644585,
+      "sample_std_eur": 19.764993067189078,
+      "min_search_cost_eur": 1968.1805309334677,
+      "max_search_cost_eur": 2049.5602156004275,
+      "old_pool_min_eur": 1966.5666425861318,
+      "expanded_pool_min_eur": 1966.5666425861318,
+      "improvement_in_best_known_eur": 0.0,
+      "runs_better_than_old_pool_at_native_probe": 0,
+      "median_cpu_seconds": 91.171875,
+      "median_elapsed_seconds_parallel": 93.26243389999945
+    },
+    {
+      "case": "threshold_1_above",
+      "hour_eur_per_hour": 16.98594914001219,
+      "n": 30,
+      "evaluations_each": 20000,
+      "median_search_cost_eur": 2027.2158876212218,
+      "mean_search_cost_eur": 2027.1048933649115,
+      "sample_std_eur": 12.794319027219537,
+      "min_search_cost_eur": 2000.4575507179766,
+      "max_search_cost_eur": 2056.2251093820273,
+      "old_pool_min_eur": 1978.6712628505547,
+      "expanded_pool_min_eur": 1978.6712628505547,
+      "improvement_in_best_known_eur": 0.0,
+      "runs_better_than_old_pool_at_native_probe": 0,
+      "median_cpu_seconds": 91.359375,
+      "median_elapsed_seconds_parallel": 93.31381995000265
+    }
+  ],
+  "old_intervals": [
+    {
+      "label": "R1",
+      "candidate_ids": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "lower_eur_per_hour": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "upper_eur_per_hour": {
+        "value": 0.6093141637662899,
+        "exact_fraction": "404051454847521/663125000000000"
+      },
+      "lower_reference_multiple": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "upper_reference_multiple": {
+        "value": 0.07414142158850374,
+        "exact_fraction": "1750889637672591/23615539062500000"
+      },
+      "fixed_cost_eur": {
+        "value": 716.6968479986016,
+        "exact_fraction": "179174211999650399/250000000000000"
+      },
+      "duration_hours": {
+        "value": 76.00583333333333,
+        "exact_fraction": "91207/1200"
+      },
+      "contains_reference": false,
+      "winner_is_unique_on_open_interval": true,
+      "note": "Endpoints may tie; see boundary_ties. Last interval has no upper bound."
+    },
+    {
+      "label": "R2",
+      "candidate_ids": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "lower_eur_per_hour": {
+        "value": 0.6093141637662899,
+        "exact_fraction": "404051454847521/663125000000000"
+      },
+      "upper_eur_per_hour": {
+        "value": 16.903766447704495,
+        "exact_fraction": "3006757456885437/177875000000000"
+      },
+      "lower_reference_multiple": {
+        "value": 0.07414142158850374,
+        "exact_fraction": "1750889637672591/23615539062500000"
+      },
+      "upper_reference_multiple": {
+        "value": 2.056852358209041,
+        "exact_fraction": "13029282313170227/6334573437500000"
+      },
+      "fixed_cost_eur": {
+        "value": 717.7743185448617,
+        "exact_fraction": "179443579636215413/250000000000000"
+      },
+      "duration_hours": {
+        "value": 74.2375,
+        "exact_fraction": "5939/80"
+      },
+      "contains_reference": true,
+      "winner_is_unique_on_open_interval": true,
+      "note": "Endpoints may tie; see boundary_ties. Last interval has no upper bound."
+    },
+    {
+      "label": "R3",
+      "candidate_ids": [
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "lower_eur_per_hour": {
+        "value": 16.903766447704495,
+        "exact_fraction": "3006757456885437/177875000000000"
+      },
+      "upper_eur_per_hour": null,
+      "lower_reference_multiple": {
+        "value": 2.056852358209041,
+        "exact_fraction": "13029282313170227/6334573437500000"
+      },
+      "upper_reference_multiple": null,
+      "fixed_cost_eur": {
+        "value": 737.8193682574313,
+        "exact_fraction": "11528427629022363/15625000000000"
+      },
+      "duration_hours": {
+        "value": 73.05166666666666,
+        "exact_fraction": "43831/600"
+      },
+      "contains_reference": false,
+      "winner_is_unique_on_open_interval": true,
+      "note": "Endpoints may tie; see boundary_ties. Last interval has no upper bound."
+    }
+  ],
+  "expanded_intervals": [
+    {
+      "label": "E1",
+      "candidate_ids": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "lower_eur_per_hour": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "upper_eur_per_hour": {
+        "value": 0.6093141637662899,
+        "exact_fraction": "404051454847521/663125000000000"
+      },
+      "lower_reference_multiple": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "upper_reference_multiple": {
+        "value": 0.07414142158850374,
+        "exact_fraction": "1750889637672591/23615539062500000"
+      },
+      "fixed_cost_eur": {
+        "value": 716.6968479986016,
+        "exact_fraction": "179174211999650399/250000000000000"
+      },
+      "duration_hours": {
+        "value": 76.00583333333333,
+        "exact_fraction": "91207/1200"
+      },
+      "includes_new_candidate": false
+    },
+    {
+      "label": "E2",
+      "candidate_ids": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "lower_eur_per_hour": {
+        "value": 0.6093141637662899,
+        "exact_fraction": "404051454847521/663125000000000"
+      },
+      "upper_eur_per_hour": {
+        "value": 16.903766447704495,
+        "exact_fraction": "3006757456885437/177875000000000"
+      },
+      "lower_reference_multiple": {
+        "value": 0.07414142158850374,
+        "exact_fraction": "1750889637672591/23615539062500000"
+      },
+      "upper_reference_multiple": {
+        "value": 2.056852358209041,
+        "exact_fraction": "13029282313170227/6334573437500000"
+      },
+      "fixed_cost_eur": {
+        "value": 717.7743185448617,
+        "exact_fraction": "179443579636215413/250000000000000"
+      },
+      "duration_hours": {
+        "value": 74.2375,
+        "exact_fraction": "5939/80"
+      },
+      "includes_new_candidate": false
+    },
+    {
+      "label": "E3",
+      "candidate_ids": [
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "lower_eur_per_hour": {
+        "value": 16.903766447704495,
+        "exact_fraction": "3006757456885437/177875000000000"
+      },
+      "upper_eur_per_hour": null,
+      "lower_reference_multiple": {
+        "value": 2.056852358209041,
+        "exact_fraction": "13029282313170227/6334573437500000"
+      },
+      "upper_reference_multiple": null,
+      "fixed_cost_eur": {
+        "value": 737.8193682574313,
+        "exact_fraction": "11528427629022363/15625000000000"
+      },
+      "duration_hours": {
+        "value": 73.05166666666666,
+        "exact_fraction": "43831/600"
+      },
+      "includes_new_candidate": false
+    }
+  ],
+  "boundary_ties": [
+    {
+      "value": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "cost": {
+        "value": 716.6968479986016,
+        "exact_fraction": "179174211999650399/250000000000000"
+      },
+      "left_probe": null,
+      "right_probe": {
+        "value": 6.093141637662899e-07,
+        "exact_fraction": "404051454847521/663125000000000000000"
+      },
+      "winners": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "left_winners": null,
+      "right_winners": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ]
+    },
+    {
+      "value": {
+        "value": 0.6093141637662899,
+        "exact_fraction": "404051454847521/663125000000000"
+      },
+      "cost": {
+        "value": 763.0082787774616,
+        "exact_fraction": "25298493243215211161/33156250000000000"
+      },
+      "left_probe": {
+        "value": 0.6093135544521261,
+        "exact_fraction": "404051050796066152479/663125000000000000000"
+      },
+      "right_probe": {
+        "value": 0.6093147730804537,
+        "exact_fraction": "404051858898975847521/663125000000000000000"
+      },
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "left_winners": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "right_winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ]
+    },
+    {
+      "value": {
+        "value": 16.903766447704495,
+        "exact_fraction": "3006757456885437/177875000000000"
+      },
+      "cost": {
+        "value": 1972.6676802063241,
+        "exact_fraction": "350888263616699895637/177875000000000000"
+      },
+      "left_probe": {
+        "value": 16.90375015325221,
+        "exact_fraction": "7975416466447077377889549/471813437500000000000000"
+      },
+      "right_probe": {
+        "value": 16.90378274215678,
+        "exact_fraction": "7975431842330165907110451/471813437500000000000000"
+      },
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "left_winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "right_winners": [
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ]
+    }
+  ],
+  "stability": {
+    "optimal_cost_function_unchanged": true,
+    "optimal_route_sets_unchanged": true,
+    "reference": {
+      "old_ids": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "expanded_ids": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "old_cost_eur": {
+        "value": 1327.8780805640924,
+        "exact_fraction": "4315603761833300369/3250000000000000"
+      },
+      "expanded_cost_eur": {
+        "value": 1327.8780805640924,
+        "exact_fraction": "4315603761833300369/3250000000000000"
+      },
+      "improvement_eur": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "winner_set_unchanged": true
+    },
+    "old_threshold_checks": [
+      {
+        "old_threshold_eur_per_hour": {
+          "value": 0.6093141637662899,
+          "exact_fraction": "404051454847521/663125000000000"
+        },
+        "old_optimal_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ],
+        "expanded_winners_at_old_threshold": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ],
+        "old_tie_still_optimal": true,
+        "improvement_at_old_threshold_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_probe_bracket": {
+          "lower": {
+            "value": 0.5271314714585976,
+            "exact_fraction": "4544202741142773/8620625000000000"
+          },
+          "upper": {
+            "value": 0.6914968560739823,
+            "exact_fraction": "5961135084892773/8620625000000000"
+          }
+        },
+        "expanded_switches_in_old_bracket": [
+          {
+            "value": 0.6093141637662899,
+            "exact_fraction": "404051454847521/663125000000000"
+          }
+        ]
+      },
+      {
+        "old_threshold_eur_per_hour": {
+          "value": 16.903766447704495,
+          "exact_fraction": "3006757456885437/177875000000000"
+        },
+        "old_optimal_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ],
+        "expanded_winners_at_old_threshold": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ],
+        "old_tie_still_optimal": true,
+        "improvement_at_old_threshold_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_probe_bracket": {
+          "lower": {
+            "value": 16.8215837553968,
+            "exact_fraction": "38897809736385681/2312375000000000"
+          },
+          "upper": {
+            "value": 16.98594914001219,
+            "exact_fraction": "39277884142635681/2312375000000000"
+          }
+        },
+        "expanded_switches_in_old_bracket": [
+          {
+            "value": 16.903766447704495,
+            "exact_fraction": "3006757456885437/177875000000000"
+          }
+        ]
+      }
+    ],
+    "old_vs_expanded_checks": [
+      {
+        "hour_eur_per_hour": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_best_eur": {
+          "value": 716.6968479986016,
+          "exact_fraction": "179174211999650399/250000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 716.6968479986016,
+          "exact_fraction": "179174211999650399/250000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ],
+        "expanded_ids": [
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 0.30465708188314494,
+          "exact_fraction": "404051454847521/1326250000000000"
+        },
+        "old_best_eur": {
+          "value": 739.8525633880316,
+          "exact_fraction": "392491784877350762627/530500000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 739.8525633880316,
+          "exact_fraction": "392491784877350762627/530500000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ],
+        "expanded_ids": [
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 0.6093141637662899,
+          "exact_fraction": "404051454847521/663125000000000"
+        },
+        "old_best_eur": {
+          "value": 763.0082787774616,
+          "exact_fraction": "25298493243215211161/33156250000000000"
+        },
+        "expanded_best_eur": {
+          "value": 763.0082787774616,
+          "exact_fraction": "25298493243215211161/33156250000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ],
+        "expanded_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 4.413791697267761,
+          "exact_fraction": "76099286100517773/17241250000000000"
+        },
+        "old_best_eur": {
+          "value": 1045.443179670777,
+          "exact_fraction": "7209898888599513652253/6896500000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 1045.443179670777,
+          "exact_fraction": "7209898888599513652253/6896500000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+        ],
+        "expanded_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 8.21826923076923,
+          "exact_fraction": "8547/1040"
+        },
+        "old_best_eur": {
+          "value": 1327.8780805640924,
+          "exact_fraction": "4315603761833300369/3250000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 1327.8780805640924,
+          "exact_fraction": "4315603761833300369/3250000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+        ],
+        "expanded_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 12.561017839236863,
+          "exact_fraction": "58091567252010681/4624750000000000"
+        },
+        "old_best_eur": {
+          "value": 1650.2728803852083,
+          "exact_fraction": "15264199007122983711649/9249500000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 1650.2728803852083,
+          "exact_fraction": "15264199007122983711649/9249500000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+        ],
+        "expanded_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 16.903766447704495,
+          "exact_fraction": "3006757456885437/177875000000000"
+        },
+        "old_best_eur": {
+          "value": 1972.6676802063241,
+          "exact_fraction": "350888263616699895637/177875000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 1972.6676802063241,
+          "exact_fraction": "350888263616699895637/177875000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ],
+        "expanded_ids": [
+          "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 41.32496014692917,
+          "exact_fraction": "191117609439510681/4624750000000000"
+        },
+        "old_best_eur": {
+          "value": 3756.6765819241855,
+          "exact_fraction": "17373690022253876188377/4624750000000000000"
+        },
+        "expanded_best_eur": {
+          "value": 3756.6765819241855,
+          "exact_fraction": "17373690022253876188377/4624750000000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ],
+        "expanded_ids": [
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ]
+      },
+      {
+        "hour_eur_per_hour": {
+          "value": 65.74615384615385,
+          "exact_fraction": "8547/130"
+        },
+        "old_best_eur": {
+          "value": 5540.685483642046,
+          "exact_fraction": "1125451738864790719/203125000000000"
+        },
+        "expanded_best_eur": {
+          "value": 5540.685483642046,
+          "exact_fraction": "1125451738864790719/203125000000000"
+        },
+        "improvement_eur": {
+          "value": 0.0,
+          "exact_fraction": "0"
+        },
+        "old_ids": [
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ],
+        "expanded_ids": [
+          "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+        ]
+      }
+    ],
+    "nonworsening_checked_at_all_combined_breakpoints_and_interiors": true,
+    "nonworsening_numeric_check_range": {
+      "lower": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "upper": {
+        "value": 65.74615384615385,
+        "exact_fraction": "8547/130"
+      }
+    },
+    "maximum_improvement_in_protocol_range": {
+      "hour_eur_per_hour": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "old_best_eur": {
+        "value": 716.6968479986016,
+        "exact_fraction": "179174211999650399/250000000000000"
+      },
+      "expanded_best_eur": {
+        "value": 716.6968479986016,
+        "exact_fraction": "179174211999650399/250000000000000"
+      },
+      "improvement_eur": {
+        "value": 0.0,
+        "exact_fraction": "0"
+      },
+      "old_ids": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "expanded_ids": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ]
+    }
+  },
+  "pair_crossings_reviewed": 23220,
+  "exact_probe_values_verified": 93,
+  "unit_tests": {
+    "test_count": 22,
+    "failures": 0,
+    "skipped": 0,
+    "cases": [
+      {
+        "name": "test_plan_uses_exact_protocol_step_and_both_sides_without_rounding",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_plan_has_120_unique_jobs_with_complete_seeds_and_fixed_parameters",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_negative_probe_is_clipped_at_zero",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_duplicate_probe_values_cannot_repeat_seed_queries",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_different_seed_set_is_rejected",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_candidate_union_preserves_old_data_and_deduplicates_only_rotations",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_duplicate_new_job_is_rejected_even_with_different_routes",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_new_route_can_remove_old_threshold_without_moving_old_pair_crossing",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_new_equal_cost_tour_changes_tie_set_but_not_cost_function",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_old_coefficients_cannot_be_changed_to_claim_improvement",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_stability_report_preserves_an_unchanged_envelope_and_exports_evidence",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_new_point_only_tie_is_detected_even_when_positive_intervals_do_not_change",
+        "class": "tests.test_tsp_threshold_refinement",
+        "passed": true
+      },
+      {
+        "name": "test_three_regimes_and_nonoptimal_pair_crossing",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_reference_exact_tie_and_sides_change_winner",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_equal_slopes_and_coincident_routes_are_preserved_as_ties",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_point_only_winner_in_three_way_tie_is_not_lost",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_zero_boundary_tie_and_negative_crossings_do_not_create_positive_regime",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_very_narrow_interval_is_found_without_grid_search",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_crossing_at_same_hour_but_above_optimum_is_not_an_active_switch",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_algorithms_do_not_mutate_original_coefficients_and_agree_on_many_lines",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_integer_seconds_prevent_spurious_switch_between_equal_durations",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      },
+      {
+        "name": "test_independent_verifier_rejects_a_wrong_boundary",
+        "class": "tests.test_tsp_hour_value_envelope",
+        "passed": true
+      }
+    ],
+    "junit_sha256": "31076c7a35c102f9f33b84e7b6f8a186c78f56e089135105324dd27c8dda6e27"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "aco_parameters": {
+    "n_ants": 30,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.2,
+    "q": 1.0,
+    "tau0": 1.0
+  },
+  "selected_before_final_runs_parameters_unchanged": true,
+  "exploratory_posthoc_same_seeds_not_independent_holdout": true,
+  "scope": "best among old and new found candidates; no global optimum certificate",
+  "timing_flags": [],
+  "old_study_unchanged": true,
+  "old_final_results_unchanged": true,
+  "new_api_requests": 0,
+  "coefficient_audit": [
+    {
+      "candidate_id": "da543aa68192278a22fca0297c24c40bceea5a66e1aad5d1403950271dcf6e93",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "dee724068554617592ae991063ed145afa6f08c80781c1cd702c44745e1a4809",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e4d1e69eb2cafa3a3c91b6c71e0658b9270ab4125ce4b3bd8b48aa1fef9b9397",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "ae974ee5985700ebc85ca61645606263830001f703c410ea2dd350c80e876af2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "3e597a82a8c008f7d2ee4f217325b2d16f45451af8452c5eda305426ed2aeb69",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "edd56ea9f1c637c0acb0a34334536ba133693d00436bef780ff3d68ea87b5b98",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "85274165713be8f6da000b4831691e8db7b8cddae88b2b32f598920f1840d0bd",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "f068add7a98d04d811d6a19f2e9828ba0078c15aaec684c9764c3b2e68dad172",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "405875785914f53d90457800b110175f802032ec9f13d72ec018a329c86af048",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "04726c290d102d75dd5b49bfc158f16a7c9ffadbc6e78bda330f25d264908f51",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "9488d8276212f7d21236a52a4572d875fce38bc18dee419bcd6efa95a0d5caf7",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "05cbfb8eadd176a1244f1e52ea2b0bcda476f4c28f19193358c96367e1c77cd5",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "46db6b5b7355af2098fbdb3782d91fcf3e5a04e987264a2fb013bc99b0b10236",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "2173c76758051a1bcb07bd6acab31579917e4a30f459ec07c2deb77d86b8626f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "5e9b64de4e0509091d064a03144447063e2d27d979c60a0ea5fd3d6a63ffa99e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e8562816921834af7489298cb93b3571a27fa2b275658ab882360a798a57b175",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "ef37ceda0113d12ca7fe61b6c9b3cfe4390e139dd92ec64f0175987a05c9544e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "00fcfaaa4c28d40f370193f12635c359ed044c749f3299f60898d474450bfb51",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "d7d961652779249fe26e7511860e87c3b2417f4688832a632225bfbf99b6d6d3",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "400a6e91f143f325d35003faa559fe883ed33a6f65e43764db275f8c3a7f2afd",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "593677161a71910f608ab0d55259e96ff58740b345ef262097ea2b73010689ba",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "63100101b603e7d4189ff6bb02dd5c505e58cdc2fd5a094dfffc5c6c36847c1e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "0482896fdcd4eeb1cc246544ddf0e52a889c34c80704c1ed948b1b54c5cbc6d2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "dc65a2908c7f21931533231f1c8e9a3defeb01721f24eb8eb12f97943bafc414",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -2.842170943040401e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "8ed3664d55cf8279dd51450461cea76bc7f4ad876a4477bea9978d71b0ea0709",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "9495631967fce3a9695f7b383a1e483ed6093e31fa8356d753303abe7017031a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "ab1225dde459a07d8362797a938be064cce7bcf93eab7f0b7bff342f521b62ad",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "5a3e72563cdb1935b39366247edf148225b32e4321bbcebad5f754e98ca2328b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "0c9bab4b77d551f438407c5634ad48bd1ea30be2e7e8c9f4450332295fe6d805",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "965a4ad3c50d4b91836ced7cd391277cc3637f5e39b53b2cd7a1ee5d3383524f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "4d1899c21bce67ebd1877a0084bf33664804ccfb7bea915b3665d8362b019d17",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "74208e1a1aa6169c56f36b90261181ea6d2a737cffebc587ae30889ccf630e79",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "fe5eae305af2abe2a07e38d3e7232685582968309f3ffcd66bd587eb7295b16e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4ef07c5117efe606d7739c9ae65c4f1869cac14f03d4413391bb995132c5083b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "8e95118404023e3dcaae2fe007dfaedc860e7e74c94389b18eaf4bc07eef90a2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "dd7b78245817541e784948214c15266a6c551cf0db43b30a076569c5e4a97b0e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "87ca8bbdcd16b309ad3de038f7c283d0d8ed86de45695b3834cb00d1df6ba399",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "e8d254e11464fd20d9107cd4e058f926840bafe8fb56232d7865ff839858128f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "1ebea38ebe73ab046912b3ab5a837911bf068ae0456a832ebb83e334d95367ef",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4495b5be34f99fe73cad2a58ce05947be9037222450f3423c1d5969d5161e1e8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "05c2b628fb722d8309e51c4788ece63f714354dc63288ae383cc1da10f57f027",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "27cb28802fee46a7148611c8563298c98e5e2bfcdf677f5f36044b1e55229377",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "57c6d8a9a55ea80d3fe4ef43970da7d0e3b8a02dc362b93d462c415d7ab42d70",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "f5e18ecf814fd6cbd8a2f067cdf41d4ace2af997768a70c2aefa1f29d94a8b0d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "299a457c958ff217954d8d9ddf23f98bd10d39a6e87970011aaf9df60ee665f1",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "dda6ae6d38cec9c001a1956a6856c26369eaf0412d3dd4eaf0ed2632ae2b1ba3",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5103cdcfe75142242f184dcbb4395b4f88686a69ddfbdf7b578cab850d03be55",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "b0779f19d2d822737bbbd4a411ced001ebf7b1acdf11e076ec1f0540b8b10aff",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "26b10718f147921755c05b5612692ddb015c112b51c9b09c00488974a861b425",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "8e33d4eaa169b4c68e855ab3fd333ca78fdfca548dfb12578b2460f8a815cd67",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "2dd6bf895be3dca51f2eab2c5f053c6f19bf99936af7a9a7d7ff60af86ef5bc9",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "a25deaab3ffc4a78b44002b26b8c1120e46c7bcebab61f41ec4ae73294b1cfbb",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -3.410605131648481e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "ab8fb0d6a675cf54e247ad6a2af3129ebdce1dcd8492b3057700690b4490edae",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "8271474da031af8fb8e18131c1ecae3f3e9f84372d5889f3bc86c344c67cb98f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "afc22cd76f2e346be857a5e35117396e37c5e75a9f83ca78bdf39532d0223770",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "7d1dc29074f9243b904823fd7e445e646de7bf3822bfe76a65cae9511e7516ad",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "ff140302a086e60c4ab8733a17b73627618cc86b36b47b57eedeffc14c922dcf",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "066533a0689565bfefc0cbe7bb7e544a81993108f6995a354eff86a88e70f0ee",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 2.842170943040401e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "6ae368f1557ac7d97af4295d4b0119c13e33217146610b486c38a1439ce43ff6",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "1190fc6a8a393365e1e1ddd16e70bb3720313a41e384294c50e2595090c2e10b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "50566047a759afbd11f1dc42ec66b0392544a56b55d6ccb0f28b97457ed9dd0a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "d5cf6894cb14abebaefe31cdb6154b1d626c697105409de1de2599cbf804bd40",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "4344b5b7c11bb6b372bf04585e82b3da416df8d162888a2de4a4bcf12f928b68",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5f66e867d82a6747b785efb07b945eae86b5d520b340c87650ff096569f689f8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "46bd85f8a36f1a9ea13125b51e91c14f701832c6da4d2cd536c7d5d9348dfda2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "3a6c75962863eab7a9b907ddfef866fee641df9e68634d5c1c53068196043700",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 2.2737367544323206e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "2ac83e917effba56069fb19b5928fc200e5e96d730e518230012a86686dee235",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "14dbfd5abed48951147a433d594fd2fb1d28596b2160bac9eafc0b20a665171f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "efa6102bee7a35bc04dfefd0dfe8106a494c3085d12afd8a4646f371fbf1749c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "8c8211f21ee980e91d65ad3aa85fae6c0ea76047c3a19dd29a43f27d5f03f52f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "42571ce57b09b58ec12f2bafea1d6ad345a5ac9310631931b7c09a1cc9df2fba",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5dd2649db18d8d9252e2b6ab61b5aab667235ce6143c662a372f4dc8eca915e3",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "7891da7700ad1f6d4d75bafaf79fbc5f7aded84eb701f4b473546be1e6aa01f9",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "94c916a07e89cbcad5c79685668d122cdc2d9483c48e4b77b72a6ae5075ff56a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "d2c322a8b1c63473cdae852ea6654a938424b688dc7663c85cfae9fab3ad944f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "9c6eaa1dac7c99d748b9c5f5dfd7ee467eb72bd805d58e16d83778ce836c8e76",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": -2.842170943040401e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "57bd63ea958c9803a8ac92f0c7b6ab3e9b05adfc4f048e7b55a4d292a9b434e9",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "8852ebccd320c968e780e1f444345fae3fdd2fe68755869dd0a6b0b6ad90f708",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "fec4f921cd156605dc986181d5384a2e240ca4686ed3bce30dea5b02d88376f4",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 2.842170943040401e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "34e2fe17f65b9ee88722503189e9c4e5db8d9aeb5a9dc6060f91d8c425012a77",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "557c2ef71588db07d3aa6fe35857ca8386fc73235d850817c686b4d04c7537de",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "6f9737721c36bbae02b933052b3d23404d524a0cddb93498dde1e8c7e87dec0e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "65f87fda36399adb473fd2e619f29e6aec17acaba96b4113fbfabb449161eacb",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "073f5d697298f45854ac2513bee29426eee867304b0d06a223c3b4ed03ddc727",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -2.842170943040401e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "4ea6eb7b75bc86f16400fa15894d16329990de4073fb615a64573718ab7bcd05",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "9ffff453e24511ca06465c2ba4f466c96f4058a18e2e8d7b7d2103a8554968ef",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "3be79e9a993dcb0eec37051ef300568462e69c75f00a1a3b6b350b0a1970d1b8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4f2f222a6458024834be69e1fcf4d66b45edbbeb5211329156e3b3ed25ab45ad",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "3ebaecbc09c7a059ccb70873e615131bd9d84b52944af10c355341e8ee04e04d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "881d934a50ca24e3bea976565d10c9c6872b56c05d4c9cc27f47aa97ee3ca771",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "097fa24df423574bc4d07ca438e16810677f82f981b2cba7c0f8aff31dea2331",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5e87592012a2bb479938857c5f8a5511c2c468b8fef6da296ea8e2d772b53e53",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "42f93395ce8e55140e29e0bd79064aea3b828b736f0f87965c5b94b7bd92dc1b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "f5bc11a111e5f82e496cfb63e3b49b04e04555bcca4851ebb9ce3b4c370f6972",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "b55e07b62019a66d7b277f4095d1a176c2fabb49dc338358f92261ced858fcc5",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "88fa4662f3e6fed5cbc665608900390b048a8e0c9ae14441b0a4c8bda9638a60",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 2.842170943040401e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c4b7da9a4391e89d6e17599570aa7f24f19fbe95c808449d8ff06da0c8f82283",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4cb231b74fa3ca51dccd7aa843ff888d5e13b5694aa1714d96f127330d4f543b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "80faf2c28d581624e99732ab248deb95304611898e738f0cfcb83d465e64e05d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "761ff3bf47dbbc6492d819242904f3ae418f0b94f29fd0b18d8e724d317d7c74",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "f5d3ec80f56c1ba51bb6e783e43706bf4cd7fbc4e822c630305ce046b1b0bbdc",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "7771f2e6b59ae80d35355d02e577b4e28e46fee05c3bfda77b9f75aac5a14570",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": -2.842170943040401e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "eebbcdb98adef896a71f8ffb4b34e4ead0b1e85377e40931636cc548c1deff6b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "58efe13ba987023518b716c0d701b1f202d8196cbc2c1460a19c4b466a258040",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "87b75b18d2c3062421dac66ee4995a3027c7979e139fbd63baa7f54cc05ab655",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "6a6fa6135bc1c1ae050a7fec557afa5f5c34d872adb478f399d733bd161cc214",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "e2d172706a96d3dbd9f660fbe10d16cf8220f3e498881e7e0483a77de8ea3b15",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "b163fc830120bd334a387359b32e7b890826d7884d6a980454d2dd90d50953ea",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 2.842170943040401e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "e57e21cd5839979ccf889ea2c7d259eaef7c904beddbaf6a7b009f728fd798e5",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "82629c1499e3a02681c9688c6bc92ec64dabdf18b2b01ce6f6436b75d047653e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "94218c6ef070aa307fc8a150b6f608b780b703d2b4fc84aeca8393cacbc04076",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e9b8d6bcb10d0194498d92acf460748bc299425470601d85df8fb0cf1a9fe457",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "adcdecf9a39375600abffe613e60edb94e17196bf2d7addccbe658939dd2692f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "438e64d0e0d597f4b079031b3de2ab4f40991fb161e1f88bd4e834ab3ada3088",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "0f5b579eb742741f09a93b1e53c5413c44c449eacb061e71841be6baec69b920",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5cbff614de65a72c34a8bd9f25fc222e869c6ddf25edd357fcf8384d89b7640c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "3facfc6d482183b199a888ea42f9b64e5684ed397a26cfe09cec5e0fa9d73610",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "04fa27cc50ea1f28c8a960c9640caff190c9cf44d146e1ec7e36e702842333ed",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "af7b30d97394e151453885999078a57fa03222b578fd513a21fbf78a2146ef6c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "fdb5b0eb4725f27634d75c928f6a3ef9f7398db2b2b31dfb04c4b13f3b178da8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 2.842170943040401e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "c1071e6b051006b48f0f8bd8073e0ca2a4787d82cda3b4f8db96c7736f84b988",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "b8e18f829515135d3084bf0f5e75e7989939fd2d2c8c4ed56890539b99de745c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "b26b7ac6da30135a65248002cc9dab69a4b40db2ca6036ab443ad3b03cdc01bc",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 2.842170943040401e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "47ef568dd1f29bf9153f633c671c2d58565e8795f36cd63b62b5f7f2e774d147",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 2.842170943040401e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "f35e687ef98f6a16af875f172eaa9d04ec94f4b199dcefac641254e3c39e3488",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 2.842170943040401e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "a5482b8ba8a8b4cba4282fe4877873989251004a5c67e5ae70f8ec56fbc069ac",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "d200b1c020d9c40b0a3fd3a58ecfc7bad2c7150f8a64a9eb63bafe169a1b6687",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "33e8c93457fc075c0a971d5a2623e092acb40833783c9011ae1f9358f869dce7",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "2c09d35b56d9e805ef42c1d692563b126b5e97df00a6fa83eeebd5d74f6ac6e2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "23bab591e56bf30eb42c4e3b1c11a430d19a1acbe6b1a11da6d3433972ff7f79",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c216db5db8085eb83247659fd15b26695ef13a87347616972b99920fdc7535cb",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5c42f0b306c9aece281a75eded62ce511f9b000591d7f44cd0d7acccac275427",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "61e6a7eda8577404f1c2f8a80d35df721682cf87cecfacb607ff60f719c60045",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "ba0b34995f1f707212aea9e2e705c13982e6d0e5123137faf41892b01c685950",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "7e31f90fb0523fc14a3059ffd8c04a75460a327ae8f3000f8520458abb562827",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "07cb822a80273be2ecff03db0fba0c854f89dfacd4df31dcf1772b9b26589c0c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e515323d725643501fe8b0c187fedeef30b43584b8e9b8ea8ecd2ed076d5d2ab",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5e1dee68ea5403833668a2f1e946e42aaf9e86ed7f29556903a926999cedf704",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 2.842170943040401e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "b36527199d7ad1fe7c33c2ec4a3e0dad1528ddc4c3c0a41ccf21a008c4dc210e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 2.842170943040401e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "d3a318081e2aff39ac3b84101633d2724968e17097ab131874142a518359093a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "fa1be7d1409b7fcaf703a3f1200da2608d405763118ccca179616cf9ceebdcdb",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "a4a75099a9bc1d7482a4b14c7063ed20be446a04c27fd8b776b53661c2e76c7f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -2.842170943040401e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "35d27461b1d93ebb7fbd1b042a1763f9efb1eb32e34383b49d002808d1538454",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "50b4767ed646af69c7ca823646f5703bf825661e6cad733e77fe16ea1b984db7",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "a95a546eccdd5d874c1c360dc4e0d8e944ed7d60a8d1fdcddaa928da0d4dfe09",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "73e710c6e69386bdc2a442b133487154519fb8a15fb2ef61a97f5a427f46a0d7",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4ee00b37e132e6764e93472b44f4198ff3201f15cb0cde20632838937e7dc433",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "ae3a1f851132f3cec4c2dd54af92d02792f67475647098ee3f2a81196ba3d0a5",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "ed82686d3174cee311490e936baa93b8ce2bc7ef025f1397e669f2e9bed74855",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "7098a910da5f8a8cf5b533801204d4a19baadf022e4ca5b9e74ea13091653d6d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4372af86732096ce41f8c3a053e46ad31831d5188469a12982daa391826639ea",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "2a5cf3f79b4c1944ebb98dcb15de01271ff5439c70ce0827a57a00d8218ec1b4",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "00fdff169137b58bd2cb7aa3dde9a378307da257e1f889a0f1f2d227a60fbb0b",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "6395185d4716dcf41d77c423a32483b9aa2185e07f31ad96878bd5648af0018e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4386856c171cad4da4f26b52513e91693b8661268535cf5d325d952ec64662ad",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "efafc04762fa610ac050839ccc8906df247cf8dc229b9b8870dbd2d737b6123d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "1fb3a2713fb2d95000a61a76f6cf1542dddf961f9b87d44fe9ad09c66e90198e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "80b2ac3c91bc177ecd092db89009536a845725520882ffd178185f93473aafd9",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "f45cf58c47dcdffa43c55bf972340bc5d6b8e411deda456f827b270953e9577e",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "c66370bb88992f220b1aad53a686fc5b16f4aa67ca512d6d8a211858ef75910f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "48521d73e5809a6aa9f5f9c0dc050086a3ace7a4c08c84ed61d43c7fccf20598",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "d742a7ca997bf1c721d769eae635f3dbecc6bade45b3d2bd025675971bce48c3",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "bc293fc66a889d2ae5acab173e012a665a04a7585884032bec7be3e2dbf9de1a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e67d868ddf222c08319357d374dbfb2b0384cc40e32010a31cb2a0ba30d00527",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c798de2787bd6c855a4b5b44f23c893903c0db0a2e9f67a2e22258f7c54cbfca",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "febb561fec3a6eef8342ec1ec9567068e8688527a3ed81417afc543be4637ab1",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "6e007a91d81de73608843d0dabe42a027b82731c0d647ff430968211eea64610",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "7520663f5f33e828c7f628ed9ae3ad2eeb6237784211e089e351a41a04f6329d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "3420b5628f90259ddfc4605035f9c411aeb9d7ba1a229926af324563bfa3c278",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "0f1d04e5fdfb53a1b70d4e75db8a485d9e08c04b3bb7be94b107e1dd1aa81195",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "1d89b708116dd9304d13b815b6af0bb592a7f7ba277a1d8dfb8bc5aab2ef27f8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c38d3e5c83d5e7acd28f760023be7c3a731d9aa3439027ec2ae16fa4ebb861f0",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "99c6c0ca57bc76396f686370b52d17046e83f6d10cd3b9b8095d2a64a4beee3c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "3fd6a5aa9fcb14a0e7033cee1645961621fee53172fc6edf0cf566b1f86d789f",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "5e8f409747eacf588ec6bd546ef15e75eaa6c8da97313d246d6419dd468400aa",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 1.8189894035458565e-12,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "61ccbfac40a7ad9a9b731c01f883c43f916d17cab791223e1e3dc75aa93ae5d1",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "91d6874bbf5e1c40be548f2e035f0049888b62613742ba57dbcb82309fe1efff",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "39c9a290d10e8d186edd4f823e171e3e6f9da0e4ea9ff861dde0443205277e45",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "545e242b4246668fcd7d3354becac6ced5bf5f0b0a09051fd1eac15d81aa40b8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "0413cd6466bae1fd0f3199002b4a2f9ddc4f97da35ab0e8b51a01de658d1845c",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -3.410605131648481e-13,
+        "hours": 0.0,
+        "fuel_eur": -3.410605131648481e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "ba216b8386c05f02d43dbd9ef77477c6426c7c9b43b13952b42d1eaa19752ca5",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "5936d1b8550ea61d736f5e95d0709c9d14a125a9c4ae4e33c64863d1dbd12625",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c94296cbbd05bb62557420984bde7b88954dcd9ad9cce26db62d2713b2e5d44d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "7979000e82dfc5501765a63aa75ad4029ad8688d91cb500ad523ebe83b199b21",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "b037883d1c15eeb5e924b1ef0fe4a98c6fe8828b346470e8aa2e14b426041662",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "3537f36a0bbd1779f27ef13e61ca3a65a53928e803243b67bd9dec918f519661",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": -1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "a79c0cb768b80ca922928ac212cb7a5d945fa4f5eb0fab25c5e9ce3232793b24",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "74b331663fd51294758865765002d0d3427feb855c8c9f85220abe206e3eddca",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "7dcfe3dd1e73398580c596a418e40c45f0987249ecdfa8f1d4fe6d82032d0cb9",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "91ff6b2268a0c7a09eabcd95c04aa6fb46f73e4b9d3c4b025e4fa1e948b4f93a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "9a87c1fad7c18a5fdb8117e9bafb42d8bd3f0605dbe9e9944069c3c8159306d0",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "1054e265a1f418b3d054e5cc40c4bfc25d07946c2334a629ea41b68d1eb2c5a8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 2.842170943040401e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "3a052579c6caad53009a088c1a416f1f7781d2a5f5a1d25c738467d01fe57898",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "baf033bd66252e1a0b69d207bbfba2d6edf58f23d7c7fda6ff3255c78d48eebc",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e66ddf884f8f89f32131cc57b756e418ac4b9e3d1dff8d65311c5ed399c6de56",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "6ebd52ab783f04abd6163a256fcb1faa1422b5151e7f0f5ac513ae06ecdc56ab",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -1.8189894035458565e-12,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "3c4d4361237ee9d550942637f675deab1fec50f9b922c36296dfb836e311bfe2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "8432fa19f7fe64a91361c3d5cee44c091008165b5860860b5a5250e845a62b36",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "a9783a46259e5ca64cd758a11601008369a67d0d1bda0c5fb37b9760b36e21ff",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "c2ce7349d2f4f72c179bce268bcd1cdb8b237ee1dee7690904a51bc9ebe37717",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "113570ddd3ed19a47212c8e8418e52134f420ed83a95b86546eec96ae6419ad1",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -4.547473508864641e-13
+      }
+    },
+    {
+      "candidate_id": "fae690cd506a52ba9e8375c69cd7571d4a079d78622e0952cad13e66b167c788",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": 9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "95a2d5062d226992f945e461becd6f2e9c0b5b0d8fb0ebe74a4a2971f6a04783",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": -7.105427357601002e-15,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4cfa7b01e27ec46ba5e64a392ebb3ce81da0d88159d96228aa1561ff4ab12b59",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "970d97dd2624e11bf65440bd6805bd119c0e496d79c1ad6c157093b724b1a237",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -2.2737367544323206e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "d3efc3dd9a24257bddb356682a5faefb7f52cbf6cd91dd63c9d5d16b662d6e22",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "70dad87649ec65a484766fc23dccc757a5e0aa7781695a2e9216a7d4389d3dd2",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": -2.2737367544323206e-13
+      }
+    },
+    {
+      "candidate_id": "16d711d26cd6f068bc027ef995dc02462d00c316acbaacf64096f435741334d8",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 1.1368683772161603e-13,
+        "hours": -1.4210854715202004e-14,
+        "fuel_eur": 1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "f661c264904de8fdacba06337b4b816d971eb2751eb7ca6a1194b7e4de3f0d9a",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 0.0,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "5d4f4a6dbe43ed5f76a94553c2736d9e7ad8dcbbc507c044c2de391b10fab6ad",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -1.1368683772161603e-13,
+        "hours": 0.0,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 1.4210854715202004e-14,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "bbdf0d0ab445242269a15dd2212caa074337043432b33832d236d7714c8dcd8d",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": -2.2737367544323206e-13,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": -1.1368683772161603e-13,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "e329f8186dd0374de3f77beba0d103fd81db719ac16e373342e7994d606d33b3",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": -9.094947017729282e-13,
+        "cost_at_reference_eur": 0.0
+      }
+    },
+    {
+      "candidate_id": "4d68decdd5ab4714becf011fb3ec5dedd10c39b3289e57ed6407971260edcb73",
+      "closed_arc_count": 47,
+      "all_components_reconciled": true,
+      "differences_vs_saved": {
+        "fixed_eur": 0.0,
+        "hours": 1.4210854715202004e-14,
+        "fuel_eur": 0.0,
+        "toll_eur": 0.0,
+        "distance_km": 0.0,
+        "cost_at_reference_eur": 0.0
+      }
+    }
+  ]
+}

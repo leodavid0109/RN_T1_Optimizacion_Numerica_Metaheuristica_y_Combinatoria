@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "results\\tsp_ptv_correcciones\\aco.json": "5ad308d769cea3867368a6e4a8e2e187d3137709312476a06c0821ec21da31c6",
+    "results\\tsp_ptv_correcciones\\ga\\alcance.txt": "5b9ce386099ace38f61d779f4be87394b018ade56a3a3448610df471d5609a0e",
+    "results\\tsp_ptv_correcciones\\ga\\corridas.csv": "d11d9690785803d059061eccc1a4220462dfc2bb4f844fc53a305b255cde27cd",
+    "results\\tsp_ptv_correcciones\\ga\\mejores_rutas.json": "90f0f76a96f10e60cb978696760bae9d13447d3df98e77147214c19e5cf7d324",
+    "results\\tsp_ptv_correcciones\\ga\\protocolo.json": "e1974f517fcb6863ce99af80fc8695c14986af1fc8ba82f623c8d177c48535c4",
+    "results\\tsp_ptv_correcciones\\ga\\resumen.csv": "7dca2407797587ba457b0e00ca79f9a43c58e58b279e4e1abf38debe31f0e817",
+    "results\\tsp_ptv_correcciones\\ga\\runs.json": "61db0e481a093d7d78a63e1b3fde929a1dff6598206ca5f42d2e526bdef4db50",
+    "figures\\tsp_ptv_correcciones\\ga\\performance.png": "156dec56cac8c3c01adba7695ddcfa856788166795ed1046a537c1164c54ba83",
+    "figures\\tsp_ptv_correcciones\\ga\\runtime_cpu.png": "d2a28bc5a5fe7dbe8f17c27ffc48be41963c14b723699a989312c669d8fbbc27"
+  }
+}

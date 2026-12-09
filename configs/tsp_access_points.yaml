@@ -1,0 +1,30 @@
+schema_version: 1
+status: DOCUMENTED_CANDIDATES_PENDING_PTV_PILOT
+consulted_on: '2026-12-08'
+points:
+  burgos:
+    name: Calle Madrid, tramo al sur de Plaza Vega
+    lon_lat: [-3.70154675, 42.3377218]
+    osm_way_id: 790568908
+    osm_url: https://www.openstreetmap.org/way/790568908
+    road_type: primary
+    oneway: 'no'
+    rationale: Calzada pública de doble sentido al sur del ámbito ZBE; fuera del punto peatonal original. Punto vial representativo, no reserva de estacionamiento.
+    official_source: https://movilidad.aytoburgos.es/es/web/ayuntamiento-de-burgos/-/ordenanza-reguladora-de-la-zona-de-bajas-emisiones
+    ordinance_copy: https://zbe15.es/assets/archivos/Ordenanzas/0905921.pdf
+    source_locator: BOP 149 de 05-08-2024; anexo I y figura 33, página PDF 65.
+  granada:
+    name: Calle Torre de Comares, entorno del aparcamiento Nuevo Los Cármenes
+    lon_lat: [-3.5936881, 37.1523907]
+    osm_way_id: 462070775
+    osm_url: https://www.openstreetmap.org/way/462070775
+    road_type: secondary
+    oneway: 'yes'
+    rationale: Calzada de acceso al aparcamiento de borde; el anexo V excluye expresamente esta calle de la ZBE. Se respeta su sentido de circulación; no se presupone permiso para parar en un carril.
+    official_source: https://www.granada.org/inet/wordenanz.nsf/e10bc5a24ff02353c1256e2800626524/936afdd744339e27c1258c850028d122/%24FILE/aprobaci%C3%B3n-definitiva-ordenanza-movilidad-sostenible.pdf
+    source_locator: Anexo V.1, zona sur; página PDF 291.
+pilot_pairs:
+  - [madrid, burgos]
+  - [burgos, madrid]
+  - [madrid, granada]
+  - [granada, madrid]

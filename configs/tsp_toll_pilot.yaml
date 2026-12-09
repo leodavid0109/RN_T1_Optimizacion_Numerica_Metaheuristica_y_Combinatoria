@@ -1,0 +1,36 @@
+schema_version: 1
+provider: HERE
+city_catalog: data/datasets/spain_tsp_2026/cities.csv
+ors_routes: data/datasets/spain_tsp_2026/routes/ors_enriched
+max_http_requests: 5
+timeout_seconds: 30
+transport_mode: car
+payment_method_for_review: bankCard
+# La fecha de consulta y la fecha de viaje son distintas. No inferir tarifas históricas.
+departure_time: null # Obligatoria al ejecutar; ISO 8601 con zona explícita.
+cases:
+  - id: madrid_barcelona
+    origin_id: madrid
+    destination_id: barcelona
+    purpose: recorrido largo; inventariar todos los sistemas que devuelva la API
+    official_reference: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+  - id: bizkaia_zaragoza
+    origin_id: bizkaia
+    destination_id: zaragoza
+    purpose: candidato AP-68; comprobar accesos y vigencia de la tarifa a la fecha elegida
+    official_reference: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+  - id: a_coruna_pontevedra
+    origin_id: a_coruna
+    destination_id: pontevedra
+    purpose: candidato AP-9; confirmar estaciones y todos los cobros
+    official_reference: https://www.audasa.es/tarifas/
+  - id: barcelona_tarragona
+    origin_id: barcelona
+    destination_id: tarragona
+    purpose: candidato C-32; la ruta rápida podría elegir otra carretera
+    official_reference: https://territori.gencat.cat/ca/03_infraestructures_i_mobilitat/carreteres/peatges-tarifes-descomptes/tarifes-peatges/index.html
+  - id: sevilla_cadiz
+    origin_id: sevilla
+    destination_id: cadiz
+    purpose: control de posible gratuidad; una lista vacía de peajes no prueba un cero
+    official_reference: https://www.transportes.gob.es/carreteras/peajes-y-tarifas

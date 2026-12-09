@@ -1,0 +1,23 @@
+# Decisión del usuario: cierre de la etapa documental para continuar el estudio.
+# No modifica ni certifica las respuestas de adquisición.
+schema_version: 1
+decision_date_local: '2026-12-08'
+status: closed_with_documented_assumptions
+collection: data/raw/ptv_routes/spain_access_revision_20261209_r1
+acquisition_snapshot: data/raw/ptv_routes/spain_access_revision_20261209_r1/acquisition_snapshot.json
+tariff_registry: data/raw/tolls/validation_2026/tariff_registry.json
+accepted_for_experimental_matrix: true
+acceptance_basis: user_assumption_provider_amounts_accepted
+price_basis: preserve_provider_net_and_existing_vat_normalization
+zero_price_basis: provider_zero_accepted_as_experimental_assumption
+official_tariffs_certified: false
+whole_journey_fares_certified: false
+approved_price_overrides: []
+original_responses_must_remain_unchanged: true
+pending_review:
+  - ap9_whole_journey_application_and_santiago_block
+  - ap9_coruna_macenda_net_to_gross_rounding
+  - remaining_80_cases_official_documentary_contrast
+  - portuguese_tariff_application_and_provider_zero_coverage
+pending_review_blocks_experiments: false
+next_step: build_separate_ptv_economic_bundle_and_freeze_common_inputs

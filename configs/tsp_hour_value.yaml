@@ -1,0 +1,22 @@
+# Referencia económica; no es un salario legal general por hora ni un VOT observado.
+schema_version: 1
+reference_id: es_smi_2026_nominal_hour
+reference_year: 2026
+consulted_on: '2026-12-08'
+annual_gross_eur: 17094
+monthly_gross_eur: 1221
+payments_per_year: 14
+assumed_weekly_hours: 40
+assumed_weeks_per_year: 52
+conversion: annual_gross_eur / (assumed_weekly_hours * assumed_weeks_per_year)
+annual_hours_basis: nominal_2080_not_effective_worked_hours
+salary_source: https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815
+salary_locator: RD 126/2026, artículos 1 y 3.1; vigencia año 2026
+weekly_hours_source: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a34
+weekly_hours_locator: Estatuto de los Trabajadores, artículo 34.1
+interpretation: gross_wage_proxy_for_one_seller_time_not_general_driver_value_of_time
+limitations:
+  - Las 52 semanas son una convención del modelo; no descuentan vacaciones ni festivos.
+  - No representa salario neto, costo laboral empresarial ni disposición a pagar por ahorrar tiempo.
+  - El valor de 9.55 EUR/h para empleados de hogar del artículo 4.2 no se aplica al vendedor.
+  - No se adopta un promedio para conductores particulares de otro año o población como equivalente nacional de 2026.

@@ -50,6 +50,8 @@ class TSPProblem:
         self.time_hours = validate_matrix(time_hours, self.size, "tiempos (h)")
         self.toll_cost_eur = validate_matrix(toll_cost_eur, self.size, "peajes (EUR)")
         self.fuel_cost_eur = validate_matrix(fuel_cost_eur, self.size, "combustible (EUR)")
+        self.fixed_cost_eur = validate_matrix(self.toll_cost_eur + self.fuel_cost_eur,
+                                             self.size, "combustible + peaje (EUR)")
         self._hour_value_eur_per_hour = self._validate_hour_value(hour_value_eur_per_hour)
         self.model_name = "fixed_matrix"
 
@@ -114,6 +116,6 @@ class TSPProblem:
     def cost_matrix_for_hour(self, hour_value_eur_per_hour: float) -> np.ndarray:
         """Crea una vista de costos sin modificar las matrices de componentes."""
         value = self._validate_hour_value(hour_value_eur_per_hour)
-        costs = value * self.time_hours + self.toll_cost_eur + self.fuel_cost_eur
+        costs = self.fixed_cost_eur + value * self.time_hours
         costs.setflags(write=False)
         return costs

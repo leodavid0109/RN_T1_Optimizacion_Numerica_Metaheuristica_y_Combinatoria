@@ -1,0 +1,49 @@
+# Protocolo de correcciones acordado el 2026-12-08. No ejecuta experimentos.
+schema_version: 1
+protocol_id: tsp_correcciones_20261208
+status: preparation_not_final_results
+dataset: data/datasets/spain_tsp_economic_20261013
+dataset_status: experimental_proxy_pending_toll_validation
+include_tolls: true
+hour_values: [10, 25, 50]
+objective_budget_each: 20000
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+algorithms: [aco, ga]
+baselines: [nn, nn_2opt]
+aco_tuning:
+  hour_value: 25
+  seeds: [100, 101, 102, 103, 104]
+  objective_budget_each: 3000
+  grid:
+    n_ants: [10, 30]
+    alpha: [1.0]
+    beta: [2.0, 5.0]
+    rho: [0.2, 0.5]
+  fixed: {q: 1.0, tau0: 1.0}
+  selection: median_final_cost_then_mean_then_lexicographic_parameters
+  selected_parameters: null # Se completa tras el ajuste; no elegir con semillas finales.
+ga:
+  population_size: 100
+  crossover_rate: 0.9
+  mutation_rate: 0.2
+  tournament_size: 3
+  elite_size: 2
+  crossover: ox
+  mutation: inversion
+statistics:
+  summaries: [median, mean, sample_std, min, max, runtime]
+  primary_test: mann_whitney_two_sided
+  correction: holm_across_three_hour_values
+  alpha: 0.05
+  effect: probability_aco_cost_less_than_ga_with_half_ties
+sensitivity:
+  hour_min: 0
+  hour_max: 60
+  coarse_step: 1
+  refinement_step: 0.1
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+  objective_budget_each: 20000
+  algorithm_selection: lowest_median_normalized_cost_across_comparison_scenarios
+  route_equivalence: rotation_only_directed_cycle
+  thresholds: lower_envelope_of_all_candidate_route_costs
+  claim: best_among_found_candidates_not_global_optimum

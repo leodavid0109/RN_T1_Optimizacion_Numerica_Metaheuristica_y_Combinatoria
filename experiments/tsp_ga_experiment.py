@@ -29,6 +29,7 @@ import pandas as pd
 from src.config import load_config
 from src.tsp import GeneticAlgorithm, NearestNeighbor, NearestNeighborTwoOpt, TwoOpt
 from src.tsp.economic_dataset import load_economic_problem
+from src.tsp.protocol import load_protocol
 
 REFERENCIAS = {"nn": NearestNeighbor, "nn_2opt": NearestNeighborTwoOpt, "two_opt": TwoOpt}
 
@@ -41,7 +42,10 @@ def _arcs(route: tuple[int, ...]) -> set[tuple[int, int]]:
 def run_experiment(cfg: dict, results_dir: Path, figures_dir: Path | None = None) -> pd.DataFrame:
     results_dir = Path(results_dir)
     results_dir.mkdir(parents=True, exist_ok=True)
-    seeds = list(range(int(cfg.get("semilla_base", 0)), int(cfg.get("semilla_base", 0)) + int(cfg["n_runs"])))
+    seeds = list(cfg.get("seeds", range(int(cfg.get("semilla_base", 0)),
+                                       int(cfg.get("semilla_base", 0)) + int(cfg["n_runs"]))))
+    if len(seeds) != int(cfg["n_runs"]) or len(set(seeds)) != len(seeds):
+        raise ValueError("seeds debe contener n_runs semillas únicas")
     budget, params = int(cfg["presupuesto"]), dict(cfg["ga"])
     tolls = bool(cfg.get("incluir_peajes", True))
     valores = [float(v) for v in cfg["valores_hora"]]
@@ -140,12 +144,28 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default="configs/tsp_ga_demo_exp.yaml")
     ap.add_argument("--set", action="append", default=[], metavar="CLAVE=VALOR")
+    ap.add_argument("--protocol", help="contrato común de comparación con ACO")
     ap.add_argument("--results"); ap.add_argument("--figures"); ap.add_argument("--no-figures", action="store_true")
     a = ap.parse_args(argv)
     cfg = load_config(a.config, a.set)
+    if a.protocol:
+        if a.set:
+            ap.error("--protocol no admite --set; use la configuración común para la comparación")
+        protocol = load_protocol(a.protocol)
+        cfg.update(dataset=protocol["dataset"], incluir_peajes=protocol["include_tolls"],
+                   valores_hora=protocol["hour_values"], presupuesto=protocol["objective_budget_each"],
+                   seeds=protocol["seeds"], n_runs=len(protocol["seeds"]), ga=protocol["ga"],
+                   referencias=protocol["baselines"])
+        paths = protocol.get('output_paths', {})
+        cfg["salidas"] = {"resultados": paths.get('ga_results', 'results/tsp_correcciones/ga'),
+                          "figuras": paths.get('ga_figures', 'figures/tsp_correcciones/ga')}
     salidas = cfg.get("salidas", {})
     results, figures = a.results or salidas.get("resultados", "results/tsp_ga"), a.figures or salidas.get("figuras", "figures/tsp_ga")
+    if a.protocol and (Path(results).exists() or (not a.no_figures and Path(figures).exists())):
+        ap.error("el destino ya existe; use salidas nuevas para conservar resultados")
     summary = run_experiment(cfg, Path(results), None if a.no_figures else Path(figures))
+    if a.protocol:
+        (Path(results) / "protocolo.json").write_text(json.dumps(protocol, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     pd.set_option("display.width", 200)
     print("ALCANCE:", (Path(results) / "alcance.txt").read_text(encoding="utf-8").strip())
     print(summary.to_string(index=False, float_format=lambda x: f"{x:,.2f}"))

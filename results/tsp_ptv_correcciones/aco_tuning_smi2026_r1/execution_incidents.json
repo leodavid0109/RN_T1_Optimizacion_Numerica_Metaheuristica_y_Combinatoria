@@ -1,0 +1,30 @@
+{
+  "incident": "tool_session_interrupted_after_20_saved_runs",
+  "recovered_complete_runs": 20,
+  "recovered_evaluations": 60000,
+  "recovered_run_sha256": {
+    "41e0cacb99e75f54_seed_100.json": "0d4d8226af4a519f90ca48331b296cef763db7937797b7606198e12e9412e99d",
+    "41e0cacb99e75f54_seed_101.json": "62a2568eab4743fa45441cdde76fa00841d3d33a02fda0b93a67e7a78498f7da",
+    "41e0cacb99e75f54_seed_102.json": "f474da8bdf27f90c06783af8009744511477a746a734672da27314180ec12a96",
+    "41e0cacb99e75f54_seed_103.json": "11b4dfa9233c8a1078e6ad2c09daebe4fd9dfe24e3b24177a3cd4cf9912e3845",
+    "41e0cacb99e75f54_seed_104.json": "1bf6c7cf0d07a1df56295f84506aaa3b273ef109e8aa7b35067dc45bbf040f7d",
+    "7a76a9b28e4672bc_seed_100.json": "18e7cfeae65ce07187194e3cb61a94c38a6dbf2a8a79ac87af7b3f43ca16ea75",
+    "7a76a9b28e4672bc_seed_101.json": "8a8c223e32e8960dec1cda35076b7f074a086f09a6af27734607063e03badd92",
+    "7a76a9b28e4672bc_seed_102.json": "1d07b0d4f058ca7e74abeb8530cfe24a949ca9df578e54c96be41cb623d303b9",
+    "7a76a9b28e4672bc_seed_103.json": "7a243d1037617865ba84b803925c6b808c602c906b077256e8de8ca181e40357",
+    "7a76a9b28e4672bc_seed_104.json": "e70f1fc520c44e09255f4ac4b651e928044235bf3d8ecbd1cd94065b2df6bbfd",
+    "d565d400f8dbab38_seed_100.json": "4028e40f79b791e8457b6bac73d0fe2831534a930c9ccbd1234848f97c2aa0d7",
+    "d565d400f8dbab38_seed_101.json": "0433b3e63b12d127220099c245daf3ca149dfb9c7d6df5aa1874c2ec9cb58ae8",
+    "d565d400f8dbab38_seed_102.json": "06e8ee59cd6349bb54e394a7b33e2fd93e68ce52c22db96bcb77db31a7de33b2",
+    "d565d400f8dbab38_seed_103.json": "88df436438641b8ec24ec8a86e356938fd73f8f33669c2b91861209e784e2417",
+    "d565d400f8dbab38_seed_104.json": "356626cddcb2780b59b63563bed1084cddd7ca0cc7172e85c7f80cc253868796",
+    "de726a6048de6586_seed_100.json": "868bd4edcf7fa0a6548016852bf57f315498d45ea32fe3ba7fd18241d016c6ec",
+    "de726a6048de6586_seed_101.json": "4b9cb73db3c646b1c802c3ee874fdd22b1d89c1877d9750ee43c3a2d48dc882c",
+    "de726a6048de6586_seed_102.json": "02de35b701126eb2c16e035f8e8f53f73527dc15d9f1213aa8a824630e7ad407",
+    "de726a6048de6586_seed_103.json": "f4b5617988eccf67bd9bf10ec039c6000b7393575ae41fe8401ffea6c0b767f0",
+    "de726a6048de6586_seed_104.json": "fba32839c09a5515981595fa14e148f6935f9e24fe8408da914be0889ddbdcfb"
+  },
+  "resumed_without_repeating_saved_runs": true,
+  "unpersisted_partial_run_evaluations_unknown": true,
+  "scope": "Complete saved runs retain exactly 3000 evaluations each; possible discarded partial computation is not counted as another saved run."
+}

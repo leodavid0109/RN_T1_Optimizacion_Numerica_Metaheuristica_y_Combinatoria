@@ -1,0 +1,14 @@
+{
+  "protocol_path": "configs\\tsp_protocol.yaml",
+  "protocol_after_sha256": "2f7041927247d60f5708a734a2bec3688c1f6758a7bf247fa855c5ceb6b563b5",
+  "selection_sha256": "d985aa6613e8ee3e20bfd9ac4cc391ed08a705fad806c27865b67121f154b54a",
+  "selected_parameters": {
+    "n_ants": 30,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.2,
+    "q": 1.0,
+    "tau0": 1.0
+  },
+  "final_experiments_run": false
+}

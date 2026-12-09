@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Refinamiento ACO de umbrales</title>
+<style>body{font:16px/1.5 system-ui;max-width:1250px;margin:35px auto;padding:0 20px;color:#203343}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;border-bottom:1px solid #ccc;text-align:left}img{width:100%}.scroll{overflow:auto}details{margin:12px 0}</style>
+<h1>ACO cerca de los umbrales: revisión del conjunto ampliado</h1>
+<p>120 corridas, cuatro valores, semillas 0–29 y 20.000 evaluaciones por corrida: 2.400.000 evaluaciones de búsqueda.
+Paso ±0,01 veces la referencia (±0,08218269 EUR/h), fijado antes de ejecutar. Parámetros y componentes congelados.
+Los empates centrales se comprueban algebraicamente; no se exige que el optimizador los reproduzca por azar.</p>
+<h2>Nuevas rutas y sondas</h2><p>Se agregaron 67 tours únicos: conjunto 149 →
+216. Nuevas candidatas en la envolvente: 0.</p>
+<div class="scroll"><table><tr><th>Sonda</th><th>EUR/h</th><th>n</th><th>Mejor corrida nueva €</th><th>Mínimo anterior €</th><th>Mínimo ampliado €</th><th>Corridas nuevas mejores que el mínimo anterior</th></tr><tr><td>threshold_0_below</td><td>0.52713147</td><td>30</td><td>761.073316</td><td>756.761915</td><td>756.761915</td><td>0</td></tr><tr><td>threshold_0_above</td><td>0.69149686</td><td>30</td><td>773.592866</td><td>769.109316</td><td>769.109316</td><td>0</td></tr><tr><td>threshold_1_below</td><td>16.82158376</td><td>30</td><td>1968.180531</td><td>1966.566643</td><td>1966.566643</td><td>0</td></tr><tr><td>threshold_1_above</td><td>16.98594914</td><td>30</td><td>2000.457551</td><td>1978.671263</td><td>1978.671263</td><td>0</td></tr></table></div>
+<img src="probe_results.png" alt="Resultados de las cuatro sondas frente a los mínimos conocidos">
+<h2>Estabilidad e intervalos</h2><p><strong>El conjunto ampliado mantiene los intervalos y ganadores anteriores, incluidos los empates en las fronteras.</strong></p>
+<p>Función de mínimo costo sin cambios: sí.
+Conjuntos de ganadores sin cambios: sí.</p><ul><li>Umbral anterior 0.60931416 EUR/h: el empate antiguo sigue siendo óptimo: sí; mejora en ese punto 0.000000 EUR.</li><li>Umbral anterior 16.90376645 EUR/h: el empate antiguo sigue siendo óptimo: sí; mejora en ese punto 0.000000 EUR.</li></ul>
+<p>El cruce entre dos rutas antiguas no se desplaza: sus coeficientes están congelados. Una ruta nueva puede
+quitarles optimalidad y crear otros umbrales. Se revalúa todo el conjunto, sin comparar directamente costos de horas diferentes.</p>
+<div class="scroll"><table><tr><th>Etiqueta ampliada</th><th>Intervalo EUR/h</th><th>Candidata</th><th>Fijo €</th><th>Horas</th><th>Nueva</th></tr><tr><td>E1</td><td>0.00000000 – 0.60931416</td><td>c4731c8ae7fe</td><td>716.696848</td><td>76.00583333</td><td>no</td></tr><tr><td>E2</td><td>0.60931416 – 16.90376645</td><td>89435afa06dd</td><td>717.774319</td><td>74.23750000</td><td>no</td></tr><tr><td>E3</td><td>16.90376645 – ∞</td><td>8f9d89c47a2a</td><td>737.819368</td><td>73.05166667</td><td>no</td></tr></table></div>
+<p>En fronteras compartidas hay empate. Las fracciones y todos los empates exactos se guardan en stability.json.
+En la referencia de 8.218269230769 EUR/h: mínimo anterior 1327.878081 EUR,
+ampliado 1327.878081 EUR; mejora 0.000000 EUR.</p>
+<img src="envelope_comparison.png" alt="Mejora del costo mínimo y comparación de intervalos">
+<h2>Pruebas y alcance</h2><p>22 pruebas automatizadas aprobadas.
+Se verificaron las 120 semillas/casos y sus presupuestos, tours, cierre, costos y convergencia. El casco de rectas
+y las desigualdades independientes coinciden; fronteras y ambos lados se contrastan contra todas las candidatas.
+El conjunto ampliado conserva todas las rutas anteriores y nunca empeora su mínimo.</p>
+<p>Es refinamiento exploratorio posterior a observar los umbrales, con las mismas semillas del protocolo;
+no es una prueba estadística independiente ni un certificado de óptimo global. No se retocaron hiperparámetros.
+Tiempos CPU y transcurridos se conservan; 0 corridas presentan esperas largas frente al CPU.
+No hubo consultas API. Los resultados originales y el estudio anterior permanecen intactos.</p>
+<p><a href="stability.json">Auditoría y estabilidad completas</a> · <a href="probe_summary.csv">Resumen por sonda</a> ·
+<a href="expanded_candidates.json">Conjunto ampliado</a> · <a href="expanded_pair_crossings.csv">Cruces</a> ·
+<a href="unit_tests.xml">Pruebas JUnit</a> · <a href="../audit.json">Auditoría de ejecución</a></p>
+<h2>Recorridos ganadores</h2><details><summary>E1: recorrido</summary><p>alava → bizkaia → cantabria → asturias → a_coruna → pontevedra → ourense → lugo → leon → zamora → salamanca → caceres → badajoz → huelva → sevilla → cadiz → cordoba → jaen → granada → malaga → almeria → murcia → alicante → valencia → castellon → tarragona → girona → barcelona → lleida → zaragoza → huesca → navarra → gipuzkoa → la_rioja → soria → teruel → cuenca → albacete → ciudad_real → toledo → madrid → guadalajara → segovia → avila → valladolid → palencia → burgos → alava</p><p>nn_2opt_scenario_0_seed_00</p></details><details><summary>E2: recorrido</summary><p>alava → bizkaia → cantabria → asturias → lugo → a_coruna → pontevedra → ourense → zamora → salamanca → avila → segovia → valladolid → palencia → burgos → leon → caceres → badajoz → sevilla → huelva → cadiz → cordoba → jaen → granada → malaga → almeria → murcia → alicante → valencia → castellon → tarragona → girona → barcelona → lleida → huesca → zaragoza → teruel → cuenca → albacete → ciudad_real → toledo → madrid → guadalajara → soria → la_rioja → navarra → gipuzkoa → alava</p><p>aco_scenario_0_seed_10, aco_scenario_0_seed_18, aco_scenario_0_seed_20</p></details><details><summary>E3: recorrido</summary><p>alava → bizkaia → cantabria → asturias → leon → lugo → a_coruna → pontevedra → ourense → zamora → burgos → palencia → valladolid → segovia → avila → salamanca → caceres → badajoz → sevilla → huelva → cadiz → cordoba → jaen → granada → malaga → almeria → murcia → alicante → valencia → castellon → tarragona → barcelona → girona → lleida → huesca → zaragoza → teruel → cuenca → albacete → ciudad_real → toledo → madrid → guadalajara → soria → la_rioja → navarra → gipuzkoa → alava</p><p>aco_scenario_2_seed_19</p></details></html>

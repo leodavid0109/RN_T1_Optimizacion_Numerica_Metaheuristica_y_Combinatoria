@@ -1,0 +1,3492 @@
+{
+  "schema_version": 1,
+  "effective_protocol": {
+    "schema_version": 2,
+    "protocol_id": "tsp_ptv_components_smi2026_r1",
+    "status": "aco_tuned_ready_for_final_runs",
+    "dataset": "data/datasets/spain_tsp_economic_ptv_20261209_r1",
+    "dataset_status": "frozen_ptv_components_user_accepted_tariff_assumptions",
+    "dataset_freeze_sha256": "db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f",
+    "tariff_acceptance": "data/datasets/spain_tsp_economic_ptv_20261209_r1/tariff_acceptance.yaml",
+    "cost_model": "fixed_cost_eur_plus_hour_value_times_duration_hours",
+    "fixed_matrix": "fixed_cost_eur.csv",
+    "duration_matrix": "duration_hours.csv",
+    "hour_reference_config": "configs/tsp_hour_value.yaml",
+    "hour_reference_sha256": "6db4222e81718d3fa52efec025b89a63178b5b84371e3ed2bf6017a70283b015",
+    "include_tolls": true,
+    "comparison_hour_multipliers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "historical_hour_values_secondary_only": [
+      10,
+      25,
+      50
+    ],
+    "objective_budget_each": 20000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "algorithms": [
+      "aco",
+      "ga"
+    ],
+    "baselines": [
+      "nn",
+      "nn_2opt"
+    ],
+    "aco_tuning": {
+      "hour_value_multiplier": 1.0,
+      "seeds": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "objective_budget_each": 3000,
+      "grid": {
+        "n_ants": [
+          10,
+          30
+        ],
+        "alpha": [
+          1.0
+        ],
+        "beta": [
+          2.0,
+          5.0
+        ],
+        "rho": [
+          0.2,
+          0.5
+        ]
+      },
+      "fixed": {
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "selection": "median_final_cost_then_mean_then_lexicographic_parameters",
+      "selected_parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "selection_artifact": "results/tsp_ptv_correcciones/aco_tuning_smi2026_r1/selection.json",
+      "selection_artifact_sha256": "d985aa6613e8ee3e20bfd9ac4cc391ed08a705fad806c27865b67121f154b54a",
+      "hour_value": 8.21826923076923
+    },
+    "ga": {
+      "population_size": 100,
+      "crossover_rate": 0.9,
+      "mutation_rate": 0.2,
+      "tournament_size": 3,
+      "elite_size": 2,
+      "crossover": "ox",
+      "mutation": "inversion"
+    },
+    "statistics": {
+      "summaries": [
+        "median",
+        "mean",
+        "sample_std",
+        "min",
+        "max",
+        "runtime"
+      ],
+      "primary_test": "mann_whitney_two_sided",
+      "correction": "holm_across_three_reference_hour_scenarios",
+      "alpha": 0.05,
+      "effect": "probability_aco_cost_less_than_ga_with_half_ties"
+    },
+    "sensitivity": {
+      "hour_min_reference_multiplier": 0.0,
+      "hour_max_reference_multiplier": 8.0,
+      "coarse_step_reference_multiplier": 0.1,
+      "refinement_step_reference_multiplier": 0.01,
+      "primary_reference_multiplier": 1.0,
+      "expand_range_if_no_transition": "report_no_change_within_range_before_extending",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "objective_budget_each": 20000,
+      "algorithm_selection": "lowest_median_normalized_cost_across_comparison_scenarios",
+      "route_equivalence": "rotation_only_directed_cycle",
+      "thresholds": "lower_envelope_of_all_candidate_route_costs",
+      "cross_evaluate_all_candidate_routes": true,
+      "threshold_formula": "(fixed_cost_route_b-fixed_cost_route_a)/(duration_route_a-duration_route_b)",
+      "report": [
+        "best_at_reference",
+        "intervals_eur_per_hour",
+        "intervals_reference_multiples",
+        "ties",
+        "route_changes"
+      ],
+      "claim": "best_among_found_candidates_not_global_optimum",
+      "hour_min": 0.0,
+      "hour_max": 65.74615384615385,
+      "coarse_step": 0.8218269230769231,
+      "refinement_step": 0.0821826923076923
+    },
+    "output_paths": {
+      "aco": "results/tsp_ptv_correcciones/aco.json",
+      "ga_results": "results/tsp_ptv_correcciones/ga",
+      "ga_figures": "figures/tsp_ptv_correcciones/ga"
+    },
+    "hour_reference": {
+      "schema_version": 1,
+      "reference_id": "es_smi_2026_nominal_hour",
+      "reference_year": 2026,
+      "consulted_on": "2026-12-08",
+      "annual_gross_eur": 17094,
+      "monthly_gross_eur": 1221,
+      "payments_per_year": 14,
+      "assumed_weekly_hours": 40,
+      "assumed_weeks_per_year": 52,
+      "conversion": "annual_gross_eur / (assumed_weekly_hours * assumed_weeks_per_year)",
+      "annual_hours_basis": "nominal_2080_not_effective_worked_hours",
+      "salary_source": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+      "salary_locator": "RD 126/2026, artículos 1 y 3.1; vigencia año 2026",
+      "weekly_hours_source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a34",
+      "weekly_hours_locator": "Estatuto de los Trabajadores, artículo 34.1",
+      "interpretation": "gross_wage_proxy_for_one_seller_time_not_general_driver_value_of_time",
+      "limitations": [
+        "Las 52 semanas son una convención del modelo; no descuentan vacaciones ni festivos.",
+        "No representa salario neto, costo laboral empresarial ni disposición a pagar por ahorrar tiempo.",
+        "El valor de 9.55 EUR/h para empleados de hogar del artículo 4.2 no se aplica al vendedor.",
+        "No se adopta un promedio para conductores particulares de otro año o población como equivalente nacional de 2026."
+      ],
+      "assumed_annual_hours": 2080.0,
+      "eur_per_hour": 8.21826923076923
+    },
+    "hour_values": [
+      4.109134615384615,
+      8.21826923076923,
+      16.43653846153846
+    ],
+    "primary_hour_value_eur_per_hour": 8.21826923076923
+  },
+  "protocol_sha256": "2f7041927247d60f5708a734a2bec3688c1f6758a7bf247fa855c5ceb6b563b5",
+  "dataset_freeze_sha256": "db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f",
+  "aco_selection_sha256": "d985aa6613e8ee3e20bfd9ac4cc391ed08a705fad806c27865b67121f154b54a",
+  "tasks": [
+    {
+      "job_id": "aco_scenario_0_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 0,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_00",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 0,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 0,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_00",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 0,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 0,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_00",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 0,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 1,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_01",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 1,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 1,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_01",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 1,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 1,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_01",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 1,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 2,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_02",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 2,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 2,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_02",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 2,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 2,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_02",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 2,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 3,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_03",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 3,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 3,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_03",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 3,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 3,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_03",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 3,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 4,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_04",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 4,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 4,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_04",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 4,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 4,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_04",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 4,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 5,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_05",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 5,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 5,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_05",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 5,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 5,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_05",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 5,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 6,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_06",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 6,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 6,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_06",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 6,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 6,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_06",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 6,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 7,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_07",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 7,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 7,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_07",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 7,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 7,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_07",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 7,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 8,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_08",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 8,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 8,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_08",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 8,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 8,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_08",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 8,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 9,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_09",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 9,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 9,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_09",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 9,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 9,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_09",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 9,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 10,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_10",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 10,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 10,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_10",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 10,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 10,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_10",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 10,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 11,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_11",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 11,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 11,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_11",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 11,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 11,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_11",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 11,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 12,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_12",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 12,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 12,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_12",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 12,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 12,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_12",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 12,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 13,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_13",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 13,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 13,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_13",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 13,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 13,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_13",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 13,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 14,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_14",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 14,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 14,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_14",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 14,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 14,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_14",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 14,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 15,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_15",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 15,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 15,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_15",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 15,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 15,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_15",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 15,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 16,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_16",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 16,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 16,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_16",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 16,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 16,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_16",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 16,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 17,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_17",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 17,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 17,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_17",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 17,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 17,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_17",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 17,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 18,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_18",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 18,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 18,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_18",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 18,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 18,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_18",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 18,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 19,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_19",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 19,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 19,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_19",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 19,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 19,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_19",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 19,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 20,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_20",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 20,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 20,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_20",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 20,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 20,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_20",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 20,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 21,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_21",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 21,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 21,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_21",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 21,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 21,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_21",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 21,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 22,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_22",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 22,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 22,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_22",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 22,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 22,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_22",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 22,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 23,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_23",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 23,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 23,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_23",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 23,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 23,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_23",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 23,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 24,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_24",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 24,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 24,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_24",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 24,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 24,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_24",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 24,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 25,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_25",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 25,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 25,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_25",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 25,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 25,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_25",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 25,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 26,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_26",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 26,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 26,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_26",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 26,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 26,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_26",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 26,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 27,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_27",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 27,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 27,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_27",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 27,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 27,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_27",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 27,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 28,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_28",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 28,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 28,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_28",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 28,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 28,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_28",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 28,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_0_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 0,
+      "seed": 29,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_0_seed_29",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 0,
+      "seed": 29,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_1_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 1,
+      "seed": 29,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_1_seed_29",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 1,
+      "seed": 29,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_scenario_2_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "scenario": 2,
+      "seed": 29,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "ga_scenario_2_seed_29",
+      "role": "final",
+      "algorithm": "ga",
+      "scenario": 2,
+      "seed": 29,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {
+        "population_size": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_size": 2,
+        "crossover": "ox",
+        "mutation": "inversion"
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "nn_scenario_0_seed_00",
+      "role": "baseline",
+      "algorithm": "nn",
+      "scenario": 0,
+      "seed": 0,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {},
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "nn_2opt_scenario_0_seed_00",
+      "role": "baseline",
+      "algorithm": "nn_2opt",
+      "scenario": 0,
+      "seed": 0,
+      "hour_value_eur_per_hour": 4.109134615384615,
+      "parameters": {},
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "nn_scenario_1_seed_00",
+      "role": "baseline",
+      "algorithm": "nn",
+      "scenario": 1,
+      "seed": 0,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {},
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "nn_2opt_scenario_1_seed_00",
+      "role": "baseline",
+      "algorithm": "nn_2opt",
+      "scenario": 1,
+      "seed": 0,
+      "hour_value_eur_per_hour": 8.21826923076923,
+      "parameters": {},
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "nn_scenario_2_seed_00",
+      "role": "baseline",
+      "algorithm": "nn",
+      "scenario": 2,
+      "seed": 0,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {},
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "nn_2opt_scenario_2_seed_00",
+      "role": "baseline",
+      "algorithm": "nn_2opt",
+      "scenario": 2,
+      "seed": 0,
+      "hour_value_eur_per_hour": 16.43653846153846,
+      "parameters": {},
+      "budget_requested": 20000
+    }
+  ],
+  "code_sha256": {
+    "experiments\\freeze_tsp_aco_tuning.py": "ba5b952dd28d2d3496ba21f0a13386289a0d2ef63dea554642a034f5ec5f2f7a",
+    "experiments\\run_tsp_final_comparison.py": "240cedd8669f24c1c9c9a54a70f06916b0fb98114e6efd3d28e0bc1a006e9259",
+    "experiments\\tune_tsp_aco_protocol.py": "bb78fdd0a8d3a781d7e73b37b716b1be01c51d34e2391e3bf51c373f483d4f0e",
+    "src\\config.py": "b5deb3bcfbe95c917267c3318d3433641e9e5e9a1eaa47657405f9d8b630502c",
+    "src\\tsp\\__init__.py": "d85eee2005e77609ee13fca15a0691e2819c799061ff4d6bcb752415e4fe8d33",
+    "src\\tsp\\aco.py": "30e023cbd10d489d5339c4fefd9c2ae6e0f64a25539fbe3e488b2ea42fe2948d",
+    "src\\tsp\\alternatives.py": "6e4bb63cbedca414b10f7fa15f725c42aeeb003f707a4366bb6a3f7a189afff5",
+    "src\\tsp\\baselines.py": "609ddcd1a41d16f453310515ad07f2c035e0f2203069a0784e2b87a41a1dd9c8",
+    "src\\tsp\\cities.py": "ca7c42a2214bdd3b2a624c1f88af37353bd258267e77ffa8ce57cec250246e9e",
+    "src\\tsp\\contracts.py": "692ee7e6c8d67741336b34ea75ed33ad88763f63fe1dc5949422e973fd624fe5",
+    "src\\tsp\\economic_dataset.py": "5beaf04b57c55d8cde7cb8c90689c8cf7a8b4ddff67c8208e563a759af56cc3f",
+    "src\\tsp\\etl\\__init__.py": "3be0354bdcc3365bcf91558e1e9fae0a8302afb92b45224e835e242d7e4275a3",
+    "src\\tsp\\etl\\acquisition.py": "7d6889adba03c161c10fc2b81a8e8e7a91f4f0d43fd7db8183cf3dc68e2fbd23",
+    "src\\tsp\\etl\\config.py": "afda9931ecac2bd8a96554a316d112500a1eaee71e864452f84d28aedeeffde5",
+    "src\\tsp\\etl\\dataset_export.py": "22070bee9ca030f755aab9a50f175cd141bf5220962621b336b12f3554610b64",
+    "src\\tsp\\etl\\economics.py": "b240c5a8d8ee89d92d5d08c6e44630611679a00edeca66fac6b0cafe286ba3f0",
+    "src\\tsp\\etl\\here.py": "bdcc02846fca35676adbc469ae31758d5dfe8edda32d7f207219ee48d5c23d23",
+    "src\\tsp\\etl\\matrices.py": "d5526b71a7e7ec3f55e088797164a161afc6aba3740d37f9afb210189ea36a51",
+    "src\\tsp\\etl\\matrix_validation.py": "8be848eff4b9fd1255a400044fe4ef084c31ba5e30788b7d2c14319341908938",
+    "src\\tsp\\etl\\ors.py": "44cf4b37561b9612cf01e0ff71db0de6035cd7cc236dc559684bfc09f197d331",
+    "src\\tsp\\etl\\ors_extras.py": "0c08363843c39d714ae1d9de66486967f490bf8413873cc6a9642c5b251263d1",
+    "src\\tsp\\etl\\overpass_pilot.py": "bea677640b3180315eeda087454a4fa6c2db5b5510436030d45e84ce68f120e8",
+    "src\\tsp\\etl\\pilot_analysis.py": "bf7954e1973e6648636ad7eeeb0a1eccd2519c7f03bf5557e3e6cdd8073703df",
+    "src\\tsp\\etl\\ptv.py": "39af44b0133e67072560a26654fd4c76882228421ce8b975ce6bedd2c5fa7193",
+    "src\\tsp\\etl\\ptv_access_revision.py": "f62188cf426658a28190033da52b51571b76ad39735c78ffd71ddc67af7a80a3",
+    "src\\tsp\\etl\\ptv_collection.py": "0aa1d8243c569f128883cab2deb80089656496d5c487ad0a47e6a46fa367242a",
+    "src\\tsp\\etl\\store.py": "0f8401b6bdc44ce21fc74e8a1a3a55d667a7656d6d55f57422474068a0ee9bb1",
+    "src\\tsp\\etl\\toll_coverage.py": "7c5a7594d021a9925b8f71e5dab3620568bf4ee701ab3e69703ca578ae4229e2",
+    "src\\tsp\\etl\\toll_infrastructure.py": "e814b642be85f3c1d737e508e794398284fff44f9ccc8c2d16260c652672e6d8",
+    "src\\tsp\\etl\\toll_operation.py": "70d06dec8a0388ae526ed863184f9f4eaeee80c5a4dc867287c773722102c855",
+    "src\\tsp\\etl\\toll_pilot_analysis.py": "15bd89f8a9e5a3c02bab8cfeb3b0d23d3e03afb658bdd88f261c0024c429d2d5",
+    "src\\tsp\\etl\\toll_road_catalog.py": "fa49d7479f0a8e237a6cc7a4c525b4535f5e7a122f316d2ddc6c4bd76b7a5dad",
+    "src\\tsp\\etl\\toll_stations.py": "188f9df83abe1eefb3500bc241f3c4db9f6efe88388f7affa3b93605553b493a",
+    "src\\tsp\\etl\\toll_tariffs.py": "98d942b2a8426a318d44b2d0fad8c890f2eba5c3663568a8901379b9a4995f3f",
+    "src\\tsp\\etl\\tollguru.py": "a1665185be1550220b194dd3806b5f20ca1cca517619a5cc0a6980da2f0ab419",
+    "src\\tsp\\evaluation.py": "5d6df617658eb6cec4cb8aee1d781f9bd3ada0bb67960d12717b9d60c7daf5f9",
+    "src\\tsp\\exact.py": "21ec144a270ff23082feab9c45eb43a770959e69fc659bb389d9825e65164edd",
+    "src\\tsp\\ga.py": "8004c1cfba38e905e18cf71758ca618e38f38e79b50229d70b17c07784ac133b",
+    "src\\tsp\\hour_value.py": "317af789ad60162e1448bc93102c0f16fab0c8d852cc70a8f9186e1275bfd86d",
+    "src\\tsp\\matrices.py": "dbd14574defd0c6a4986edf5b770a58875ab810ea75249e04734c76983058ef7",
+    "src\\tsp\\models.py": "60441b7a69536bf0914b342c41a633a05050af017b35929fbca3074edd29a946",
+    "src\\tsp\\problem.py": "2414b630d925525f1ba6785b3ba9f247563b14dadefae85b935246c27ba11873",
+    "src\\tsp\\protocol.py": "183a8411379e41160446605c0a5f7050b7043d985b13c122c79e0e61a503de77",
+    "src\\tsp\\ptv_economic_bundle.py": "1ec9ff51a16db71e4a5b2cbd7ed89ff8057ef4da3b4e7266cb00b93112f186a9"
+  }
+}

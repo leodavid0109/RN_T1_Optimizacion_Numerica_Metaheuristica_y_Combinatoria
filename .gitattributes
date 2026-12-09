@@ -1,3 +1,14 @@
 # Dataset checksums are byte-level; preserve their LF/JSONL/gzip bytes across platforms.
 data/datasets/spain_tsp_2026/** -text
 data/datasets/spain_tsp_economic_20261013/** -text
+
+# Los contratos de las corridas incluyen hashes del código y de los artefactos.
+# Conservar los bytes originales evita romperlos con core.autocrlf en Windows.
+src/config.py -text
+src/tsp/** -text
+experiments/*tsp*.py -text
+configs/tsp*.yaml -text
+configs/archive/tsp*.yaml -text
+results/tsp_ptv_correcciones/** -text
+docs/assets/tsp_ptv_20261209/** -text
+docs/index.html -text

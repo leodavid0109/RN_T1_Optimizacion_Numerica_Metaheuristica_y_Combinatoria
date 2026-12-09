@@ -1,0 +1,377 @@
+{
+  "job_id": "aco_threshold_0_below_seed_02",
+  "role": "final",
+  "algorithm": "aco",
+  "phase": "threshold_neighborhood",
+  "scenario": 0,
+  "probe_label": "threshold_0_below",
+  "hour_value_eur_per_hour": 0.5271314714585976,
+  "seed": 2,
+  "parameters": {
+    "n_ants": 30,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.2,
+    "q": 1.0,
+    "tau0": 1.0
+  },
+  "budget_requested": 20000,
+  "contract_sha256": "81a23cb0290d9e0d07e02c4e48eb70f51da4318f04a9e26aea690c3d76f5a556",
+  "execution_session": "20261209T190823486432Z",
+  "concurrent_workers": 8,
+  "objective_evaluations": 20000,
+  "stop_reason": "presupuesto_agotado",
+  "best_cost_eur": 761.9212410656335,
+  "route_indices": [
+    36,
+    43,
+    33,
+    8,
+    0,
+    24,
+    31,
+    19,
+    44,
+    11,
+    4,
+    27,
+    32,
+    34,
+    23,
+    25,
+    45,
+    35,
+    5,
+    9,
+    6,
+    37,
+    20,
+    10,
+    14,
+    22,
+    17,
+    29,
+    3,
+    30,
+    2,
+    42,
+    12,
+    39,
+    16,
+    7,
+    26,
+    21,
+    46,
+    40,
+    15,
+    1,
+    13,
+    41,
+    28,
+    18,
+    38
+  ],
+  "tour_city_ids": [
+    "segovia",
+    "valladolid",
+    "palencia",
+    "burgos",
+    "alava",
+    "la_rioja",
+    "navarra",
+    "gipuzkoa",
+    "bizkaia",
+    "cantabria",
+    "asturias",
+    "lugo",
+    "ourense",
+    "pontevedra",
+    "a_coruna",
+    "leon",
+    "zamora",
+    "salamanca",
+    "avila",
+    "caceres",
+    "badajoz",
+    "sevilla",
+    "huelva",
+    "cadiz",
+    "cordoba",
+    "jaen",
+    "granada",
+    "malaga",
+    "almeria",
+    "murcia",
+    "alicante",
+    "valencia",
+    "castellon",
+    "tarragona",
+    "girona",
+    "barcelona",
+    "lleida",
+    "huesca",
+    "zaragoza",
+    "teruel",
+    "cuenca",
+    "albacete",
+    "ciudad_real",
+    "toledo",
+    "madrid",
+    "guadalajara",
+    "soria"
+  ],
+  "closed_tour_city_ids": [
+    "segovia",
+    "valladolid",
+    "palencia",
+    "burgos",
+    "alava",
+    "la_rioja",
+    "navarra",
+    "gipuzkoa",
+    "bizkaia",
+    "cantabria",
+    "asturias",
+    "lugo",
+    "ourense",
+    "pontevedra",
+    "a_coruna",
+    "leon",
+    "zamora",
+    "salamanca",
+    "avila",
+    "caceres",
+    "badajoz",
+    "sevilla",
+    "huelva",
+    "cadiz",
+    "cordoba",
+    "jaen",
+    "granada",
+    "malaga",
+    "almeria",
+    "murcia",
+    "alicante",
+    "valencia",
+    "castellon",
+    "tarragona",
+    "girona",
+    "barcelona",
+    "lleida",
+    "huesca",
+    "zaragoza",
+    "teruel",
+    "cuenca",
+    "albacete",
+    "ciudad_real",
+    "toledo",
+    "madrid",
+    "guadalajara",
+    "soria",
+    "segovia"
+  ],
+  "breakdown": {
+    "closed_route": [
+      36,
+      43,
+      33,
+      8,
+      0,
+      24,
+      31,
+      19,
+      44,
+      11,
+      4,
+      27,
+      32,
+      34,
+      23,
+      25,
+      45,
+      35,
+      5,
+      9,
+      6,
+      37,
+      20,
+      10,
+      14,
+      22,
+      17,
+      29,
+      3,
+      30,
+      2,
+      42,
+      12,
+      39,
+      16,
+      7,
+      26,
+      21,
+      46,
+      40,
+      15,
+      1,
+      13,
+      41,
+      28,
+      18,
+      38,
+      36
+    ],
+    "total_distance_km": 6638.315999999999,
+    "total_time_hours": 75.17416666666668,
+    "seller_time_cost_eur": 39.626669090673865,
+    "toll_cost_eur": 59.45,
+    "fuel_cost_eur": 662.8445719749595,
+    "total_cost_eur": 761.9212410656335,
+    "selected_alternative_ids": []
+  },
+  "runtime_seconds": 95.48803250000128,
+  "runtime_cpu_seconds": 92.390625,
+  "worker_pid": 25336,
+  "convergence": [
+    {
+      "evaluations": 1,
+      "best_cost_eur": 1804.5771170910305
+    },
+    {
+      "evaluations": 2,
+      "best_cost_eur": 1801.9641159335886
+    },
+    {
+      "evaluations": 4,
+      "best_cost_eur": 1765.6836592161949
+    },
+    {
+      "evaluations": 5,
+      "best_cost_eur": 1589.2753037421953
+    },
+    {
+      "evaluations": 11,
+      "best_cost_eur": 1514.3682953561386
+    },
+    {
+      "evaluations": 14,
+      "best_cost_eur": 1505.7020735152241
+    },
+    {
+      "evaluations": 21,
+      "best_cost_eur": 1424.5857857387782
+    },
+    {
+      "evaluations": 31,
+      "best_cost_eur": 1395.1587046417699
+    },
+    {
+      "evaluations": 148,
+      "best_cost_eur": 1383.931086361581
+    },
+    {
+      "evaluations": 173,
+      "best_cost_eur": 1341.227566770025
+    },
+    {
+      "evaluations": 307,
+      "best_cost_eur": 1309.3604480448996
+    },
+    {
+      "evaluations": 375,
+      "best_cost_eur": 1289.1400963784336
+    },
+    {
+      "evaluations": 446,
+      "best_cost_eur": 1287.3658219552847
+    },
+    {
+      "evaluations": 530,
+      "best_cost_eur": 1224.6145174336316
+    },
+    {
+      "evaluations": 611,
+      "best_cost_eur": 1218.0284546639696
+    },
+    {
+      "evaluations": 657,
+      "best_cost_eur": 1198.321140432413
+    },
+    {
+      "evaluations": 668,
+      "best_cost_eur": 1165.1686597641815
+    },
+    {
+      "evaluations": 688,
+      "best_cost_eur": 1154.5172490232774
+    },
+    {
+      "evaluations": 692,
+      "best_cost_eur": 1011.0288590435883
+    },
+    {
+      "evaluations": 820,
+      "best_cost_eur": 990.8082162273798
+    },
+    {
+      "evaluations": 862,
+      "best_cost_eur": 975.5188914616828
+    },
+    {
+      "evaluations": 874,
+      "best_cost_eur": 917.1851305443683
+    },
+    {
+      "evaluations": 881,
+      "best_cost_eur": 900.3589683017535
+    },
+    {
+      "evaluations": 1084,
+      "best_cost_eur": 896.7851401162853
+    },
+    {
+      "evaluations": 1093,
+      "best_cost_eur": 880.9218895488345
+    },
+    {
+      "evaluations": 1113,
+      "best_cost_eur": 865.6340080308835
+    },
+    {
+      "evaluations": 1177,
+      "best_cost_eur": 855.319436152112
+    },
+    {
+      "evaluations": 1306,
+      "best_cost_eur": 843.2942098467194
+    },
+    {
+      "evaluations": 1393,
+      "best_cost_eur": 829.848296046797
+    },
+    {
+      "evaluations": 1506,
+      "best_cost_eur": 804.4916475599503
+    },
+    {
+      "evaluations": 1735,
+      "best_cost_eur": 796.7264357519651
+    },
+    {
+      "evaluations": 2316,
+      "best_cost_eur": 788.2981830953073
+    },
+    {
+      "evaluations": 2725,
+      "best_cost_eur": 767.869011254288
+    },
+    {
+      "evaluations": 3096,
+      "best_cost_eur": 762.5828935703278
+    },
+    {
+      "evaluations": 11042,
+      "best_cost_eur": 761.9212410656335
+    }
+  ]
+}

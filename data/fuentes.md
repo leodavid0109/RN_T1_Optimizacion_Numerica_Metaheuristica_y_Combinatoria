@@ -247,3 +247,113 @@ Fuentes oficiales revisadas el 2026-10-13:
   `python -m experiments.report_tsp_toll_stations`. El informe usa el
   inventario OSM parcial existente y las tres geometrías rápidas; no hizo
   llamadas de red y permanece en directorios excluidos de Git.
+
+### Preparación del piloto HERE (2026-12-08)
+
+Documentación consultada; no se adquirieron datos reales de la API:
+
+- [Inicio y credenciales de Routing v8](https://docs.here.com/routing/docs/routing-v8-get-started).
+- [Peajes para una ruta](https://docs.here.com/routing/docs/routing-v8-tolls-for-route).
+  Precios aproximados y opciones de pago; peajes consumen una transacción
+  adicional. No acredita por sí solo cobertura tarifaria española.
+- [Referencia de parámetros](https://docs.here.com/routing/reference/routing-api-v8-calculateroutes).
+- [Tráfico y fecha de viaje](https://docs.here.com/routing/docs/routing-v8-traffic-in-routing).
+
+Configuración: `configs/tsp_toll_pilot.yaml`. Procedimiento y criterio de contraste:
+`docs/tsp_piloto_peajes.md`. Los enlaces de operadores del piloto son candidatos
+para la revisión; aún no constituyen evidencia tarifaria de esos recorridos.
+
+### Alternativa sin tarjeta PTV (2026-12-08)
+
+- [FAQ de PTV Developer](https://developer.myptv.com/en/help/faq-help): activación
+  del producto gratuito sin datos de pago; uso para pruebas/integración y límites.
+- [Map Matching + Routing para peajes de trazados](https://developer.myptv.com/en/documentation/map-matching-api/concepts/recalculate-toll-and-emissions).
+- [Cobertura PTV](https://developer.myptv.com/en/resources/map-data/map-data): España
+  aparece con datos de peaje; no certifica cada recorrido ni precio de nuestro caso.
+- [Peajes e importes sin IVA](https://developer.myptv.com/en/documentation/routing-api/concepts/toll-routing).
+
+Solo evaluación documental y conteos offline de geometrías locales; no se
+realizaron llamadas autenticadas ni se incorporaron precios de PTV.
+
+Para implementar el piloto se verificaron las especificaciones públicas
+[Map Matching v1.11](https://api.myptv.com/meta/services/mapmatch/v1/openapi.json)
+y [Routing v1.44](https://api.myptv.com/meta/services/routing/v1/openapi.json),
+consultadas el 2026-12-08. Se usó el formato de track, resultados de ajuste,
+autenticación por cabecera, perfil EUR_CAR y geometría GeoJSON. Descargar estas
+especificaciones públicas no constituye una consulta autenticada de peajes.
+
+### Contraste AP-9 del piloto (2026-12-08)
+
+- [Peajes AP-9 vigentes desde 01-01-2026, Ministerio de Transportes](https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf).
+  PDF descargado, página 1 renderizada y revisada. SHA-256:
+  `db30ec2a1d61f226d22354663e6d0408693e3a9994f4a310578ca70b441be006`.
+  Transcripción seleccionada en `data/reference/ap9_tariff_check_2026.csv`.
+- [Tarifas del operador AUDASA](https://www.audasa.es/la-autopista/tarifas-y-descuentos/):
+  publica año 2026 e IVA incluido; su calculadora no estuvo accesible desde
+  la conexión de revisión. No se simula una respuesta de la calculadora.
+- [Recorrido completo en prensa, El Ideal Gallego](https://www.elidealgallego.com/a-coruna/2026-01-02/cuanto-cuesta-la-autopista-entre-a-coruna-y-vigo-827871.html).
+  Corroboración secundaria; no sustituye la confirmación de accesos y cobros del operador.
+- [Canal oficial de contacto AUDASA](https://www.audasa.es/contacto/).
+
+El contraste se reproduce sin red con `python -m experiments.review_tsp_ptv_ap9`.
+Los resultados del proveedor y la revisión quedan en el directorio local ignorado
+`data/raw/ptv_toll_pilot/ap9_prueba_1/official_review/`.
+
+## Extracción PTV por extremos (consulta: 2026-12-08)
+
+La procedencia documentada, las limitaciones y los comandos de recogida están
+en [extracción PTV](../docs/tsp_extraccion_ptv.md). PTV integra fuentes externas
+de tarifas; las páginas revisadas no identifican una fuente documental concreta
+por importe AUDASA. Se conservan operador y versión de cada respuesta.
+
+- [PTV: retrasos de disponibilidad de tarifas](https://support.ptvlogistics.com/hc/en-001/articles/20668705141148-PTV-Developer-Delayed-Availability-of-Toll-Tariffs-in-PTV-Developer-APIs).
+- [PTV: cálculo de peajes, importes sin IVA y versiones](https://developer.myptv.com/en/documentation/routing-api/concepts/toll-routing).
+- [PTV: cobertura por país y limitaciones por tipo de vehículo](https://developer.myptv.com/en/documentation/data-api/concepts/map-information).
+- [PTV: límites y cálculo de transacciones](https://developer.myptv.com/en/help/faq-help).
+- [PTV: finalidad y cuota del plan gratuito](https://support.ptvlogistics.com/hc/en-001/articles/28245624022940-PTV-Developer-How-to-use-the-Free-subscription-in-PTV-Developer-and-understand-its-limits).
+- [Autoridade Tributária: artículo 18 del Código del IVA portugués](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/ra/Pages/iva18ra_202503.aspx).
+  Tipo normal del 23 % para Portugal continental; no se aplica a Madeira o
+  Azores. Se usa en el desglose fiscal de rutas PTV que cruzan Portugal.
+- [Brisa: cálculo de peajes e IVA](https://www.brisaconcessao.pt/pt/clientes/portagens/taxas-de-portagem).
+  La concesionaria añade IVA y redondea al múltiplo de 0,05 EUR. Añadir IVA a
+  netos PTV ya redondeados sigue siendo una estimación de precio.
+
+## Validación AP-9 y preparación de 94 casos (consulta: 2026-12-08)
+
+- [Ministerio: AP-9, tarifas 2026](https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf).
+  Páginas 1–2, columna ligeros, recorridos directos e inversos. Se verificó
+  visualmente la copia local con SHA-256
+  `db30ec2a1d61f226d22354663e6d0408693e3a9994f4a310578ca70b441be006`.
+- [AUDASA: folleto 2026](https://www.audasa.es/wp-content/uploads/pdf/tarifas/2026/Tarifas-20260101.pdf).
+  Página 2: mismas siete filas relevantes; importes con IVA del 21 %.
+- [AUDASA: calculadora y categorías](https://www.audasa.es/la-autopista/tarifas-y-descuentos/).
+  Confirma que turismo sin remolque pertenece a ligeros. No se obtuvo un
+  resultado de su calculadora por fallo de conexión; no se cita como
+  confirmación del precio del viaje completo.
+- [BOE: RD 483/2021, apartado Quinto](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-12422).
+  Distingue recorridos internos gratuitos en Santiago de los que continúan
+  por tramos contiguos. Evita asumir que el bloque es gratuito para cualquier
+  ruta; su aplicación y suma para los accesos concretos sigue pendiente.
+
+Transcripción y reglas en `data/reference/ap9_validation_2026.json`.
+Contraste reproducible: `python -m experiments.validate_tsp_ptv_tariffs`.
+Resultados locales en `data/raw/tolls/validation_2026/`; metodología y
+pendientes en [extracción PTV](../docs/tsp_extraccion_ptv.md).
+
+## Referencia del valor de la hora (consulta: 2026-12-08)
+
+- [BOE: RD 126/2026, SMI 2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815).
+  Artículos 1 y 3.1: 1.221 EUR mensuales y 17.094 EUR anuales; se usa la
+  cuantía de 2026 por coincidir con la fecha de las rutas. El valor horario
+  del artículo 4.2 corresponde al servicio de hogar y no se traslada al vendedor.
+- [BOE: Estatuto de los Trabajadores, artículo 34.1](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a34).
+  Máximo ordinario general de 40 horas semanales de promedio anual.
+
+La conversión del modelo usa 40 horas por 52 semanas nominales:
+17.094/2.080 = 8,21826923076923 EUR/h. Las 52 semanas son un supuesto
+explícito; no descuentan vacaciones ni festivos y no determinan un salario
+legal general por hora. Se usa como aproximación salarial al costo del
+tiempo de un vendedor, no como valor observado de todos los conductores
+particulares ni como costo laboral total del empleador. Configuración y
+limitaciones en `configs/tsp_hour_value.yaml`. Los datos de combustible
+de octubre se conservan como escenario controlado, sin actualización de precios.

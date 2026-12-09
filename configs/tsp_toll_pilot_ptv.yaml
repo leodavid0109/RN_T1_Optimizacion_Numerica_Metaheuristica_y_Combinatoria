@@ -1,0 +1,13 @@
+schema_version: 1
+provider: PTV
+ors_routes: data/datasets/spain_tsp_2026/routes/ors_enriched
+case_id: a_coruna_pontevedra
+origin_id: a_coruna
+destination_id: pontevedra
+official_reference: https://www.audasa.es/tarifas/
+max_http_requests: 5 # Por invocación, incluyendo consultas de estado. Una sola ruta.
+timeout_seconds: 30
+maximum_polling_period_ms: 10000
+profile: EUR_CAR
+departure_time: null # Se exige fecha con zona al consultar Routing.
+max_track_positions: 16200

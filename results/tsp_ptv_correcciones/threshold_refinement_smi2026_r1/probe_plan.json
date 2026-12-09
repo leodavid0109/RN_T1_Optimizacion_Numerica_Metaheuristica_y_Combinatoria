@@ -1,0 +1,2336 @@
+{
+  "reference_exact_fraction": "8547/1040",
+  "step_exact_fraction": "8547/104000",
+  "step_eur_per_hour": 0.0821826923076923,
+  "cases": [
+    {
+      "label": "threshold_0_below",
+      "scenario": 0,
+      "old_threshold_index": 0,
+      "old_threshold_exact_fraction": "404051454847521/663125000000000",
+      "side": "below",
+      "value_exact_fraction": "4544202741142773/8620625000000000",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "offset_exact_fraction": "8547/104000",
+      "clipped_at_zero": false
+    },
+    {
+      "label": "threshold_0_above",
+      "scenario": 1,
+      "old_threshold_index": 0,
+      "old_threshold_exact_fraction": "404051454847521/663125000000000",
+      "side": "above",
+      "value_exact_fraction": "5961135084892773/8620625000000000",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "offset_exact_fraction": "8547/104000",
+      "clipped_at_zero": false
+    },
+    {
+      "label": "threshold_1_below",
+      "scenario": 2,
+      "old_threshold_index": 1,
+      "old_threshold_exact_fraction": "3006757456885437/177875000000000",
+      "side": "below",
+      "value_exact_fraction": "38897809736385681/2312375000000000",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "offset_exact_fraction": "8547/104000",
+      "clipped_at_zero": false
+    },
+    {
+      "label": "threshold_1_above",
+      "scenario": 3,
+      "old_threshold_index": 1,
+      "old_threshold_exact_fraction": "3006757456885437/177875000000000",
+      "side": "above",
+      "value_exact_fraction": "39277884142635681/2312375000000000",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "offset_exact_fraction": "8547/104000",
+      "clipped_at_zero": false
+    }
+  ],
+  "tasks": [
+    {
+      "job_id": "aco_threshold_0_below_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 0,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 0,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 0,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_00",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 0,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 1,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 1,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 1,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_01",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 1,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 2,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 2,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 2,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_02",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 2,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 3,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 3,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 3,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_03",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 3,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 4,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 4,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 4,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_04",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 4,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 5,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 5,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 5,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_05",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 5,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 6,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 6,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 6,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_06",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 6,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 7,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 7,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 7,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_07",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 7,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 8,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 8,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 8,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_08",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 8,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 9,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 9,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 9,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_09",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 9,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 10,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 10,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 10,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_10",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 10,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 11,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 11,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 11,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_11",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 11,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 12,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 12,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 12,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_12",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 12,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 13,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 13,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 13,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_13",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 13,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 14,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 14,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 14,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_14",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 14,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 15,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 15,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 15,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_15",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 15,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 16,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 16,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 16,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_16",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 16,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 17,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 17,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 17,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_17",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 17,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 18,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 18,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 18,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_18",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 18,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 19,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 19,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 19,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_19",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 19,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 20,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 20,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 20,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_20",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 20,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 21,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 21,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 21,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_21",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 21,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 22,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 22,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 22,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_22",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 22,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 23,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 23,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 23,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_23",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 23,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 24,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 24,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 24,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_24",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 24,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 25,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 25,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 25,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_25",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 25,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 26,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 26,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 26,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_26",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 26,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 27,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 27,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 27,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_27",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 27,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 28,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 28,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 28,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_28",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 28,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_below_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 0,
+      "probe_label": "threshold_0_below",
+      "hour_value_eur_per_hour": 0.5271314714585976,
+      "seed": 29,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_0_above_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 1,
+      "probe_label": "threshold_0_above",
+      "hour_value_eur_per_hour": 0.6914968560739823,
+      "seed": 29,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_below_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 2,
+      "probe_label": "threshold_1_below",
+      "hour_value_eur_per_hour": 16.8215837553968,
+      "seed": 29,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    },
+    {
+      "job_id": "aco_threshold_1_above_seed_29",
+      "role": "final",
+      "algorithm": "aco",
+      "phase": "threshold_neighborhood",
+      "scenario": 3,
+      "probe_label": "threshold_1_above",
+      "hour_value_eur_per_hour": 16.98594914001219,
+      "seed": 29,
+      "parameters": {
+        "n_ants": 30,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "rho": 0.2,
+        "q": 1.0,
+        "tau0": 1.0
+      },
+      "budget_requested": 20000
+    }
+  ],
+  "planned_runs": 120,
+  "planned_search_evaluations": 2400000,
+  "rationale": "Two-sided probes at the protocol refinement step; old exact ties are evaluated analytically, not forced by a stochastic optimizer."
+}

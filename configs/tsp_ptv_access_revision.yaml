@@ -1,0 +1,17 @@
+schema_version: 1
+cities: data/datasets/spain_tsp_2026/cities.csv
+ors_routes: data/datasets/spain_tsp_2026/routes/ors_enriched
+endpoint_source: PTV_ACCESS_REVISION
+source_collection: data/raw/ptv_routes/spain_20261209
+access_points_file: configs/tsp_access_points.yaml
+departure_time: '2026-12-09T10:00:00+01:00'
+profile: EUR_CAR
+batch_size: 100
+max_requests_per_run: 4
+minimum_interval_seconds: 1
+dns_retries_per_route: 2
+dns_retry_delay_seconds: 2
+timeout_seconds: 30
+vat_rate_es: '0.21'
+vat_source: https://www.audasa.es/wp-content/uploads/pdf/tarifas/2026/Tarifas-20260101.pdf
+import_pilots: []

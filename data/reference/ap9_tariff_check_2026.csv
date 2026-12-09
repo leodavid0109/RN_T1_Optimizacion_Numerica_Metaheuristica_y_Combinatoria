@@ -1,0 +1,6 @@
+tariff_id,origin,destination,amount_eur,tax_basis,vehicle_category,valid_from,source_url,source_page
+coruna_sigueiro,A Coruña o A Barcala,Sigüeiro,7.95,INCLUDING_VAT,ligero,2026-01-01,https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf,1
+sigueiro_santiago,Sigüeiro,Santiago,2.25,INCLUDING_VAT,ligero,2026-01-01,https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf,1
+santiago_santiago,Santiago,Santiago,4.55,INCLUDING_VAT,ligero,2026-01-01,https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf,1
+santiago_pontevedra,Santiago,Pontevedra,7.55,INCLUDING_VAT,ligero,2026-01-01,https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf,1
+coruna_santiago,A Coruña o A Barcala,Santiago,8.80,INCLUDING_VAT,ligero,2026-01-01,https://cdn.transportes.gob.es/portal-web-transportes/carreteras/nuestrared/autopistaspeaje/peajes-actuales/autopista-ap-9%2C-ferrol---frontera-portuguesa-2026.pdf,1

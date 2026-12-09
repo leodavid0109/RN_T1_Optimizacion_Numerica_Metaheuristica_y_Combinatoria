@@ -1,0 +1,263 @@
+{
+  "source_sha256": {
+    "results\\tsp_ptv_correcciones\\final_smi2026_r1\\comparison\\comparison_freeze.json": "59986beea2d6f302501cd0c7e89d76056c4acebb306e7496dd11433fe1dc1bf8",
+    "results\\tsp_ptv_correcciones\\hour_value_candidates_smi2026_r1\\study_freeze.json": "cc1d0c65c88b6116844eee021b9ea7d4a85fd3b3b15778e91d5e30eb70bbddba",
+    "results\\tsp_ptv_correcciones\\threshold_refinement_smi2026_r1\\stability\\review_freeze.json": "edf9db9cabad0555f869708658224cbf6adcf78500c05a1ab7300cb71431ac04",
+    "data\\datasets\\spain_tsp_economic_ptv_20261209_r1\\freeze.json": "db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f"
+  },
+  "files_sha256": {
+    "comparison.json": "9cb161631d498302b8d9de15416db6f3a8c3d4deed9e743ca167a9b6afea29cc",
+    "envelope_comparison.png": "d2235f348d7e04379d816f89bcac33b9d06bf9a8d637304e30e66124755d9ab9",
+    "evidence.zip": "21244246696d274e494951229231fb803e5e9f3e51723dd65fbf74e509f72d39",
+    "expanded_candidates.json": "78691bb40efa884316cdc8194bef56afa54e699c57fb86f8773df04fd8b6ecd1",
+    "performance.png": "156dec56cac8c3c01adba7695ddcfa856788166795ed1046a537c1164c54ba83",
+    "probe_results.png": "9439ee9614ac7df42006a32ae48f0a050e82407cdc792e4c1d273fd62c516914",
+    "probe_summary.csv": "df0a40285309dc56ad934a2f2f90b9a4c17a3e16bc46206593a0a57b8061f4a9",
+    "recommended_route.png": "fb9679e4f30d2041da9165336acca8fc7677bab835506280ed1b66f54fa18e68",
+    "runtime_cpu.png": "d2a28bc5a5fe7dbe8f17c27ffc48be41963c14b723699a989312c669d8fbbc27",
+    "stability.json": "c379c85838542e62afe24549f784579a3674e2f2eb82d2eb37d275981a3c0626",
+    "unit_tests.xml": "31076c7a35c102f9f33b84e7b6f8a186c78f56e089135105324dd27c8dda6e27",
+    "winning_routes.json": "bc5281e012efaee9e219f4f7f0795a5d72ddbd364eef61291bd338093cf575d2"
+  },
+  "route_geometry_count": 47,
+  "recommended_route_id": "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+  "map_arcs": [
+    {
+      "origin_id": "madrid",
+      "destination_id": "guadalajara",
+      "coordinate_count": 781
+    },
+    {
+      "origin_id": "guadalajara",
+      "destination_id": "soria",
+      "coordinate_count": 1273
+    },
+    {
+      "origin_id": "soria",
+      "destination_id": "la_rioja",
+      "coordinate_count": 1539
+    },
+    {
+      "origin_id": "la_rioja",
+      "destination_id": "navarra",
+      "coordinate_count": 765
+    },
+    {
+      "origin_id": "navarra",
+      "destination_id": "gipuzkoa",
+      "coordinate_count": 1055
+    },
+    {
+      "origin_id": "gipuzkoa",
+      "destination_id": "alava",
+      "coordinate_count": 1184
+    },
+    {
+      "origin_id": "alava",
+      "destination_id": "bizkaia",
+      "coordinate_count": 687
+    },
+    {
+      "origin_id": "bizkaia",
+      "destination_id": "cantabria",
+      "coordinate_count": 1294
+    },
+    {
+      "origin_id": "cantabria",
+      "destination_id": "asturias",
+      "coordinate_count": 1993
+    },
+    {
+      "origin_id": "asturias",
+      "destination_id": "lugo",
+      "coordinate_count": 2522
+    },
+    {
+      "origin_id": "lugo",
+      "destination_id": "a_coruna",
+      "coordinate_count": 1127
+    },
+    {
+      "origin_id": "a_coruna",
+      "destination_id": "pontevedra",
+      "coordinate_count": 1383
+    },
+    {
+      "origin_id": "pontevedra",
+      "destination_id": "ourense",
+      "coordinate_count": 1335
+    },
+    {
+      "origin_id": "ourense",
+      "destination_id": "zamora",
+      "coordinate_count": 2533
+    },
+    {
+      "origin_id": "zamora",
+      "destination_id": "salamanca",
+      "coordinate_count": 567
+    },
+    {
+      "origin_id": "salamanca",
+      "destination_id": "avila",
+      "coordinate_count": 842
+    },
+    {
+      "origin_id": "avila",
+      "destination_id": "segovia",
+      "coordinate_count": 937
+    },
+    {
+      "origin_id": "segovia",
+      "destination_id": "valladolid",
+      "coordinate_count": 949
+    },
+    {
+      "origin_id": "valladolid",
+      "destination_id": "palencia",
+      "coordinate_count": 557
+    },
+    {
+      "origin_id": "palencia",
+      "destination_id": "burgos",
+      "coordinate_count": 808
+    },
+    {
+      "origin_id": "burgos",
+      "destination_id": "leon",
+      "coordinate_count": 1072
+    },
+    {
+      "origin_id": "leon",
+      "destination_id": "caceres",
+      "coordinate_count": 3104
+    },
+    {
+      "origin_id": "caceres",
+      "destination_id": "badajoz",
+      "coordinate_count": 1161
+    },
+    {
+      "origin_id": "badajoz",
+      "destination_id": "sevilla",
+      "coordinate_count": 1869
+    },
+    {
+      "origin_id": "sevilla",
+      "destination_id": "huelva",
+      "coordinate_count": 766
+    },
+    {
+      "origin_id": "huelva",
+      "destination_id": "cadiz",
+      "coordinate_count": 1675
+    },
+    {
+      "origin_id": "cadiz",
+      "destination_id": "cordoba",
+      "coordinate_count": 1929
+    },
+    {
+      "origin_id": "cordoba",
+      "destination_id": "jaen",
+      "coordinate_count": 1281
+    },
+    {
+      "origin_id": "jaen",
+      "destination_id": "granada",
+      "coordinate_count": 1021
+    },
+    {
+      "origin_id": "granada",
+      "destination_id": "malaga",
+      "coordinate_count": 1467
+    },
+    {
+      "origin_id": "malaga",
+      "destination_id": "almeria",
+      "coordinate_count": 1902
+    },
+    {
+      "origin_id": "almeria",
+      "destination_id": "murcia",
+      "coordinate_count": 1769
+    },
+    {
+      "origin_id": "murcia",
+      "destination_id": "alicante",
+      "coordinate_count": 845
+    },
+    {
+      "origin_id": "alicante",
+      "destination_id": "valencia",
+      "coordinate_count": 1807
+    },
+    {
+      "origin_id": "valencia",
+      "destination_id": "castellon",
+      "coordinate_count": 860
+    },
+    {
+      "origin_id": "castellon",
+      "destination_id": "tarragona",
+      "coordinate_count": 1435
+    },
+    {
+      "origin_id": "tarragona",
+      "destination_id": "girona",
+      "coordinate_count": 1904
+    },
+    {
+      "origin_id": "girona",
+      "destination_id": "barcelona",
+      "coordinate_count": 1107
+    },
+    {
+      "origin_id": "barcelona",
+      "destination_id": "lleida",
+      "coordinate_count": 1727
+    },
+    {
+      "origin_id": "lleida",
+      "destination_id": "huesca",
+      "coordinate_count": 895
+    },
+    {
+      "origin_id": "huesca",
+      "destination_id": "zaragoza",
+      "coordinate_count": 578
+    },
+    {
+      "origin_id": "zaragoza",
+      "destination_id": "teruel",
+      "coordinate_count": 1206
+    },
+    {
+      "origin_id": "teruel",
+      "destination_id": "cuenca",
+      "coordinate_count": 2057
+    },
+    {
+      "origin_id": "cuenca",
+      "destination_id": "albacete",
+      "coordinate_count": 1752
+    },
+    {
+      "origin_id": "albacete",
+      "destination_id": "ciudad_real",
+      "coordinate_count": 1454
+    },
+    {
+      "origin_id": "ciudad_real",
+      "destination_id": "toledo",
+      "coordinate_count": 1378
+    },
+    {
+      "origin_id": "toledo",
+      "destination_id": "madrid",
+      "coordinate_count": 980
+    }
+  ],
+  "new_api_requests": 0,
+  "new_optimizer_runs": 0
+}
