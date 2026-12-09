@@ -1,5 +1,16 @@
 # Regeneración del informe
 
+**Estado editorial desde el 9 de diciembre de 2026.** El blog se restauró
+al HTML anterior a `dbee80a` para revisar la Parte 2 sección por sección,
+conservando los estilos y el formato APA de esa versión. El informe Word
+y los resultados nuevos se mantienen como material de consulta. Mientras
+dure esta revisión, no ejecutar el generador con `--blog`: sustituye toda
+la Parte 2 y no conserva la edición incremental solicitada. La auditoría
+`informe.verify_publication` corresponde a la publicación conjunta anterior
+y exige igualdad de contenido Word/HTML; no describe el estado editorial
+actual, donde ambos formatos son deliberadamente distintos. El orden y
+los pendientes están en `docs/decisiones.md`.
+
 `build_informe_trabajo1.py` utiliza `Informe_Trabajo1_base.docx` como plantilla preservada para la Parte 1 y los anexos. La Parte 2 comparte su contenido con el blog mediante `tsp_publication.py`: comparación final ACO–GA, estudio exacto de las 216 candidatas, refinamiento y ruta recomendada con geometrías PTV. Antes de publicar verifica los resultados congelados. No repite optimizaciones ni consulta servicios externos.
 
 Desde la raíz del repositorio, después de instalar `requirements.txt`:

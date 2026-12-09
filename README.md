@@ -207,12 +207,16 @@ conserva las corridas y la evidencia. Es una búsqueda exploratoria
 posterior al estudio inicial; sus resultados permanecen separados
 de la comparación final ACO–GA y no certifican óptimo global.
 
-El [informe Word](docs/Informe_Trabajo1.docx) y el [blog](docs/index.html#tsp-resultados-actualizados)
-ya integran la comparación final, los intervalos, el refinamiento y la ruta
-recomendada desde Madrid. Incluyen el desglose económico, el mapa con los
-47 arcos PTV y la evidencia de las 22 pruebas. Los
+El [informe Word](docs/Informe_Trabajo1.docx) integra la comparación final,
+los intervalos, el refinamiento y la ruta recomendada desde Madrid, con
+su desglose económico, mapa de 47 arcos PTV y evidencia de las 22 pruebas.
+El [blog](docs/index.html) se restauró a la versión anterior a `dbee80a`
+para revisar su Parte 2 por secciones conservando el formato APA existente.
+Sus cifras preliminares ORS todavía deben actualizarse; los resultados
+nuevos permanecen disponibles en el informe y los artefactos. Los
 [recorridos ganadores](docs/assets/tsp_ptv_20261209/winning_routes.json) y el
 [paquete de evidencia](docs/assets/tsp_ptv_20261209/evidence.zip) están
-disponibles dentro de la carpeta del sitio. Ambos formatos se regeneran
-con `python -m informe.build_informe_trabajo1 --blog`; véase la
-[guía de generación y verificación](informe/README.md).
+disponibles dentro de la carpeta del sitio. Durante esta revisión no se
+debe regenerar el blog completo con `--blog`; véanse el
+[orden de revisión](docs/decisiones.md#revisión-editorial-por-secciones-del-blog-2026-12-09)
+y la [guía del informe](informe/README.md).

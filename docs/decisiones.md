@@ -615,3 +615,99 @@ con las fuentes y comprueba que el contenido de Parte 1 se conserva.
 La revisión visual abarcó las 48 páginas del documento y el blog local.
 El contraste tarifario oficial permanece pendiente y no se presenta
 el mejor tour encontrado como óptimo global certificado.
+
+### Revisión editorial por secciones del blog (2026-12-09)
+
+Por solicitud del usuario se restaura únicamente `docs/index.html` al
+contenido exacto de `f4dad5c`, anterior a la publicación `dbee80a`.
+Se conserva su HTML completo, estilos, párrafos, tablas, figuras y
+referencias como base de edición APA. El cambio se registra con un
+commit nuevo: el informe Word, los resultados, los recursos publicados
+y la versión sustituida permanecen conservados. No se modifica aún
+ninguna sección del contenido recuperado.
+
+La base recuperada contiene cifras ORS preliminares y un experimento
+ACO de 100 evaluaciones; no representa los resultados PTV actuales.
+Durante esta revisión el blog y el informe Word actualizado tienen
+contenidos distintos de forma deliberada. No ejecutar el generador
+`informe.build_informe_trabajo1 --blog`, que reemplaza todo el bloque.
+La revisión anterior de igualdad entre ambos formatos se conserva como
+evidencia histórica y no debe presentarse como una auditoría de esta base.
+
+Se contrastaron la retroalimentación del docente y el «Instructivo de
+corrección · Parte 2 (TSP, peajes y valor de la hora) — Leonard», de seis
+páginas. El instructivo es una referencia de compromisos; las decisiones
+posteriores del usuario fijan el protocolo vigente: PTV, componentes
+económicos separados, referencia SMI y aceptación experimental de tarifas
+con revisión oficial pendiente. Sus sugerencias de proveedor y malla no
+autorizan nuevas adquisiciones ni corridas en esta revisión editorial.
+
+#### Orden de revisión y pendientes de incorporación
+
+| Paso y sección original | Evidencia disponible | Qué debemos revisar o incorporar |
+| --- | --- | --- |
+| 1. Sección 9: introducción y pregunta guía | Instancia dirigida y comparación ACO–GA terminadas; estudio del valor de la hora disponible | Actualizar la pregunta para comparar ACO y GA y responder qué ruta recomendar y cuándo cambia. Distinguir origen ORS de la instancia PTV actual. Conservar los párrafos, estilos y citas de la base. |
+| 2. Sección 10 y Tabla 13: instancia y fuentes | 2.162 rutas PTV revisadas, geometrías y accesos de Burgos/Granada; histórico ORS conservado | Explicar adquisición por extremos, correspondencia de geometría/distancia/tiempo/precio, controles e integridad. Separar el dataset ORS publicado del paquete PTV que permanece local mientras se revisa su redistribución. |
+| 3. Sección 11 y Tabla 14: costo y peajes | Matrices de combustible + peaje con IVA y duración congeladas; procedencia y aceptación documentadas | Sustituir la descripción principal del proxy ORS por el procedimiento PTV, con netos, IVA por país y cobertura. Mantener combustible histórico. La nueva tabla debe distinguir importe del proveedor de tarifa oficialmente contrastada; los ceros no certifican gratuidad. |
+| 4. Sección 11.3: escenarios y referencia horaria | Referencia exacta 8547/1040 = 8,21826923076923 EUR/h; escenarios 0,5×, 1× y 2× | Explicar el cálculo SMI/2.080 horas nominales y sus supuestos. Presentar C(v) = B + vT sin confundir salario normalizado con una medición del valor del tiempo de un conductor particular. Añadir citas y referencias correspondientes. |
+| 5. Sección 12: métodos | ACO ajustado y GA implementado, con parámetros congelados | Actualizar ACO a 30 hormigas y rho=0,2; documentar ajuste previo. Integrar GA con torneo, OX, inversión y elitismo. Presentar las ecuaciones de los operadores realmente usados y definir cada símbolo; el título actual solo menciona ACO. |
+| 6. Sección 13 y Tabla 15: protocolo | 180 corridas finales, semillas 0–29 y 20.000 evaluaciones por corrida, más NN/NN+2-opt | Reemplazar las 90 corridas de 100 evaluaciones. Separar ajuste, corridas finales y refinamiento posterior. Precisar métricas, tiempo CPU y Mann–Whitney no pareado con Holm. |
+| 7. Sección 14 y Tabla 16: resultados | Comparación congelada, descriptivos, pruebas estadísticas y convergencia | Integrar ACO–GA a igual presupuesto con mediana, media, desviación, mínimo y máximo; contrastes y tiempo CPU. NN+2-opt debe permanecer como referencia. Corregir el título repetido «14. Protocolo experimental». No comparar costos entre valores de v como si fueran el mismo objetivo. |
+| 8. Secciones 14.1–14.2 y ampliación del estudio | Tres intervalos exactos entre 216 candidatas; 120 búsquedas ACO adicionales; mapa y ciclo R2 | Revisar el recorrido y la convergencia existentes; acordar la ubicación del estudio horario. Incluir los umbrales, empates, procedencia de las candidatas y pruebas de estabilidad. Entregar R2 desde Madrid a la referencia salarial con sus 47 ciudades, desglose y rango de validez. |
+| 9. Sección 15: discusión y conclusiones | ACO mejora costos frente a GA; GA consume menos CPU; NN+2-opt competitivo | Reescribir conclusiones con el protocolo actual y una respuesta concreta al vendedor. Conservar los límites: mejor entre candidatas, sin certificación global, tarifas pendientes y conducción sin visitas ni descansos. |
+| 10. Revisión transversal APA y publicación | Formato recuperado y evidencia numérica guardada | Aplicar cambios dentro de los elementos y estilos existentes. Revisar citas APA 7 y su correspondencia con referencias, títulos y notas de tablas/figuras, numeración única y menciones en el texto. Embeber las animaciones pertinentes con su figura, fuente y explicación. Actualizar resumen, índice y referencias al terminar, para que describan la versión definitiva. |
+
+La primera sección a trabajar es la 9. Antes de alterar sus cifras o
+redacción se delimita ese bloque; se conserva el resto del HTML. Cada
+sección se revisará como un cambio pequeño y trazable, sin reconstruir
+retrospectivamente el historial ni atribuir aportes a otros integrantes.
+
+#### Compromisos que no deben darse por cerrados
+
+- **Contraste tarifario oficial:** el instructivo pide una muestra de
+  20–30 arcos con error medio y máximo. Hay adquisición PTV y un registro
+  de 94 casos, pero no una validación completa que permita publicar esas
+  métricas. El usuario aceptó continuar con los importes como supuesto;
+  ese acuerdo no demuestra coincidencia oficial ni convierte un cero en
+  gratuidad confirmada. Se conserva como pendiente explícito.
+- **Barrido estocástico completo:** la envolvente de candidatas y las
+  búsquedas cerca de dos umbrales están terminadas. No se han ejecutado
+  30 corridas en cada punto de toda la malla. El instructivo
+  propuso 0–60 EUR/h con pasos 1 y 0,1; el protocolo acordado utiliza
+  múltiplos de la referencia salarial. Debe indicarse qué alternativa
+  se realizó y su alcance, sin afirmar que ambas pruebas son iguales.
+- **Animaciones en el blog:** la versión restaurada tiene imágenes
+  estáticas; no contiene GIF ni videos de los algoritmos embebidos.
+  Los videos individuales enlazados en el anexo no sustituyen esta
+  evidencia. Hay que elegir o generar animaciones acordes al experimento
+  que se presente y acompañarlas de explicación y atribución.
+- **Cacería:** la bitácora conserva cuatro hallazgos confirmados,
+  concentrados en Parte 1 y en un integrante. Continúan pendientes al
+  menos el quinto y aportes documentados de Parte 2/otros integrantes;
+  no se cuentan verificaciones correctas como errores de una IA.
+- **Videos y sustentación:** falta comprobar la versión de José Nicolás
+  con el estudiante visible y practicar la explicación integral del
+  trabajo, incluido costo del TSP y gradiente frente a heurísticos.
+  No se considera resuelto por actualizar el blog ni se han revisado
+  nuevamente los videos en esta auditoría.
+
+#### Evidencia que ya está lista para reutilizar
+
+Se mantienen 180 corridas finales ACO–GA a presupuesto común, el ajuste
+previo ACO, las seis referencias NN/NN+2-opt, las 120 corridas del
+refinamiento y las 22 pruebas del análisis. La revisión de publicación
+anterior también aprobó 555 pruebas del repositorio. No es necesario
+repetir estas búsquedas para editar el blog.
+
+Los umbrales entre las candidatas encontradas permanecen en
+0,6093141637662899 y 16,903766447704495 EUR/h. La recomendación a
+8,21826923076923 EUR/h es R2: 6.616,481 km, 74,2375 horas,
+660,66431854 EUR de combustible, 57,11 EUR de peajes con IVA y
+1.327,87808056 EUR de costo total. Estos resultados son material
+disponible para las secciones correspondientes; no se han insertado
+todavía en el HTML restaurado.
+
+La comprobación del HTML recuperado confirma sus 14 imágenes locales.
+También identifica un enlace heredado del índice a «Secciones comunes»
+(`#h.qe2ver1wh9j1`) sin destino. Se mantiene intacto en esta restauración
+exacta y se incorpora al control transversal de índice y numeración.
