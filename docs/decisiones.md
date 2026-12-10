@@ -711,3 +711,35 @@ La comprobación del HTML recuperado confirma sus 14 imágenes locales.
 También identifica un enlace heredado del índice a «Secciones comunes»
 (`#h.qe2ver1wh9j1`) sin destino. Se mantiene intacto en esta restauración
 exacta y se incorpora al control transversal de índice y numeración.
+
+### Referencia PTV 2025 cerrada y reproducción configurable (2026-12-09)
+
+El usuario da por cerrada y validada la referencia española de tarifas
+oficiales **2025**, según la confirmación de PTV Opti que aporta. La decisión
+vigente queda en `configs/tsp_ptv_tariff_reference_2025.yaml` y sustituye
+para el trabajo futuro la condición de revisión pendiente de los acuerdos
+anteriores. Se conserva la procedencia de esa confirmación y no se atribuye
+a esta actualización una auditoría independiente de cada tarifa. No se
+reescriben los sellos ni los datos usados por las corridas finalizadas.
+Las fechas de consulta de 2026 no se confunden con el año tarifario 2025.
+
+Tras revisar condiciones de MyPTV y geodatos, el usuario confirmó que no tiene
+autorización escrita para redistribuir matrices/geometrías y eligió continuar
+sin publicar datos PTV. Se hace público un descriptor de archivos y hashes
+y un fixture íntegramente sintético. El paquete real sigue local e ignorado.
+La documentación y las referencias se mantienen en `data/fuentes.md` y
+`docs/tsp_dataset_publicacion.md`.
+
+Se añadió `experiments.tsp_reproduce`, sin modificar los algoritmos y fuentes
+sellados ni las demos locales del usuario. Permite configurar ACO, GA, horas,
+semillas y presupuesto; guarda cada resultado validado y sus figuras.
+`--resume` reutiliza búsquedas, mientras `--render-only` permite nuevas vistas
+sin optimizar de nuevo. Las geometrías PTV se leen de la misma instancia
+local y no se sustituyen con segmentos rectos. Los GIF muestran el recorrido
+final, no la evolución de la búsqueda ni una simulación temporal de conducción.
+
+La copia sin paquete privado completó 12 corridas sintéticas. La prueba local
+PTV completó cuatro corridas pequeñas y su reanudación no repitió búsquedas.
+Las 14 pruebas añadidas verifican determinismo numérico, reanudación, cambios
+de contrato, integridad y controles de geometría. Las corridas finales,
+el estudio horario y el HTML APA restaurado permanecen conservados.

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "package": "spain_tsp_economic_ptv_20261209_r1",
+  "access": "private_local_only_no_redistribution_permission",
+  "city_count": 47,
+  "directed_route_count": 2162,
+  "objective": "fuel_eur + toll_incl_vat_eur + v * duration_hours",
+  "freeze_sha256": "db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f",
+  "files": [
+    {
+      "name": "cities.csv",
+      "sha256": "e876eef5945761920d04264c5008917fbaac75723b7aef34baf0e4880a3b8891"
+    },
+    {
+      "name": "distance_km.csv",
+      "sha256": "948cf44b5ef8d1bf0f4390d50168c5ae800fedddd4997b9f27e6729c8672ae63"
+    },
+    {
+      "name": "duration_hours.csv",
+      "sha256": "1102ebd9bf0f0548b302d5b0139f39f47a1ff3cb89f120d5e283459b900f64b3"
+    },
+    {
+      "name": "fixed_cost_eur.csv",
+      "sha256": "a6654a994f869b1e3e2013a5c7caa1ace4b8f5d7aacd804775582d29f1345034"
+    },
+    {
+      "name": "fuel_assumptions.yaml",
+      "sha256": "858cb6b991c44747d1b618ba7173278a122cd2f0d5cb7012499788d9d6262045"
+    },
+    {
+      "name": "fuel_cost_eur.csv",
+      "sha256": "4f968b66aae2c456f87b8af50c622a25039ce530915764cc46e160215d7511c0"
+    },
+    {
+      "name": "metadata.json",
+      "sha256": "136cfbf363ed3836e2af160a7d346e53a19af362121d729fdddc527121464363"
+    },
+    {
+      "name": "README.md",
+      "sha256": "7b2cd0de59b145590166a53cfee9e4da46be84a292e2537c97f702928dcb3a59"
+    },
+    {
+      "name": "route_geometries.geojsonl.gz",
+      "sha256": "c8bb47c81c7fa736f4d64bed6513ae22b62733749309f59461f773d1dfc38d2a"
+    },
+    {
+      "name": "source_manifest.json",
+      "sha256": "02a891938b0bf5def7d7485089b1a529adb1436ab947c460837dfa4ec0108bb3"
+    },
+    {
+      "name": "tariff_acceptance.yaml",
+      "sha256": "625b3e9ce67762d7d2580ff163285dbec2914cb992caef2000e9b93ff97e4fb8"
+    },
+    {
+      "name": "toll_components.csv",
+      "sha256": "3291749984a4bf9e35fefa31720904fd42778641ab2a9604eb1e5ad75d398c30"
+    },
+    {
+      "name": "toll_cost_eur.csv",
+      "sha256": "452546671ed6497721984859dc9e19307008356771b3d4bec2979b934e24f988"
+    }
+  ],
+  "tariff_reference_config": "configs/tsp_ptv_tariff_reference_2025.yaml",
+  "public_descriptor_does_not_contain": [
+    "provider_values_per_arc",
+    "provider_geometries",
+    "provider_raw_responses",
+    "credentials"
+  ],
+  "reproduce_public_demo": "python -m experiments.tsp_reproduce --config configs/tsp_reproduce_demo.yaml",
+  "reproduce_with_legitimately_available_local_package": "python -m experiments.tsp_reproduce --config configs/tsp_reproduce_ptv_local.yaml"
+}

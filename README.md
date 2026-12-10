@@ -164,8 +164,11 @@ Cada experimento calcula `C(v) = costo_fijo + v * duración`, sin regenerar dato
 El [protocolo común](configs/tsp_protocol.yaml) apunta a ese paquete local y
 centra la comparación en 0,5x, 1x y 2x de la [referencia SMI 2026](configs/tsp_hour_value.yaml).
 Los históricos ORS permanecen intactos; el ajuste ACO y las 180 corridas
-finales comunes están completos. Los peajes se aceptan como supuesto experimental,
-con revisión oficial pendiente, según [el acuerdo registrado](configs/tsp_ptv_acceptance.yaml).
+finales comunes están completos. El usuario cerró la validación de los importes
+españoles con referencia tarifaria **2025**; la
+[decisión vigente y su procedencia](configs/tsp_ptv_tariff_reference_2025.yaml)
+se conservan separadas de los registros históricos. La fecha de consulta PTV
+de diciembre de 2026 no se presenta como vigencia tarifaria 2026.
 
 El ajuste a la referencia salarial eligió `n_ants=30`, `alpha=1`, `beta=2`,
 `rho=0.2`, `q=tau0=1`, mediante 40 corridas completas (semillas 100–104,
@@ -220,3 +223,26 @@ disponibles dentro de la carpeta del sitio. Durante esta revisión no se
 debe regenerar el blog completo con `--blog`; véanse el
 [orden de revisión](docs/decisiones.md#revisión-editorial-por-secciones-del-blog-2026-12-09)
 y la [guía del informe](informe/README.md).
+
+### Repetir rutas y figuras con otros parámetros
+
+El ejemplo público es sintético y se ejecuta sin cuenta ni datos de PTV:
+
+```powershell
+python -m experiments.tsp_reproduce --config configs/tsp_reproduce_demo.yaml
+```
+
+Genera corridas ACO/GA, mapas, convergencia y un índice HTML. Para cambiar
+parámetros y valores de la hora se usa `--set`, conservando cada experimento
+en otra salida:
+
+```powershell
+python -m experiments.tsp_reproduce --config configs/tsp_reproduce_demo.yaml --set "aco.beta=5" --set "ga.mutation_rate=0.3" --set "hour_values=[0,8.21826923076923,17]" --output results/reproducible/otros_parametros
+```
+
+La [guía de reproducción y derechos PTV](docs/tsp_dataset_publicacion.md#reproducción-pública-y-paquete-ptv-local)
+explica el caso real de 47 ciudades, reanudación sin repetir búsquedas,
+regeneración de figuras y GIF. Se publica un
+[descriptor del paquete económico](data/reference/ptv_economic_package_manifest.json),
+sin matrices ni geometrías PTV. La redistribución del paquete completo queda
+fuera del alcance acordado mientras no exista autorización escrita.

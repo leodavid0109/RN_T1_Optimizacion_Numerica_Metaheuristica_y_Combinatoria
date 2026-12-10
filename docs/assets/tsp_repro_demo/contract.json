@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "kind": "synthetic",
+    "input_sha256": "3ba896fbe0d3bd93bcda59469bc4e9d3120e43145a1c9ab0017d908e2fde0b4b",
+    "title": "DEMOSTRACIÓN SINTÉTICA: sin datos PTV ni carreteras reales"
+  },
+  "tariff_reference": null,
+  "algorithms": [
+    "aco",
+    "ga"
+  ],
+  "parameters": {
+    "aco": {
+      "n_ants": 30,
+      "alpha": 1.0,
+      "beta": 2.0,
+      "rho": 0.2,
+      "q": 1.0,
+      "tau0": 1.0
+    },
+    "ga": {
+      "population_size": 100,
+      "crossover_rate": 0.9,
+      "mutation_rate": 0.2,
+      "tournament_size": 3,
+      "elite_size": 2,
+      "crossover": "ox",
+      "mutation": "inversion"
+    }
+  },
+  "seeds": [
+    0
+  ],
+  "hours": [
+    8.21826923076923
+  ],
+  "budget": 120,
+  "code_sha256": {
+    "experiments/tsp_reproduce.py": "14b9c4bfbc8848d5d1f5ca5a2d04329a5a4555caa7d59f140d2f096dd483cf16",
+    "src/config.py": "b5deb3bcfbe95c917267c3318d3433641e9e5e9a1eaa47657405f9d8b630502c",
+    "src/tsp/__init__.py": "d85eee2005e77609ee13fca15a0691e2819c799061ff4d6bcb752415e4fe8d33",
+    "src/tsp/aco.py": "30e023cbd10d489d5339c4fefd9c2ae6e0f64a25539fbe3e488b2ea42fe2948d",
+    "src/tsp/alternatives.py": "6e4bb63cbedca414b10f7fa15f725c42aeeb003f707a4366bb6a3f7a189afff5",
+    "src/tsp/baselines.py": "609ddcd1a41d16f453310515ad07f2c035e0f2203069a0784e2b87a41a1dd9c8",
+    "src/tsp/cities.py": "ca7c42a2214bdd3b2a624c1f88af37353bd258267e77ffa8ce57cec250246e9e",
+    "src/tsp/contracts.py": "692ee7e6c8d67741336b34ea75ed33ad88763f63fe1dc5949422e973fd624fe5",
+    "src/tsp/economic_dataset.py": "5beaf04b57c55d8cde7cb8c90689c8cf7a8b4ddff67c8208e563a759af56cc3f",
+    "src/tsp/etl/__init__.py": "3be0354bdcc3365bcf91558e1e9fae0a8302afb92b45224e835e242d7e4275a3",
+    "src/tsp/etl/acquisition.py": "7d6889adba03c161c10fc2b81a8e8e7a91f4f0d43fd7db8183cf3dc68e2fbd23",
+    "src/tsp/etl/config.py": "afda9931ecac2bd8a96554a316d112500a1eaee71e864452f84d28aedeeffde5",
+    "src/tsp/etl/dataset_export.py": "22070bee9ca030f755aab9a50f175cd141bf5220962621b336b12f3554610b64",
+    "src/tsp/etl/economics.py": "b240c5a8d8ee89d92d5d08c6e44630611679a00edeca66fac6b0cafe286ba3f0",
+    "src/tsp/etl/here.py": "bdcc02846fca35676adbc469ae31758d5dfe8edda32d7f207219ee48d5c23d23",
+    "src/tsp/etl/matrices.py": "d5526b71a7e7ec3f55e088797164a161afc6aba3740d37f9afb210189ea36a51",
+    "src/tsp/etl/matrix_validation.py": "8be848eff4b9fd1255a400044fe4ef084c31ba5e30788b7d2c14319341908938",
+    "src/tsp/etl/ors.py": "44cf4b37561b9612cf01e0ff71db0de6035cd7cc236dc559684bfc09f197d331",
+    "src/tsp/etl/ors_extras.py": "0c08363843c39d714ae1d9de66486967f490bf8413873cc6a9642c5b251263d1",
+    "src/tsp/etl/overpass_pilot.py": "bea677640b3180315eeda087454a4fa6c2db5b5510436030d45e84ce68f120e8",
+    "src/tsp/etl/pilot_analysis.py": "bf7954e1973e6648636ad7eeeb0a1eccd2519c7f03bf5557e3e6cdd8073703df",
+    "src/tsp/etl/ptv.py": "39af44b0133e67072560a26654fd4c76882228421ce8b975ce6bedd2c5fa7193",
+    "src/tsp/etl/ptv_access_revision.py": "f62188cf426658a28190033da52b51571b76ad39735c78ffd71ddc67af7a80a3",
+    "src/tsp/etl/ptv_collection.py": "0aa1d8243c569f128883cab2deb80089656496d5c487ad0a47e6a46fa367242a",
+    "src/tsp/etl/store.py": "0f8401b6bdc44ce21fc74e8a1a3a55d667a7656d6d55f57422474068a0ee9bb1",
+    "src/tsp/etl/toll_coverage.py": "7c5a7594d021a9925b8f71e5dab3620568bf4ee701ab3e69703ca578ae4229e2",
+    "src/tsp/etl/toll_infrastructure.py": "e814b642be85f3c1d737e508e794398284fff44f9ccc8c2d16260c652672e6d8",
+    "src/tsp/etl/toll_operation.py": "70d06dec8a0388ae526ed863184f9f4eaeee80c5a4dc867287c773722102c855",
+    "src/tsp/etl/toll_pilot_analysis.py": "15bd89f8a9e5a3c02bab8cfeb3b0d23d3e03afb658bdd88f261c0024c429d2d5",
+    "src/tsp/etl/toll_road_catalog.py": "fa49d7479f0a8e237a6cc7a4c525b4535f5e7a122f316d2ddc6c4bd76b7a5dad",
+    "src/tsp/etl/toll_stations.py": "188f9df83abe1eefb3500bc241f3c4db9f6efe88388f7affa3b93605553b493a",
+    "src/tsp/etl/toll_tariffs.py": "98d942b2a8426a318d44b2d0fad8c890f2eba5c3663568a8901379b9a4995f3f",
+    "src/tsp/etl/tollguru.py": "a1665185be1550220b194dd3806b5f20ca1cca517619a5cc0a6980da2f0ab419",
+    "src/tsp/evaluation.py": "5d6df617658eb6cec4cb8aee1d781f9bd3ada0bb67960d12717b9d60c7daf5f9",
+    "src/tsp/exact.py": "21ec144a270ff23082feab9c45eb43a770959e69fc659bb389d9825e65164edd",
+    "src/tsp/ga.py": "8004c1cfba38e905e18cf71758ca618e38f38e79b50229d70b17c07784ac133b",
+    "src/tsp/hour_value.py": "317af789ad60162e1448bc93102c0f16fab0c8d852cc70a8f9186e1275bfd86d",
+    "src/tsp/matrices.py": "dbd14574defd0c6a4986edf5b770a58875ab810ea75249e04734c76983058ef7",
+    "src/tsp/models.py": "60441b7a69536bf0914b342c41a633a05050af017b35929fbca3074edd29a946",
+    "src/tsp/problem.py": "2414b630d925525f1ba6785b3ba9f247563b14dadefae85b935246c27ba11873",
+    "src/tsp/protocol.py": "183a8411379e41160446605c0a5f7050b7043d985b13c122c79e0e61a503de77",
+    "src/tsp/ptv_economic_bundle.py": "1ec9ff51a16db71e4a5b2cbd7ed89ff8057ef4da3b4e7266cb00b93112f186a9"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "numpy": "2.5.3"
+  }
+}

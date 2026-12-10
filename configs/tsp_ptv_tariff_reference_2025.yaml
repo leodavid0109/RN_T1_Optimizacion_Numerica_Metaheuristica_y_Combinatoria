@@ -1,0 +1,20 @@
+# Decisión actual; no altera los sellos ni las respuestas de los estudios anteriores.
+schema_version: 1
+decision_received_on: '2026-12-09'
+status: closed_validated_by_project_owner
+source: user_confirmation_and_supplied_ptv_opti_conversation
+spain:
+  reference_year: 2025
+  effective_from_reported: '2024-12-31'
+  description: Tarifas oficiales españolas de 2025 según la confirmación aportada por el usuario.
+  direct_operator_audit_performed_by_this_update: false
+portugal:
+  reference_year: null
+  description: La confirmación aportada se refiere a España; se conservan los importes recibidos para Portugal.
+acquisition_departure_time: '2026-12-09T10:00:00+01:00'
+acquisition_date_is_not_tariff_reference_year: true
+provider_net_and_saved_vat_normalization_unchanged: true
+validation_closed: true
+redistribution_authorized: false
+redistribution_decision: user_requested_reproduction_without_redistributing_ptv
+reference_note: La conversación con Opti documenta la confirmación recibida, no concede una licencia de redistribución.

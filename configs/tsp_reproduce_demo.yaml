@@ -1,0 +1,12 @@
+schema_version: 1
+dataset:
+  kind: synthetic
+  path: data/examples/tsp_synthetic_v1.json
+algorithms: [aco, ga]
+hour_values: [0, 8.21826923076923, 17]
+seeds: [0, 1]
+budget: 500
+aco: {n_ants: 30, alpha: 1.0, beta: 2.0, rho: 0.2, q: 1.0, tau0: 1.0}
+ga: {population_size: 100, crossover_rate: 0.9, mutation_rate: 0.2, tournament_size: 3, elite_size: 2, crossover: ox, mutation: inversion}
+render: {gif: false, frames: 24, fps: 8}
+output: results/reproducible/tsp_demo

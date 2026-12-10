@@ -1,0 +1,102 @@
+{
+  "contract_sha256": "9e087d63db8121ee6dff4579b7920f88fc58d4be29fdf432d89ee63a42ff6773",
+  "job": {
+    "algorithm": "aco",
+    "parameters": {
+      "n_ants": 30,
+      "alpha": 1.0,
+      "beta": 2.0,
+      "rho": 0.2,
+      "q": 1.0,
+      "tau0": 1.0
+    },
+    "seed": 0,
+    "hour_value": 8.21826923076923,
+    "budget": 120
+  },
+  "job_id": "aco_66a48572a6aef0b3",
+  "route_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "closed_tour_city_ids": [
+    "demo_00",
+    "demo_01",
+    "demo_02",
+    "demo_03",
+    "demo_04",
+    "demo_05",
+    "demo_06",
+    "demo_07",
+    "demo_00"
+  ],
+  "best_cost_eur": 109.87516027553401,
+  "breakdown": {
+    "closed_route": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      0
+    ],
+    "total_distance_km": 405.633456,
+    "total_time_hours": 7.419095820000001,
+    "seller_time_cost_eur": 60.972126897634624,
+    "toll_cost_eur": 8.4,
+    "fuel_cost_eur": 40.503033377899385,
+    "total_cost_eur": 109.87516027553401,
+    "selected_alternative_ids": []
+  },
+  "evaluations": 120,
+  "stop_reason": "presupuesto_agotado",
+  "convergence": [
+    {
+      "evaluations": 1,
+      "best_cost_eur": 167.04621973511559
+    },
+    {
+      "evaluations": 2,
+      "best_cost_eur": 162.96869552260853
+    },
+    {
+      "evaluations": 3,
+      "best_cost_eur": 147.15526138285156
+    },
+    {
+      "evaluations": 5,
+      "best_cost_eur": 125.74717414179062
+    },
+    {
+      "evaluations": 21,
+      "best_cost_eur": 124.59301823370379
+    },
+    {
+      "evaluations": 33,
+      "best_cost_eur": 118.61424264038106
+    },
+    {
+      "evaluations": 43,
+      "best_cost_eur": 115.2321311619107
+    },
+    {
+      "evaluations": 62,
+      "best_cost_eur": 114.29926606219868
+    },
+    {
+      "evaluations": 90,
+      "best_cost_eur": 109.87516027553401
+    }
+  ],
+  "runtime_seconds": 0.04634840000016993,
+  "record_sha256": "9c56464cf772da3cbf4bfaf43ffabe9abc25ee59d8c5ee69e0f76abeac04ab29"
+}

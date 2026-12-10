@@ -357,3 +357,26 @@ tiempo de un vendedor, no como valor observado de todos los conductores
 particulares ni como costo laboral total del empleador. Configuración y
 limitaciones en `configs/tsp_hour_value.yaml`. Los datos de combustible
 de octubre se conservan como escenario controlado, sin actualización de precios.
+
+## Referencia tarifaria PTV 2025 y distribución: actualización del 2026-12-09
+
+El usuario confirmó y dio por cerrada la validación de las tarifas españolas
+con referencia oficial **2025**, apoyándose en la conversación con PTV Opti
+aportada en el chat. La comunicación indica vigencia desde 2024-12-31;
+su fecha completa no es visible. Se registra como comunicación aportada
+por el usuario y recibida el 2026-12-09, no como una auditoría independiente
+realizada aquí ni como un tarifario de 2026. No extiende esa referencia a
+Portugal. Configuración: `configs/tsp_ptv_tariff_reference_2025.yaml`.
+
+Al referenciarla en el informe debe identificarse como confirmación de la
+referencia tarifaria recibida del proveedor a través del usuario; no atribuir
+al documento de condiciones de uso una confirmación de precios o de vigencia.
+La fecha de las consultas originales, los netos y el IVA permanecen intactos.
+
+Para distribución se consultaron los
+[términos MyPTV](https://legaldocs.myptv.com/en/Terms_of_Use_MyPTV_EN.pdf?inline=),
+la [licencia de geodatos](https://www.ptvlogistics.com/en/PTV_Logistics_Licensing_Terms_Geodata_EN.pdf?inline=)
+y el [FAQ de Developer](https://developer.myptv.com/en/help/faq-help).
+Sin autorización escrita de redistribución, el usuario eligió publicar código,
+ejemplo sintético y descriptor de integridad, conservando el paquete PTV local.
+Los detalles y los comandos están en `docs/tsp_dataset_publicacion.md`.

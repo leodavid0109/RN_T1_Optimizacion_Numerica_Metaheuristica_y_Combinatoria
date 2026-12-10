@@ -12,3 +12,6 @@ configs/archive/tsp*.yaml -text
 results/tsp_ptv_correcciones/** -text
 docs/assets/tsp_ptv_20261209/** -text
 docs/index.html -text
+data/examples/** -text
+data/reference/ptv_economic_package_manifest.json -text
+docs/assets/tsp_repro_demo/** -text
