@@ -1,120 +1,85 @@
 # Del gradiente a las hormigas: optimización numérica, metaheurística y combinatoria
 
 **Trabajo 1 — Redes Neuronales y Algoritmos Bioinspirados**
+
 Universidad Nacional de Colombia · Facultad de Minas · semestre 2026-02
 
-## Integrantes
+**Integrantes:** Leonard David Vivas Dallos, José Nicolás Duque Linares y Sebastian Estrada Villa.
 
-- Leonard David Vivas Dallos
-- José Nicolás Duque Linares
-- Sebastian Estrada Villa
+[**Consultar el informe final en GitHub Pages**](https://leodavid0109.github.io/RN_T1_Optimizacion_Numerica_Metaheuristica_y_Combinatoria/)
 
-## Propósito
+## Propósito y estado final
 
-El trabajo tiene dos partes. En la primera comparamos descenso por gradiente (GD), algoritmo evolutivo (EA), optimización por enjambre de partículas (PSO) y evolución diferencial (DE) en Rosenbrock y Rastrigin. En la segunda formulamos un TSP dirigido sobre 47 capitales provinciales de España peninsular y evaluamos ACO sobre costos por carretera.
+En la Parte 1 comparamos descenso por gradiente (GD), algoritmo evolutivo (EA), optimización por enjambre de partículas (PSO) y evolución diferencial (DE) en Rosenbrock y Rastrigin. En la Parte 2 resolvemos un TSP dirigido sobre 47 capitales provinciales de España peninsular y comparamos ACO y GA con semillas y presupuesto comunes.
 
-El análisis TSP distingue el baseline publicado sin peajes del **Modelo A experimental**, que combina tiempo, combustible y peajes asumidos o estimados. El paquete económico no es un tarifario nacional certificado. Los resultados históricos de GA y ACO tienen presupuestos diferentes; la comparación nueva sobre componentes PTV ya se ejecutó con semillas y presupuesto comunes.
+La instancia final utiliza **2.162 rutas PTV**, con geometría, distancia, duración y peajes con IVA de la misma respuesta. El paquete congela el gasto de combustible más peajes en `fixed_cost_eur.csv` y conserva aparte `duration_hours.csv`. Para cada valor de la hora se calcula `C(v) = B + v·T` sin alterar las matrices de origen. El histórico ORS y sus escenarios experimentales se conservan por separado.
 
-## Contenido del repositorio
-
-| Ruta | Contenido |
-|---|---|
-| `src/` | Métodos numéricos, metaheurísticas, TSP y ETL |
-| `experiments/` | Experimentos, validadores y orquestador de reproducción |
-| `configs/` | Configuraciones versionadas de experimentos |
-| `data/datasets/spain_tsp_2026/` | Catálogo, matrices base y 2.162 geometrías enriquecidas |
-| `data/datasets/spain_tsp_economic_20261013/` | Matrices económicas experimentales y evidencia por arco |
-| `data/reference/` | Fuentes de referencia seleccionadas |
-| `results/` | Resultados numéricos versionados |
-| `figures/` | Figuras y animaciones publicadas |
-| `tests/` | Pruebas automatizadas |
-| `docs/` | Metodología, datos, peajes y limitaciones |
-| `informe/` | Plantilla y generador del informe final |
-
-## Instalación
-
-Se requiere Python 3.10 o posterior. Desde la raíz del repositorio:
-
-```bash
-python -m venv .venv
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-Las matrices y los experimentos publicados se cargan localmente. La reproducción no requiere ORS, Overpass, TollGuru, credenciales ni servicios pagos.
-
-## Reproducibilidad de los experimentos
-
-El punto de entrada único coordina los scripts existentes, escribe las nuevas salidas en directorios separados y falla si esos destinos ya existen. Así no reemplaza resultados originales silenciosamente.
-
-```bash
-python -m experiments.reproduce_all
-```
-
-El modo completo verifica los paquetes, reconstruye las tres matrices del Modelo A a partir de `toll_components.csv`, vuelve a ejecutar los protocolos completos configurados de GD, comparación EA/PSO/DE, ajuste de hiperparámetros, ACO baseline y ACO Modelo A, y genera figuras, GIFs y una copia regenerada del informe. Todas las salidas nuevas quedan bajo `results/reproducible/full/` y `figures/reproducible/reproducible/full/`; el resumen de ejecución registra comandos, tiempos, versión de Python y estado.
-
-Para revisar rápidamente la integración, sin presentar los resultados como finales:
-
-```bash
-python -m experiments.reproduce_all --quick
-```
-
-Para validar hashes, geometrías, cobertura, matrices y componentes económicos sin ejecutar optimizadores:
-
-```bash
-python -m experiments.reproduce_all --verify-only
-```
-
-También puede ejecutarse una sola parte con `--part 1` o `--part 2`. Si el directorio predeterminado de salida ya existe, el proceso se detiene; use `--output-dir results/reproducible_run_2` para conservar la ejecución anterior. La duración completa depende del equipo y del entorno; no se fija una estimación no medida.
-
-El orquestador histórico no ejecuta GA. Su experimento independiente está en
-`experiments.tsp_ga_experiment`; GA y ACO aceptan ahora el contrato común mediante
-`--protocol configs/tsp_protocol.yaml`. Los componentes PTV están congelados
-con los supuestos tarifarios aceptados y ACO ya tiene parámetros elegidos
-con semillas separadas. La comparación final común ya está guardada;
-la revisión oficial de tarifas queda documentada.
+La referencia horaria es **17.094 / 2.080 = 8,21826923076923 €/h**, derivada del SMI español de 2026 sobre una base nominal de 40 horas por 52 semanas. Es una referencia salarial bruta del modelo; no mide la disposición a pagar de los conductores ni descuenta vacaciones y festivos. Véanse la [configuración de la hora](configs/tsp_hour_value.yaml) y el [protocolo común](configs/tsp_protocol.yaml).
 
 ## Resultados principales
 
-Preparación de las correcciones de Parte 2: [protocolo común](docs/decisiones.md#protocolo-común-de-correcciones-de-parte-2-2026-12-08)
-y [alternativas de peajes sin tarjeta](docs/tsp_alternativas_peajes.md). La preparación offline
-del piloto no consulta proveedores ni reemplaza las matrices publicadas.
-El [piloto PTV de una ruta ORS](docs/tsp_piloto_ptv.md) está preparado para
-probarse con una clave local; guarda ambas geometrías y sus respuestas por separado.
+### Parte 1: optimización continua
 
-### Parte 1
+Se realizaron 30 corridas por caso, con 20.000 evaluaciones equivalentes en 2D y 40.000 en 3D. GD no alcanzó el umbral de éxito de 10⁻⁴ en sus 120 corridas. DE presentó tasas de éxito del 93 % y 73 % en Rosenbrock, y al menos 97 % en Rastrigin.
 
-La comparación principal utiliza 30 semillas y presupuestos comunes por dimensión, conforme a `configs/compare.yaml`. Las tablas, pruebas y datos están en [resultados de comparación](results/compare/summary.csv), [pruebas estadísticas](results/compare/pruebas.csv), [intervalos de confianza](results/compare/ic_exito.csv) y [barrido de hiperparámetros](results/tuning/validation_summary.csv).
+Datos y pruebas: [comparación principal](results/compare/summary.csv), [Mann–Whitney con Holm](results/compare/pruebas.csv), [intervalos de confianza](results/compare/ic_exito.csv) y [validación del ajuste](results/tuning/validation_summary.csv). El ajuste y la comparación principal de esta parte son experimentos distintos; sus configuraciones y salidas se conservan separadas.
 
-### Parte 2
+### Parte 2: comparación final ACO–GA
 
-La instancia vial tiene 47 nodos y 2.162 arcos dirigidos. El dataset incluye matrices de distancia y duración, combustible, baselines sin peajes y 11 fragmentos comprimidos de geometrías ORS con `tollways` y `waycategory`. Su orden, hashes, fuentes y licencias se documentan en [README del dataset](data/datasets/spain_tsp_2026/README.md).
+Se completaron **180 corridas finales**, con semillas 0–29, tres valores horarios y **20.000 evaluaciones por corrida**: 3.600.000 evaluaciones de ACO/GA. Se añadieron seis ejecuciones de referencia: vecino más cercano (NN) y NN + 2-opt, una por escenario. NN evaluó sus 47 inicios; NN + 2-opt utilizó un presupuesto compartido de 20.000 evaluaciones.
 
-El paquete [económico experimental](data/datasets/spain_tsp_economic_20261013/README.md) registra 1.020 arcos con cero supuesto por ausencia de tramos ORS, seis con tarifas oficiales aplicadas por asociación de recorrido inferida y 1.136 con proxy exploratorio. No hay importes de peaje oficialmente verificados a nivel de ruta; el proxy base es 0,14145 EUR/km de tramo marcado como peaje y no se presenta como tarifa media española. El Modelo B disponible es `FASTEST_ONLY`: no constituye una comparación validada con rutas libres de peaje.
+| Valor de la hora (€/h) | Método | Mediana (€) | Media (€) | Desv. estándar (€) | Mediana CPU (s) |
+|---:|:---|---:|---:|---:|---:|
+| 4,1091 | ACO | 1.037,52 | 1.035,20 | 5,53 | 87,750 |
+| 4,1091 | GA | 1.138,83 | 1.134,79 | 40,54 | 3,844 |
+| 8,2183 | ACO | 1.357,93 | 1.361,48 | 10,52 | 86,461 |
+| 8,2183 | GA | 1.451,54 | 1.459,85 | 62,09 | 3,773 |
+| 16,4365 | ACO | 1.985,20 | 1.986,22 | 18,21 | 85,914 |
+| 16,4365 | GA | 2.117,38 | 2.116,49 | 61,88 | 3,891 |
 
-Resultados guardados de ACO para el Modelo A experimental (30 corridas por escenario, 100 evaluaciones por corrida):
+ACO obtuvo menores costos y dispersión que GA en los tres escenarios; las pruebas bilaterales no emparejadas de Mann–Whitney, con Holm entre escenarios, dieron valores p ajustados menores que 1,12 × 10⁻⁹. GA consumió aproximadamente entre 22 y 23 veces menos tiempo de CPU. **NN + 2-opt fue competitivo:** a la referencia horaria obtuvo 1.337,30 € en aproximadamente 1,97 s, por debajo del mejor ACO ejecutado específicamente a esa hora (1.341,75 €).
 
-| Valor del tiempo | Mejor costo | Media | Desviación estándar |
-|---:|---:|---:|---:|
-| 10 EUR/h | 2.262,47 EUR | 2.537,51 EUR | 124,94 EUR |
-| 25 EUR/h | 4.120,15 EUR | 4.485,19 EUR | 171,38 EUR |
-| 50 EUR/h | 7.313,51 EUR | 7.897,95 EUR | 264,79 EUR |
+ACO recibió un ajuste previo de ocho configuraciones con cinco semillas independientes, 100–104, y 3.000 evaluaciones por corrida: 40 corridas completas y 120.000 evaluaciones conservadas. Se eligieron `n_ants=30`, `alpha=1`, `beta=2`, `rho=0.2`, `q=1` y `tau0=1`. GA utilizó población 100, cruce OX de probabilidad 0,9, mutación por inversión de probabilidad 0,2, torneo de tres participantes y dos élites. GA no recibió un ajuste sistemático equivalente; la conclusión corresponde a estas implementaciones y configuraciones.
 
-Resultados completos: [corridas ACO Modelo A](results/tsp/model_a_experimental_aco_30_runs.json), [corridas baseline sin peajes](results/tsp/baseline_aco_30_runs.json) y [comparación ACO, vecino más cercano y 2-opt](results/tsp/model_a_v25_aco_baselines.json).
+Fuentes: [resumen de costos y CPU](results/tsp_ptv_correcciones/final_smi2026_r1/comparison/summary.csv), [pruebas estadísticas](results/tsp_ptv_correcciones/final_smi2026_r1/comparison/statistical_tests.csv), [comparación completa](results/tsp_ptv_correcciones/final_smi2026_r1/comparison/comparison.json) y [figura de convergencia](docs/assets/tsp_ptv_20261209/performance.png).
 
-![Mejor recorrido ACO del Modelo A, con v=25 EUR/h](figures/tsp/best_tour_model_a_v25.png)
+### Valor de la hora y ruta recomendada
 
-![Convergencia agregada de 30 corridas ACO del Modelo A](figures/tsp/convergence_model_a_aco_30_runs.png)
+El conjunto inicial reunió 149 rutas distintas por rotación. El análisis de sus funciones de costo identificó dos umbrales. Posteriormente se ejecutaron 120 corridas adicionales de ACO cerca de ambos umbrales, con 30 semillas y 20.000 evaluaciones por punto: 2.400.000 evaluaciones adicionales. Se incorporaron 67 rutas nuevas y el conjunto creció a **216 candidatas**, sin cambiar la envolvente, sus empates ni los intervalos.
 
-## Visualizaciones y GIFs
+| Ruta | Intervalo horario (€/h) | Combustible + peaje (€) | Conducción acumulada | Distancia (km) |
+|:---|:---|---:|:---|---:|
+| R1 | 0 ≤ v < 0,6093141638 | 716,70 | 76 h 00 min 21 s | 6.587,363 |
+| R2 | 0,6093141638 < v < 16,9037664477 | 717,77 | 74 h 14 min 15 s | 6.616,481 |
+| R3 | v > 16,9037664477 | 737,82 | 73 h 03 min 06 s | 6.458,096 |
 
-### Trayectoria sobre la red vial
+Los límites de la tabla se muestran redondeados; en los umbrales exactos empatan las rutas vecinas. **A 8,2183 €/h recomendamos R2**, con salida y regreso en Madrid: combustible 660,6643 €, peajes con IVA 57,1100 €, subtotal fijo 717,7743 €, tiempo valorado 610,1038 € y costo generalizado **1.327,8781 €**, presentado como **1.327,88 €**.
 
-![Evolución comparada de ACO y líneas base sobre geometrías ORS](figures/tsp/aco_nn_2opt_comparison.gif)
+R2 fue encontrada por ACO en el escenario de 0,5 veces la referencia y después reevaluada a otras horas. Su costo a la referencia es el mejor del conjunto de candidatas; no es el mínimo de las 30 corridas ACO ejecutadas exclusivamente a esa hora. Los tres escenarios de la comparación principal pertenecen al intervalo de R2.
 
-![Recorrido TSP de ACO que parte de Madrid y regresa a Madrid](figures/tsp/trip_aco.gif)
+Se revisaron 23.220 pares y 93 valores horarios exactos; las 216 rutas se reconciliaron con sus 47 arcos y las 22 pruebas del estudio finalizaron sin fallos. El refinamiento fue exploratorio, posterior al análisis inicial, y reutilizó las semillas; no constituye una validación independiente ni una certificación de óptimo global.
+
+Consulte el [orden de visita de las rutas ganadoras](docs/assets/tsp_ptv_20261209/winning_routes.json), el [mapa de R2](docs/assets/tsp_ptv_20261209/recommended_route.png), el [estudio inicial](results/tsp_ptv_correcciones/hour_value_candidates_smi2026_r1/study.html) y la [revisión ampliada con sus pruebas](results/tsp_ptv_correcciones/threshold_refinement_smi2026_r1/stability/review.html).
+
+## Visualizaciones finales sobre PTV
+
+### Cambios de ruta al variar el valor de la hora
+
+![Cambios entre R1, R2 y R3, con empates en los umbrales y referencia salarial](docs/assets/tsp_ptv_final/cambio_ruta_valor_hora.gif)
+
+Cada cuadro compara circuitos completos a un valor horario. El gris indica los arcos comunes; el color destaca las conexiones que cambian. Se utilizan las 216 candidatas, incluyendo los empates exactos. [Comparación estática de los tres circuitos](docs/assets/tsp_ptv_final/comparacion_rutas_valor_hora.png).
+
+### Viaje por la ruta recomendada a 8,2183 €/h
+
+![Viajero sobre las 47 geometrías PTV de R2, con salida y regreso en Madrid](docs/assets/tsp_ptv_final/viaje_ruta_recomendada_smi.gif)
+
+El marcador avanza sobre las geometrías guardadas de R2 según longitud geométrica. La animación no representa tiempo real de conducción, visitas o descansos. El costo y la distancia proceden de las matrices PTV; no se calculan a partir de la longitud del dibujo.
+
+### Evolución de ACO, GA, NN y NN + 2-opt a la referencia
+
+![Comparación de las rutas y mejoras de cuatro métodos a 8,2183 euros por hora](docs/assets/tsp_ptv_final/comparacion_metodos_smi.gif)
+
+Es una **ilustración de la semilla 0**, con las rutas rotadas a Madrid y un eje de evaluaciones común. NN conserva su resultado después de 47 evaluaciones. Las rutas intermedias se recuperaron repitiendo las corridas con el código y los parámetros originales y comprobando todas sus mejoras y rutas finales. La semilla 0 da 1.365,91 € para ACO, 1.362,08 € para GA, 1.447,01 € para NN y 1.337,30 € para NN + 2-opt. Ese orden individual puede diferir de las medianas de 30 semillas. No se interpolan recorridos ni se interpreta el eje de evaluaciones como tiempo de CPU.
 
 ### Parte 1
 
@@ -122,127 +87,113 @@ Resultados completos: [corridas ACO Modelo A](results/tsp/model_a_experimental_a
 
 ![Evolución de PSO en Rastrigin](figures/anim/anim_pso_rastrigin.gif)
 
-Más animaciones: [GD, EA, PSO y DE](figures/anim/), [ACO durante la búsqueda](figures/tsp/aco_evolution.gif), [vecino más cercano](figures/tsp/trip_nearest_neighbor.gif) y [vecino más cercano con 2-opt](figures/tsp/trip_nearest_neighbor_2opt.gif). Las animaciones TSP siguen geometrías almacenadas; no dibujan carreteras nuevas.
+Más animaciones de la Parte 1: [GD, EA, PSO y DE](figures/anim/).
 
-## Datos, fuentes y límites
+## Instalación y reproducción pública
 
-- Las rutas y resultados de openrouteservice se atribuyen a **© openrouteservice by HeiGIT | Data from OpenStreetMap**; los términos consultados indican CC BY-SA 4.0.
-- Los datos de OpenStreetMap se atribuyen a **© OpenStreetMap contributors** bajo ODbL. Las licencias de ORS y OSM se explican por separado en [licencia del dataset vial](data/datasets/spain_tsp_2026/LICENSE-DATA.md).
-- Las tarifas oficiales seleccionadas conservan enlaces y contexto en [fuentes](data/fuentes.md) y en el paquete económico.
-- ORS clasifica tramos potencialmente tarifados, pero no devuelve el precio. Los ceros del Modelo A son supuestos derivados de `tollways`; otros importes son inferencias o estimaciones identificadas por arco.
-- El baseline `v*T + combustible` no significa que el peaje sea oficialmente cero.
-- La matriz económica es un escenario experimental para optimización, no una liquidación de concesionarias ni una validación predictiva nacional.
+Desde la raíz del repositorio, cree un entorno e instale las versiones fijadas:
 
-### Informe académico
-
-El informe completo del Trabajo 1 se encuentra disponible en formato web mediante GitHub Pages:
-
-[**Consultar el informe en línea**](https://leodavid0109.github.io/RN_T1_Optimizacion_Numerica_Metaheuristica_y_Combinatoria/)
-
-El documento presenta la metodología, los resultados experimentales, las figuras y las conclusiones de ambas partes del trabajo.
-
-## Pruebas
-
-```bash
-python -m pytest
+```powershell
+python -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements.txt
 ```
 
-Las pruebas verifican algoritmos, contratos, matrices, publicación de los datos y persistencia. La adquisición de datos de proveedor se mantiene separada de la reproducción de experimentos.
+En los comandos siguientes `python` se refiere al intérprete de ese entorno. En Windows puede sustituirse por `.venv/Scripts/python.exe`; en macOS/Linux, por `.venv/bin/python`. Las corridas finales registraron Python 3.14.7. Conserve datos, versiones, semillas y parámetros para comparar resultados numéricos; los tiempos dependen del equipo.
 
-## Adquisición PTV por extremos
-
-La [guía de extracción y procedencia de tarifas PTV](docs/tsp_extraccion_ptv.md)
-documenta la colección de 2.162 rutas dirigidas, geometrías GeoJSON y peajes con
-IVA, en 22 lotes reanudables. `experiments.tsp_ptv_routes` prepara sin red por
-defecto e importa consultas compatibles ya recibidas; solo `--execute` consulta
-la API. Conserva respuestas e intentos, limita el consumo y no sustituye las
-matrices históricas. Configuración: [tsp_ptv_routes.yaml](configs/tsp_ptv_routes.yaml).
-
-La instancia PTV revisada tiene un [paquete económico de componentes congelados](docs/tsp_extraccion_ptv.md):
-`fixed_cost_eur.csv` (combustible + peaje con IVA) y `duration_hours.csv`.
-Cada experimento calcula `C(v) = costo_fijo + v * duración`, sin regenerar datos.
-El [protocolo común](configs/tsp_protocol.yaml) apunta a ese paquete local y
-centra la comparación en 0,5x, 1x y 2x de la [referencia SMI 2026](configs/tsp_hour_value.yaml).
-Los históricos ORS permanecen intactos; el ajuste ACO y las 180 corridas
-finales comunes están completos. El usuario cerró la validación de los importes
-españoles con referencia tarifaria **2025**; la
-[decisión vigente y su procedencia](configs/tsp_ptv_tariff_reference_2025.yaml)
-se conservan separadas de los registros históricos. La fecha de consulta PTV
-de diciembre de 2026 no se presenta como vigencia tarifaria 2026.
-
-El ajuste a la referencia salarial eligió `n_ants=30`, `alpha=1`, `beta=2`,
-`rho=0.2`, `q=tau0=1`, mediante 40 corridas completas (semillas 100–104,
-3.000 evaluaciones cada una). La mediana elegida fue 1.370,54 EUR; se
-conservan clasificación, convergencia, código y selección sellada en
-`results/tsp_ptv_correcciones/aco_tuning_smi2026_r1/`. El protocolo ya
-guarda estos parámetros; [detalles e interpretación](docs/decisiones.md).
-
-La comparación final conserva 30 semillas por algoritmo y escenario, con
-20.000 evaluaciones de búsqueda por corrida (3.600.000 en ACO/GA), más
-seis referencias NN y NN+2-opt. ACO obtuvo menores medianas de costo
-que GA en los tres escenarios; GA consumió mucho menos tiempo CPU.
-Los resultados y figuras están en
-`results/tsp_ptv_correcciones/final_smi2026_r1/comparison/`.
-La misma candidata gana al revaluar los 149 tours encontrados en los
-tres valores estudiados: 1.327,88 EUR en la referencia salarial. Eso
-no prueba que la ruta permanezca igual fuera de esos tres valores ni
-certifica óptimo global. El barrido de sensibilidad no se ha ejecutado.
-
-La revisión algebraica posterior de las 149 candidatas sí quedó completada:
-la mejor ruta cambia a 0,60931416 y 16,90376645 EUR/h, con empates en
-los límites. La candidata de la referencia salarial se mantiene entre
-ambos valores. El informe y las pruebas documentadas están en
-`results/tsp_ptv_correcciones/hour_value_candidates_smi2026_r1/study.html`;
-[metodología y evidencia](docs/decisiones.md). No se ejecutaron nuevas
-corridas para ese cálculo: estos intervalos describen el conjunto encontrado, no un
-certificado de óptimo global.
-
-El refinamiento posterior con ACO también está completo: 30 semillas
-por cada una de cuatro horas cercanas a los umbrales, con 20.000
-evaluaciones por corrida (120 corridas y 2.400.000 evaluaciones).
-Añadió 67 tours únicos, ampliando el conjunto a 216. Ninguno mejora
-la envolvente anterior: se conservan los umbrales de 0,60931416 y
-16,90376645 EUR/h y la candidata de la referencia salarial, con
-1.327,88 EUR. Se aprobaron 22 pruebas automatizadas y se verificaron
-las semillas, presupuestos, recorridos y fuentes congeladas.
-El [informe del refinamiento](results/tsp_ptv_correcciones/threshold_refinement_smi2026_r1/stability/review.html)
-conserva las corridas y la evidencia. Es una búsqueda exploratoria
-posterior al estudio inicial; sus resultados permanecen separados
-de la comparación final ACO–GA y no certifican óptimo global.
-
-El [informe Word](docs/Informe_Trabajo1.docx) integra la comparación final,
-los intervalos, el refinamiento y la ruta recomendada desde Madrid, con
-su desglose económico, mapa de 47 arcos PTV y evidencia de las 22 pruebas.
-El [blog](docs/index.html) se restauró a la versión anterior a `dbee80a`
-para revisar su Parte 2 por secciones conservando el formato APA existente.
-Sus cifras preliminares ORS todavía deben actualizarse; los resultados
-nuevos permanecen disponibles en el informe y los artefactos. Los
-[recorridos ganadores](docs/assets/tsp_ptv_20261209/winning_routes.json) y el
-[paquete de evidencia](docs/assets/tsp_ptv_20261209/evidence.zip) están
-disponibles dentro de la carpeta del sitio. Durante esta revisión no se
-debe regenerar el blog completo con `--blog`; véanse el
-[orden de revisión](docs/decisiones.md#revisión-editorial-por-secciones-del-blog-2026-12-09)
-y la [guía del informe](informe/README.md).
-
-### Repetir rutas y figuras con otros parámetros
-
-El ejemplo público es sintético y se ejecuta sin cuenta ni datos de PTV:
+El ejemplo TSP público utiliza **ocho ciudades y 56 conexiones sintéticas propias**. No necesita cuenta, claves ni datos PTV:
 
 ```powershell
 python -m experiments.tsp_reproduce --config configs/tsp_reproduce_demo.yaml
 ```
 
-Genera corridas ACO/GA, mapas, convergencia y un índice HTML. Para cambiar
-parámetros y valores de la hora se usa `--set`, conservando cada experimento
-en otra salida:
+Realiza 12 corridas: ACO/GA, tres valores horarios, dos semillas y 500 evaluaciones por corrida. Genera mapas, convergencia y un índice HTML en `results/reproducible/tsp_demo`. Es una demostración del procedimiento, no una reproducción de las cifras nacionales.
+
+Para variar parámetros y valores horarios, use otra carpeta:
 
 ```powershell
 python -m experiments.tsp_reproduce --config configs/tsp_reproduce_demo.yaml --set "aco.beta=5" --set "ga.mutation_rate=0.3" --set "hour_values=[0,8.21826923076923,17]" --output results/reproducible/otros_parametros
 ```
 
-La [guía de reproducción y derechos PTV](docs/tsp_dataset_publicacion.md#reproducción-pública-y-paquete-ptv-local)
-explica el caso real de 47 ciudades, reanudación sin repetir búsquedas,
-regeneración de figuras y GIF. Se publica un
-[descriptor del paquete económico](data/reference/ptv_economic_package_manifest.json),
-sin matrices ni geometrías PTV. La redistribución del paquete completo queda
-fuera del alcance acordado mientras no exista autorización escrita.
+Para añadir GIF a las corridas públicas ya guardadas, sin volver a optimizar:
+
+```powershell
+python -m experiments.tsp_reproduce --config configs/tsp_reproduce_demo.yaml --set render.gif=true --set render.frames=36 --render-only
+```
+
+`--resume` continúa una ejecución conservando las corridas completas. Repita las opciones y la salida originales al reanudar; si cambia semillas, parámetros, presupuesto u horas, utilice otra carpeta.
+
+La Parte 1 se reproduce con:
+
+```powershell
+python -m experiments.gd_experiment --config configs/gd.yaml
+python -m experiments.compare --config configs/compare.yaml
+python -m experiments.stats_compare
+python -m experiments.animate --config configs/anim.yaml
+python -m experiments.plot_functions
+```
+
+## Reproducción nacional con el paquete PTV local
+
+Se requiere disponer legítimamente de `data/datasets/spain_tsp_economic_ptv_20261209_r1`. El programa comprueba su sello; no sustituye sus datos por el ejemplo sintético ni consulta la API.
+
+Para ejecutar ACO/GA con la semilla 0 y 20.000 evaluaciones a la referencia:
+
+```powershell
+python -m experiments.tsp_reproduce --config configs/tsp_reproduce_ptv_local.yaml
+```
+
+Para repetir el protocolo completo de las 180 corridas más seis referencias, en una salida nueva:
+
+```powershell
+python -m experiments.run_tsp_final_comparison --protocol configs/tsp_protocol.yaml --output results/reproducible/ptv_final_repeticion --workers 4
+```
+
+Para regenerar el mapa y el GIF de los cambios de hora, desde el estudio guardado de 216 candidatas:
+
+```powershell
+python -m experiments.visualize_tsp_hour_routes --output results/reproducible/ptv_horas_mapas
+```
+
+Para regenerar el viaje recomendado y la evolución comparativa de métodos:
+
+```powershell
+python -m experiments.animate_tsp_ptv_final --output results/reproducible/ptv_animaciones --seed 0 --frames 84 --fps 7
+```
+
+Este último comando reproduce cuatro corridas para recuperar sus rutas intermedias y exige que coincidan con las originales. El archivo `verified_traces.json` permite volver a renderizar con `--resume` sin repetir esas búsquedas. Los originales permanecen intactos. El generador utiliza la hora y los parámetros de las corridas guardadas; para experimentar con otras horas o parámetros utilice `tsp_reproduce` y su configuración correspondiente.
+
+## Datos, fuentes y límites
+
+- La colección definitiva tiene 2.162 geometrías y precios con IVA, sin restricciones reportadas por PTV. Se recalcularon 182 conexiones al corregir los accesos de Burgos y Granada; otras 1.980 se reutilizaron sin cambios. Los reintentos quedaron documentados y no hubo consultas exitosas idénticas duplicadas.
+- La referencia española de tarifas oficiales de **2025** se dio por validada y cerrada en el proyecto con la comunicación aportada de PTV Opti. La [decisión y procedencia](configs/tsp_ptv_tariff_reference_2025.yaml) se conservan aparte de los metadatos históricos. La fecha configurada en las solicitudes de diciembre de 2026 no se presenta como año tarifario 2026, ni esa confirmación se extiende a Portugal.
+- Se aplicó IVA del 21 % en España y del 23 % en Portugal continental a los subtotales netos por país, con redondeo a céntimos antes de sumarlos. Los originales y desgloses se conservan localmente.
+- Combustible: consumo supuesto de 5,4 L/100 km y precio histórico de 1,849098398 €/L, con referencia de precios del 5 de octubre de 2026. El tráfico es constante; no se modelan congestión, visitas, descansos, pernoctaciones, mantenimiento, seguros ni depreciación.
+- Cada par dirigido conserva un trazado fijo. Cambiar el valor de la hora modifica el orden de visita, pero no genera alternativas viales que eviten peajes.
+- **El paquete PTV completo no se redistribuye.** El repositorio publica código, configuraciones, resultados, figuras y un [descriptor de integridad](data/reference/ptv_economic_package_manifest.json). Las matrices, geometrías y respuestas completas permanecen locales; no se presupone autorización para publicarlas. Véase la [guía de reproducción y derechos](docs/tsp_dataset_publicacion.md#reproducción-pública-y-paquete-ptv-local).
+- El histórico ORS conserva sus atribuciones: **© openrouteservice by HeiGIT | Data from OpenStreetMap** y **© OpenStreetMap contributors**. Las condiciones de ORS y OSM se distinguen en la [licencia del dataset histórico](data/datasets/spain_tsp_2026/LICENSE-DATA.md).
+
+## Históricos ORS y experimentos preliminares
+
+Se conservan el [dataset vial ORS](data/datasets/spain_tsp_2026/README.md), el [paquete económico experimental de octubre](data/datasets/spain_tsp_economic_20261013/README.md) y sus [corridas preliminares ACO](results/tsp/model_a_experimental_aco_30_runs.json). Los peajes históricos mezclaban proxies, inferencias y ceros asumidos; sus resultados de 100 evaluaciones y v=10,25,50 €/h no se mezclan con la comparación final PTV.
+
+El orquestador `python -m experiments.reproduce_all` conserva ese flujo histórico. No ejecuta el protocolo final PTV ni incluye su comparación ACO–GA. Para la entrega actual se utilizan los comandos de las secciones anteriores. Las [animaciones ORS antiguas](figures/tsp/) y los [resultados GA históricos](results/tsp_ga_corr100_v25/) permanecen identificados por su configuración original.
+
+## Organización y pruebas
+
+| Ruta | Contenido |
+|---|---|
+| `src/` | Algoritmos, funciones, evaluadores y módulo TSP |
+| `experiments/` | Adquisición, experimentos, validadores y reproductores |
+| `configs/` | Parámetros y protocolos versionados |
+| `data/` | Catálogos, históricos públicos, descriptor PTV y paquete nacional local |
+| `results/` | Resultados y evidencia experimental |
+| `figures/` | Figuras y animaciones publicadas |
+| `tests/` | Pruebas automatizadas |
+| `docs/` | Informe web, fuentes, decisiones y cacería de alucinaciones |
+| `informe/` | Generadores históricos del informe |
+
+```powershell
+python -m pytest
+```
+
+Las pruebas cubren funciones y gradientes, presupuestos, algoritmos, reproducibilidad, intervalos y persistencia. Los generadores de animaciones verifican además las rutas, los costos, las geometrías, los historiales y la conservación de sus fuentes. La adquisición de proveedores permanece separada de la reproducción.

@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "scope": "best_among_216_found_candidates_not_global_optimum",
+  "api_requests": 0,
+  "optimizer_runs": 0,
+  "source_sha256": {
+    "data\\datasets\\spain_tsp_economic_ptv_20261209_r1\\freeze.json": "db0d149d78b74a04e10d421996c35399eb212253ff760403194ccb053f05db1f",
+    "results\\tsp_ptv_correcciones\\threshold_refinement_smi2026_r1\\stability\\stability.json": "c379c85838542e62afe24549f784579a3674e2f2eb82d2eb37d275981a3c0626",
+    "results\\tsp_ptv_correcciones\\threshold_refinement_smi2026_r1\\stability\\new_coefficients.json": "a9555a7100c88f01ebbe462262741dcceb220cb18eafcd4e33eac1f9e277fb94",
+    "results\\tsp_ptv_correcciones\\threshold_refinement_smi2026_r1\\stability\\expanded_candidates.json": "78691bb40efa884316cdc8194bef56afa54e699c57fb86f8773df04fd8b6ecd1"
+  },
+  "renderer_sha256": "4e79553d6db0adbcdd2cef2c925290356c88e485766fbe125e13e33b3ed12056",
+  "geometry_count": 75,
+  "shared_directed_arcs": 23,
+  "routes": [
+    {
+      "label": "R1",
+      "candidate_id": "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e",
+      "closed_arc_count": 47,
+      "fixed_exact_fraction": "179174211999650399/250000000000000",
+      "hours_exact_fraction": "91207/1200"
+    },
+    {
+      "label": "R2",
+      "candidate_id": "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+      "closed_arc_count": 47,
+      "fixed_exact_fraction": "179443579636215413/250000000000000",
+      "hours_exact_fraction": "5939/80"
+    },
+    {
+      "label": "R3",
+      "candidate_id": "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484",
+      "closed_arc_count": 47,
+      "fixed_exact_fraction": "11528427629022363/15625000000000",
+      "hours_exact_fraction": "43831/600"
+    }
+  ],
+  "all_216_coefficients_match_local_matrices": true,
+  "all_selected_geometries_match_hashes": true,
+  "all_frames_checked_against_216_candidates": true,
+  "frame_count": 13,
+  "duration_ms": 20800,
+  "frames": [
+    {
+      "frame": 0,
+      "hour_exact_fraction": "0",
+      "hour_eur_per_hour": 0.0,
+      "winners": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "best_exact_fraction": "179174211999650399/250000000000000",
+      "best_cost_eur": 716.6968479986016
+    },
+    {
+      "frame": 1,
+      "hour_exact_fraction": "337738954847521/663125000000000",
+      "hour_eur_per_hour": 0.5093141637662899,
+      "winners": [
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "best_exact_fraction": "75139459206208133483/99468750000000000",
+      "best_cost_eur": 755.4076954441283
+    },
+    {
+      "frame": 2,
+      "hour_exact_fraction": "404051454847521/663125000000000",
+      "hour_eur_per_hour": 0.6093141637662899,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+        "c4731c8ae7fe513a21688f92622cd152cd50abdd0506f8d51a36dff1b640593e"
+      ],
+      "best_exact_fraction": "25298493243215211161/33156250000000000",
+      "best_cost_eur": 763.0082787774616
+    },
+    {
+      "frame": 3,
+      "hour_exact_fraction": "470363954847521/663125000000000",
+      "hour_eur_per_hour": 0.7093141637662899,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "best_exact_fraction": "25544636954152711161/33156250000000000",
+      "best_cost_eur": 770.4320287774616
+    },
+    {
+      "frame": 4,
+      "hour_exact_fraction": "8547/2080",
+      "hour_eur_per_hour": 4.109134615384615,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "best_exact_fraction": "3324185148552050369/3250000000000000",
+      "best_cost_eur": 1022.8261995544771
+    },
+    {
+      "frame": 5,
+      "hour_exact_fraction": "8547/1040",
+      "hour_eur_per_hour": 8.21826923076923,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "best_exact_fraction": "4315603761833300369/3250000000000000",
+      "best_cost_eur": 1327.8780805640924
+    },
+    {
+      "frame": 6,
+      "hour_exact_fraction": "12",
+      "hour_eur_per_hour": 12.0,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "best_exact_fraction": "402156079636215413/250000000000000",
+      "best_cost_eur": 1608.6243185448616
+    },
+    {
+      "frame": 7,
+      "hour_exact_fraction": "8547/520",
+      "hour_eur_per_hour": 16.43653846153846,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "best_exact_fraction": "6298440988395800369/3250000000000000",
+      "best_cost_eur": 1937.9818425833232
+    },
+    {
+      "frame": 8,
+      "hour_exact_fraction": "2988969956885437/177875000000000",
+      "hour_eur_per_hour": 16.803766447704493,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76"
+      ],
+      "best_exact_fraction": "349567764085449895637/177875000000000000",
+      "best_cost_eur": 1965.243930206324
+    },
+    {
+      "frame": 9,
+      "hour_exact_fraction": "3006757456885437/177875000000000",
+      "hour_eur_per_hour": 16.903766447704495,
+      "winners": [
+        "89435afa06dd5eb673364bd96475d990ffef8c96a28b03e9c450886cf1517c76",
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "best_exact_fraction": "350888263616699895637/177875000000000000",
+      "best_cost_eur": 1972.6676802063241
+    },
+    {
+      "frame": 10,
+      "hour_exact_fraction": "3024544956885437/177875000000000",
+      "hour_eur_per_hour": 17.003766447704496,
+      "winners": [
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "best_exact_fraction": "1056563010412599686911/533625000000000000",
+      "best_cost_eur": 1979.9728468729907
+    },
+    {
+      "frame": 11,
+      "hour_exact_fraction": "20",
+      "hour_eur_per_hour": 20.0,
+      "winners": [
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "best_exact_fraction": "103071220387067089/46875000000000",
+      "best_cost_eur": 2198.8527015907644
+    },
+    {
+      "frame": 12,
+      "hour_exact_fraction": "25",
+      "hour_eur_per_hour": 25.0,
+      "winners": [
+        "8f9d89c47a2a0bca055fe89b96462cab5c06f66cff1a1d47cf1913b6fa2e0484"
+      ],
+      "best_exact_fraction": "120192704762067089/46875000000000",
+      "best_cost_eur": 2564.111034924098
+    }
+  ],
+  "outputs_sha256": {
+    "cambio_ruta_valor_hora.gif": "1e03cbef0b12ddaa370219e51e6e384ab669f10f21873f4abb1a957429e00434",
+    "comparacion_rutas_valor_hora.png": "09e4bdfc246d48346c4bbb70ef5628da7c0ce3a079f226fc7b34f603e9eecc2d",
+    "cuadro_02.png": "c2adfb98304afa4e2c4392dfc6466ea0290f6ca14d39d66acfb28e5df0d4b1a8",
+    "cuadro_05.png": "5515ff2597834e558cf5ebcb1d4f0039b9827b244d35fe1f566124d8c52065b8",
+    "cuadro_09.png": "348e4cc23ba3fa79138acaa8f988116be54d384af81e960f8bbb09924906dd26"
+  }
+}
