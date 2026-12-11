@@ -1,5 +1,13 @@
 # Rutas PTV por extremos: adquisición y procedencia
 
+**Estado vigente de referencia y validación:** el usuario cerró la validación
+de los importes españoles con referencia oficial 2025, según la confirmación
+aportada de PTV Opti. Se registra por separado en
+`configs/tsp_ptv_tariff_reference_2025.yaml`. Las notas de revisión pendiente
+mantenidas más abajo corresponden al historial anterior. No se alteran las
+respuestas ni los sellos originales. El usuario eligió reproducción pública
+sin redistribuir PTV; véase la [guía actual](tsp_dataset_publicacion.md#reproducción-pública-y-paquete-ptv-local).
+
 Consulta documental y preparación: 2026-12-08.
 
 Se prepara una colección nueva para las 47 ciudades del dataset vial: 2.162

@@ -1,0 +1,83 @@
+{
+  "contract_sha256": "9e087d63db8121ee6dff4579b7920f88fc58d4be29fdf432d89ee63a42ff6773",
+  "job": {
+    "algorithm": "ga",
+    "parameters": {
+      "population_size": 100,
+      "crossover_rate": 0.9,
+      "mutation_rate": 0.2,
+      "tournament_size": 3,
+      "elite_size": 2,
+      "crossover": "ox",
+      "mutation": "inversion"
+    },
+    "seed": 0,
+    "hour_value": 8.21826923076923,
+    "budget": 120
+  },
+  "job_id": "ga_a3f2cd566263546c",
+  "route_indices": [
+    4,
+    3,
+    1,
+    2,
+    0,
+    7,
+    6,
+    5
+  ],
+  "closed_tour_city_ids": [
+    "demo_04",
+    "demo_03",
+    "demo_01",
+    "demo_02",
+    "demo_00",
+    "demo_07",
+    "demo_06",
+    "demo_05",
+    "demo_04"
+  ],
+  "best_cost_eur": 124.39237259825961,
+  "breakdown": {
+    "closed_route": [
+      4,
+      3,
+      1,
+      2,
+      0,
+      7,
+      6,
+      5,
+      4
+    ],
+    "total_distance_km": 459.30603599999995,
+    "total_time_hours": 8.53343443,
+    "seller_time_cost_eur": 70.13006160885577,
+    "toll_cost_eur": 8.4,
+    "fuel_cost_eur": 45.86231098940384,
+    "total_cost_eur": 124.39237259825961,
+    "selected_alternative_ids": []
+  },
+  "evaluations": 120,
+  "stop_reason": "presupuesto_agotado",
+  "convergence": [
+    {
+      "evaluations": 1,
+      "best_cost_eur": 149.9583782844858
+    },
+    {
+      "evaluations": 3,
+      "best_cost_eur": 128.67048493607055
+    },
+    {
+      "evaluations": 6,
+      "best_cost_eur": 124.64144961805329
+    },
+    {
+      "evaluations": 98,
+      "best_cost_eur": 124.39237259825961
+    }
+  ],
+  "runtime_seconds": 0.021377300000040123,
+  "record_sha256": "417fe38242dec83cbb96d785a2444b77ffb9bc24d26f6a75520c20ea816e1113"
+}

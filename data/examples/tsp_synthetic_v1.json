@@ -1,0 +1,1435 @@
+{
+  "schema_version": 1,
+  "origin": "project_generated_synthetic_no_provider_data",
+  "purpose": "Fixture público generado por fórmulas para repetir el flujo ACO/GA; no son rutas ni tarifas PTV.",
+  "cities": [
+    {
+      "city_id": "demo_00",
+      "name": "Nodo sintético 1",
+      "province": "Demostración",
+      "latitude": 0,
+      "longitude": 0,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_01",
+      "name": "Nodo sintético 2",
+      "province": "Demostración",
+      "latitude": 1,
+      "longitude": 3,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_02",
+      "name": "Nodo sintético 3",
+      "province": "Demostración",
+      "latitude": 0,
+      "longitude": 6,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_03",
+      "name": "Nodo sintético 4",
+      "province": "Demostración",
+      "latitude": 4,
+      "longitude": 8,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_04",
+      "name": "Nodo sintético 5",
+      "province": "Demostración",
+      "latitude": 7,
+      "longitude": 6,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_05",
+      "name": "Nodo sintético 6",
+      "province": "Demostración",
+      "latitude": 8,
+      "longitude": 2,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_06",
+      "name": "Nodo sintético 7",
+      "province": "Demostración",
+      "latitude": 5,
+      "longitude": -1,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    },
+    {
+      "city_id": "demo_07",
+      "name": "Nodo sintético 8",
+      "province": "Demostración",
+      "latitude": 4,
+      "longitude": 3,
+      "source_url": "project-generated:synthetic-v1",
+      "consulted_on": "2026-12-09",
+      "coordinate_status": "verificada",
+      "representative_point_definition": "Coordenada artificial, no identifica una ciudad real"
+    }
+  ],
+  "matrices": {
+    "distance_km": [
+      [
+        0.0,
+        40.983118,
+        72.0,
+        115.917764,
+        110.634533,
+        106.870898,
+        61.188234,
+        64.8
+      ],
+      [
+        39.465225,
+        0.0,
+        39.465225,
+        78.367993,
+        83.718385,
+        95.035151,
+        70.597541,
+        40.32
+      ],
+      [
+        77.76,
+        37.947332,
+        0.0,
+        53.665631,
+        90.72,
+        107.331263,
+        111.486135,
+        60.0
+      ],
+      [
+        120.211014,
+        72.77028,
+        60.105507,
+        0.0,
+        48.458609,
+        89.99456,
+        121.704376,
+        62.4
+      ],
+      [
+        110.634533,
+        86.938323,
+        84.0,
+        46.727945,
+        0.0,
+        53.435449,
+        87.361319,
+        54.984623
+      ],
+      [
+        102.912716,
+        95.035151,
+        111.624513,
+        96.917218,
+        51.456358,
+        0.0,
+        52.948156,
+        55.41454
+      ],
+      [
+        66.083293,
+        67.882251,
+        111.486135,
+        108.664622,
+        94.350224,
+        50.911688,
+        0.0,
+        49.477268
+      ],
+      [
+        67.2,
+        37.44,
+        67.2,
+        62.4,
+        57.021091,
+        51.456358,
+        55.41454,
+        0.0
+      ]
+    ],
+    "duration_hours": [
+      [
+        0.0,
+        0.81966236,
+        1.30909091,
+        1.93196273,
+        2.45854518,
+        2.13741796,
+        1.11251335,
+        1.08
+      ],
+      [
+        0.7893045,
+        0.0,
+        0.65775375,
+        1.74151096,
+        1.6743677,
+        1.72791184,
+        1.17662568,
+        0.896
+      ],
+      [
+        1.41381818,
+        0.63245553,
+        0.0,
+        1.07331262,
+        1.64945455,
+        1.78885438,
+        2.47746967,
+        1.2
+      ],
+      [
+        2.0035169,
+        1.61711733,
+        1.20211014,
+        0.0,
+        0.80764348,
+        1.99987911,
+        2.43408752,
+        1.13454545
+      ],
+      [
+        2.45854518,
+        1.73876646,
+        1.52727273,
+        0.77879908,
+        0.0,
+        1.06870898,
+        1.58838762,
+        0.91641038
+      ],
+      [
+        2.05825432,
+        1.72791184,
+        1.86040855,
+        2.15371596,
+        1.02912716,
+        0.0,
+        0.88246927,
+        1.23143422
+      ],
+      [
+        1.20151442,
+        1.13137085,
+        2.47746967,
+        2.17329244,
+        1.71545862,
+        0.84852813,
+        0.0,
+        0.98954536
+      ],
+      [
+        1.12,
+        0.832,
+        1.344,
+        1.13454545,
+        0.95035152,
+        1.14347462,
+        1.1082908,
+        0.0
+      ]
+    ],
+    "toll_eur": [
+      [
+        0.0,
+        0.7,
+        1.4,
+        2.1,
+        2.8,
+        0.0,
+        0.7,
+        1.4
+      ],
+      [
+        2.1,
+        0.0,
+        0.0,
+        0.7,
+        1.4,
+        2.1,
+        2.8,
+        0.0
+      ],
+      [
+        0.7,
+        1.4,
+        0.0,
+        2.8,
+        0.0,
+        0.7,
+        1.4,
+        2.1
+      ],
+      [
+        2.8,
+        0.0,
+        0.7,
+        0.0,
+        2.1,
+        2.8,
+        0.0,
+        0.7
+      ],
+      [
+        1.4,
+        2.1,
+        2.8,
+        0.0,
+        0.0,
+        1.4,
+        2.1,
+        2.8
+      ],
+      [
+        0.0,
+        0.7,
+        1.4,
+        2.1,
+        2.8,
+        0.0,
+        0.7,
+        1.4
+      ],
+      [
+        2.1,
+        2.8,
+        0.0,
+        0.7,
+        1.4,
+        2.1,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        1.4,
+        2.1,
+        2.8,
+        0.0,
+        0.7,
+        1.4,
+        0.0
+      ]
+    ],
+    "fuel_eur": [
+      [
+        0.0,
+        4.092218163297628,
+        7.189294571424,
+        11.574540992455674,
+        11.04700343762402,
+        10.671199539369557,
+        6.109725535155854,
+        6.4703651142816
+      ],
+      [
+        3.9406545535073154,
+        0.0,
+        3.9406545535073154,
+        7.825147036781863,
+        8.359390705678951,
+        9.489384655260558,
+        7.049257198155324,
+        4.02600495999744
+      ],
+      [
+        7.76443813713792,
+        3.789090943717004,
+        0.0,
+        5.358583744726994,
+        9.05851115999424,
+        10.717167589305303,
+        11.132037015896435,
+        5.99107880952
+      ],
+      [
+        12.003227644105202,
+        7.266208041180618,
+        6.001613822052601,
+        0.0,
+        4.838655758645253,
+        8.986075023134605,
+        12.152341801324242,
+        6.2307219619008
+      ],
+      [
+        11.04700343762402,
+        8.680905744341754,
+        8.387510333328,
+        4.665846685031934,
+        0.0,
+        5.335599769684778,
+        8.723142450543616,
+        5.490286828412433
+      ],
+      [
+        10.275969867629165,
+        9.489384655260558,
+        11.145854240954828,
+        9.677311517290507,
+        5.137984933814582,
+        0.0,
+        5.28694292357932,
+        5.533214605554973
+      ],
+      [
+        6.598503605926689,
+        6.77813192514363,
+        11.132037015896435,
+        10.85030523681168,
+        9.420993794664422,
+        5.083598918894894,
+        0.0,
+        4.9403701977957
+      ],
+      [
+        6.710008266662401,
+        3.7384331771404797,
+        6.710008266662401,
+        6.2307219619008,
+        5.69363083309686,
+        5.137984933814582,
+        5.533214605554973,
+        0.0
+      ]
+    ]
+  },
+  "geometries": [
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1.6,
+          0.5
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          3.2,
+          0.0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          4.0,
+          2.0
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          3.1,
+          3.5
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1.2,
+          4.0
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          -0.5,
+          2.5
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_00",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1.6,
+          2.0
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          1.6,
+          0.5
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          4.5,
+          0.5
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          5.6,
+          2.5
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          4.7,
+          4.0
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          2.5,
+          4.5
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          1.1,
+          3.0
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_01",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          3,
+          1
+        ],
+        [
+          3.2,
+          2.5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          3.2,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          4.5,
+          0.5
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          7.2,
+          2.0
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          6.0,
+          3.5
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          4.1,
+          4.0
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          2.7,
+          2.5
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_02",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          6,
+          0
+        ],
+        [
+          4.5,
+          2.0
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          4.0,
+          2.0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          5.6,
+          2.5
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          7.2,
+          2.0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          7.1,
+          5.5
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          5.2,
+          6.0
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          3.5,
+          4.5
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_03",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          8,
+          4
+        ],
+        [
+          5.6,
+          4.0
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          3.1,
+          3.5
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          4.7,
+          4.0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          6.0,
+          3.5
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          7.1,
+          5.5
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          4.0,
+          7.5
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          2.6,
+          6.0
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_04",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          6,
+          7
+        ],
+        [
+          4.7,
+          5.5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          1.2,
+          4.0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          2.5,
+          4.5
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          4.1,
+          4.0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          5.2,
+          6.0
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          4.0,
+          7.5
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          0.7,
+          6.5
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_05",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          2,
+          8
+        ],
+        [
+          2.5,
+          6.0
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          -0.5,
+          2.5
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          1.1,
+          3.0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          2.7,
+          2.5
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          3.5,
+          4.5
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          2.6,
+          6.0
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          0.7,
+          6.5
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_06",
+      "destination_id": "demo_07",
+      "coordinates": [
+        [
+          -1,
+          5
+        ],
+        [
+          1.1,
+          4.5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_00",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          1.6,
+          2.0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_01",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          3.2,
+          2.5
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_02",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          4.5,
+          2.0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_03",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          5.6,
+          4.0
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_04",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          4.7,
+          5.5
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_05",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          2.5,
+          6.0
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "origin_id": "demo_07",
+      "destination_id": "demo_06",
+      "coordinates": [
+        [
+          3,
+          4
+        ],
+        [
+          1.1,
+          4.5
+        ],
+        [
+          -1,
+          5
+        ]
+      ]
+    }
+  ]
+}
